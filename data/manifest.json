@@ -45,18 +45,18 @@
   },
   {
    "file": "GMDATA.zh.pak",
-   "size": 128819,
-   "sha256": "ad82affc2a07837145b36439751a5cb1ad614f46412764be4e6a6bb8e64a49ed"
+   "size": 128825,
+   "sha256": "767075fa12d0f5cc71579a26e364a43de607fb24a02a6b805ad496453e54faec"
   },
   {
    "file": "NPCDATA.zh.pak",
-   "size": 307505,
-   "sha256": "38369651b9b7365714ac4ff7472364f67f8247fa434a1dfd53a98008939044f5"
+   "size": 307509,
+   "sha256": "54dd6d088d7ba4ec13116689b0fffaee94ae222eef2ebe03761b5c1686fd2f0c"
   },
   {
    "file": "TEXTPAK.zh.000",
    "size": 45813,
-   "sha256": "0ea361e261aeda5a364a314adef366410a708549776c834ba93fbdc2aaf6b4f8"
+   "sha256": "d2304a8831257d8bf0585361fef82412d47233c0cc56700f40ef67c7a67d1346"
   },
   {
    "file": "dat_mons_manual.json",
@@ -96,12 +96,12 @@
   {
    "file": "deep6.gbk.exe",
    "size": 2484736,
-   "sha256": "ad54c18ccf439347fd4cf4726813cae5296a10a885e4e65a6a15d896ebbdb6ad"
+   "sha256": "489a42fb84ce2998ae68f913db859d155d17c714fd266bb0f1af4d5e3b71d52c"
   },
   {
    "file": "draw_map.json",
    "size": 53716,
-   "sha256": "7eb9f43b4a8d59516e877349375d8724eccc15b4b13bc7c1185f4df6366d5798"
+   "sha256": "b34cfa14d7438b2a84defddc80f5c928fcd852d4c7ca554c6d64c07eb349fd09"
   },
   {
    "file": "item_manual_zh.json",
@@ -161,7 +161,7 @@
   {
    "file": "zh_full.json",
    "size": 207950,
-   "sha256": "e4c7e59c19a5c1f7c8977df21039aee141f5ee1a5d57670fdba030de69f01617"
+   "sha256": "d120920b41b7db2347b4d3c864eb9f6e11f58e5584255f425c9ddc426a658faf"
   }
  ]
 }

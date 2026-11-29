@@ -103,6 +103,18 @@ python tools\check\verify_package.py <目录>          :: 整包对照发布清�
 2. **`char[N]` 字段必须在 N 字节内出现 NUL。** D6ITEM 的 `name`/`unidname` 是 `char[22]`。
 3. **汉字必须在 `slot_map.txt` 的 2598 字之内。** 新字需要先重建字体，否则显示为错字。
 
+## 术语
+
+专名与固定译法见 `data/glossary.tsv`，规则与变更记录见 `docs/术语规范.md`。
+改译文后跑：
+
+```bat
+python tools\check\check_glossary.py .
+```
+
+2026-11-29 的统一记录（Ukabu、Erathsmedor、Shinwiki、Valeia、Ishad N'ha、Gael Serran、Hydra）
+在 `docs/术语规范.md` §4。
+
 ## 许可与合规
 
 - 本仓库的**脚本**可视为 MIT；**译文**仅供学习交流，不得商用。
