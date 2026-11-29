@@ -9,14 +9,14 @@
   "GMDATA.StringBuff": "2857/2857",
   "NPCDATA.StringBuff": "5516/5516 non-empty (7 empty source strings)",
   "rspBuff": "English internal; display map",
-  "D6ITEM": "English internal; display map (shop crash was D6STRING %-order, not D6ITEM)",
+  "D6ITEM": "Chinese in D6ITEM (char[22], 979 fields, manual/QC overlays merged; world labels + shop text verified)",
   "TEXTPAK": "269/269 (89 entries filled 2026-11-29)"
  },
  "files": [
   {
    "file": "D6ITEM.DAT",
    "size": 243672,
-   "sha256": "7bf208bf68360c3679b5fc92923b0f19cba494dd83015111753233aabb11ba2b"
+   "sha256": "5debca5d4d2ed3f48774b9894e112dcfde2c116efb0e1da9455df102e7a93275"
   },
   {
    "file": "D6MONS.zh.dat",

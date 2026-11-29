@@ -46,7 +46,7 @@ def scan(path, label):
         for fname, off in (('name', 0x00), ('unidname', 0x16)):
             buf = r.raw[off:off + 22]
             nul, body, issues = probe(buf)
-            if issues and issues != ['JUNK-AFTER-NUL']:
+            if issues and issues != ['JUNK-AFTER-NUL'] and issues != ['NONASCII']:
                 bad += 1
                 if bad <= 25:
                     try:
