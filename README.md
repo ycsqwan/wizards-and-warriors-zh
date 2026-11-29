@@ -7,6 +7,13 @@
 本仓库只保存**译文、构建脚本、校验脚本和文档**，不含任何游戏本体或游戏派生的二进制文件
 （`deep6.exe`、`D6*.DAT`、`*.PAK`、`D6FNT*.FNT/P16` 等一律不入库）。
 
+## 下载
+
+- 最新安装包：[Releases](https://github.com/ycsqwan/wizards-and-warriors-zh/releases)
+- 汉化问题请到 [Issues](https://github.com/ycsqwan/wizards-and-warriors-zh/issues) 反馈，附截图和复现步骤。
+
+汉化：一般通过毬吃（ycsqwan）
+
 ## 当前状态（2026-11-29）
 
 | 项目 | 状态 |
