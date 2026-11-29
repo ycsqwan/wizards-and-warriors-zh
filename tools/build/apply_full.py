@@ -11,6 +11,10 @@ import os
 import re
 import shutil
 import struct
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import glossary
 
 SRC = r'D:\goggame\Wizards and Warriors\D6STRING.DAT'
 
@@ -48,6 +52,7 @@ def main():
         zh = rec.get('zh', '')
         if not zh:
             continue
+        zh = glossary.resolve(zh)
         raw = zh.encode('gbk')
         # the English original is still in the file at this point
         en = b[off:end].decode('latin-1')

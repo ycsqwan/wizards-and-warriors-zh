@@ -106,6 +106,12 @@ python tools\check\verify_package.py <目录>          :: 整包对照发布清�
 ## 术语
 
 专名与固定译法见 `data/glossary.tsv`，规则与变更记录见 `docs/术语规范.md`。
+译文里用 `{{English}}` 引用术语，构建时由 `tools/build/glossary.py` 解析：
+
+```json
+"text:9070": "因对冷酷的{{Cet}}领主怀有狂热的忠诚……"
+```
+
 改译文后跑：
 
 ```bat

@@ -5,6 +5,10 @@ import json
 import os
 import re
 import subprocess
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import glossary
 
 WORK = r'D:\wwch\pakwork'
 PARSER = os.path.join(WORK, 'parser.exe')
@@ -38,7 +42,7 @@ def main():
                 key = f'sb:{file}:{m.group(2)}:{m.group(3)}'
                 v = tr.get(key)
                 if v:
-                    line = f'{m.group(1)}={m.group(2)} {m.group(3)} @= {v}'
+                    line = f'{m.group(1)}={m.group(2)} {m.group(3)} @= {glossary.resolve(v)}'
                     n += 1
             out.append(line)
         open(os.path.join(WORK, dst), 'w', encoding='gbk',

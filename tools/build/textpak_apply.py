@@ -1,7 +1,11 @@
 # -*- coding: utf-8 -*-
-"""回填 TEXTPAK.000 旁白，保持记录长度不变。"""
+"""将 TEXTPAK.000 按白名单就地改写，长度不足补零。"""
 import json
 import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import glossary
 
 SRC = r'D:\goggame\Wizards and Warriors\TEXTPAK.000'
 OUT = r'D:\wwch\ref\TEXTPAK.zh.000'
@@ -18,7 +22,7 @@ def main():
         v = zh.get(e['key'])
         if not v:
             continue
-        raw = v.strip().encode('gbk')
+        raw = glossary.resolve(v).strip().encode('gbk')
         assert len(raw) + 1 <= e['length'], (e['key'], len(raw) + 1, e['length'])
         off = e['offset']
         b[off:off + e['length']] = raw + b'\x00' * (e['length'] - len(raw))

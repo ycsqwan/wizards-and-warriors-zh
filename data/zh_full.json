@@ -21,7 +21,7 @@
   },
   "1004": {
     "en": "Bushi Guild",
-    "zh": "武士公会",
+    "zh": "{{Samurai}}公会",
     "status": "existing"
   },
   "1005": {
@@ -201,7 +201,7 @@
   },
   "1406": {
     "en": "Samurai",
-    "zh": "武士",
+    "zh": "{{Samurai}}",
     "status": "existing"
   },
   "1407": {
@@ -221,7 +221,7 @@
   },
   "1410": {
     "en": "Ninja",
-    "zh": "忍者",
+    "zh": "{{Ninja}}",
     "status": "existing"
   },
   "1411": {
@@ -1821,7 +1821,7 @@
   },
   "3002": {
     "en": "Toad",
-    "zh": "蟾蜍",
+    "zh": "{{Toad}}",
     "status": "qwen-mt-plus"
   },
   "3100": {
@@ -2841,7 +2841,7 @@
   },
   "3590": {
     "en": "%s invokes the Mavin Sword!",
-    "zh": "%s 召唤出了马文之剑！",
+    "zh": "%s 召唤出了{{Mavin}}之剑！",
     "status": "qwen-mt-plus"
   },
   "3591": {
@@ -3046,7 +3046,7 @@
   },
   "3631": {
     "en": "%s invokes the Curse of the Mavin!",
-    "zh": "%s 施放了马文的诅咒！",
+    "zh": "%s 施放了{{Mavin}}的诅咒！",
     "status": "qwen-mt-plus"
   },
   "3632": {
@@ -4601,7 +4601,7 @@
   },
   "5506": {
     "en": "The Samurai is the swiftest of swordsmen, and as a shugenja is able to learn spells of the fire magic variety",
-    "zh": "武士是剑术最快的高手，身为修验者还能学习火系法术。",
+    "zh": "{{Samurai}}是剑术最快的高手，身为修验者还能学习火系法术。",
     "status": "qwen-mt-plus"
   },
   "5507": {
@@ -4621,7 +4621,7 @@
   },
   "5510": {
     "en": "The Ninja is the master of the night, adept at Kung Fu, acquiring thief skills, and is able to learn the magic of the dark",
-    "zh": "忍者是黑夜的主宰，擅长功夫，掌握盗贼技能，并能学习黑暗魔法。",
+    "zh": "{{Ninja}}是黑夜的主宰，擅长功夫，掌握盗贼技能，并能学习黑暗魔法。",
     "status": "qwen-mt-plus"
   },
   "5511": {
@@ -4631,7 +4631,7 @@
   },
   "5512": {
     "en": "The Assassin is the deadliest character of all, with all powers of the Ninja, master of concealment, critical strike, and diabolic magic",
-    "zh": "刺客是所有角色中最致命的，兼具忍者的各项能力，精通潜行、暴击以及恶魔魔法。",
+    "zh": "刺客是所有角色中最致命的，兼具{{Ninja}}的各项能力，精通潜行、暴击以及恶魔魔法。",
     "status": "qwen-mt-plus"
   },
   "5513": {
@@ -5521,17 +5521,17 @@
   },
   "6501": {
     "en": "Gates Of Valeia",
-    "zh": "瓦莱娅之门",
+    "zh": "{{Valeia}}之门",
     "status": "qwen-mt-plus"
   },
   "6502": {
     "en": "Gates Of Valeia",
-    "zh": "瓦莱娅之门",
+    "zh": "{{Valeia}}之门",
     "status": "qwen-mt-plus"
   },
   "6503": {
     "en": "Gates Of Ishad N'ha",
-    "zh": "伊沙德恩哈之门",
+    "zh": "{{Ishad N'ha}}之门",
     "status": "qwen-mt-plus"
   },
   "6504": {
@@ -5551,12 +5551,12 @@
   },
   "6507": {
     "en": "Gates Of Ishad N'ha",
-    "zh": "伊沙德恩哈之门",
+    "zh": "{{Ishad N'ha}}之门",
     "status": "qwen-mt-plus"
   },
   "6508": {
     "en": "Port Of Brimloch Roon",
-    "zh": "布里姆洛赫·鲁恩港",
+    "zh": "{{Brimloch Roon}}港",
     "status": "qwen-mt-plus"
   },
   "6509": {
@@ -5651,7 +5651,7 @@
   },
   "6527": {
     "en": "Port Of Brimloch Roon",
-    "zh": "布里姆洛赫·鲁恩港",
+    "zh": "{{Brimloch Roon}}港",
     "status": "qwen-mt-plus"
   },
   "6528": {
@@ -6166,7 +6166,7 @@
   },
   "8032": {
     "en": "JOIN BUSHI GUILD",
-    "zh": "加入武士公会",
+    "zh": "加入{{Samurai}}公会",
     "status": "qwen-mt-plus"
   },
   "8033": {
@@ -6176,7 +6176,7 @@
   },
   "8034": {
     "en": "EXIT BUSHI DOJO",
-    "zh": "离开武士道场",
+    "zh": "离开{{Samurai}}道场",
     "status": "qwen-mt-plus"
   },
   "8035": {
@@ -6921,12 +6921,12 @@
   },
   "8183": {
     "en": "ENTER BUSHI GUILD",
-    "zh": "进入武士公会",
+    "zh": "进入{{Samurai}}公会",
     "status": "qwen-mt-plus"
   },
   "8184": {
     "en": "BUSHI GUILD",
-    "zh": "武士公会",
+    "zh": "{{Samurai}}公会",
     "status": "qwen-mt-plus"
   },
   "8185": {
@@ -7206,22 +7206,22 @@
   },
   "8500": {
     "en": "%s Is A Level %d Bushi Guild Member",
-    "zh": "%s 是 %d 级武士公会成员",
+    "zh": "%s 是 %d 级{{Samurai}}公会成员",
     "status": "qwen-mt-plus"
   },
   "8501": {
     "en": "%s Must Complete Bushi Guild Quest",
-    "zh": "%s 必须完成武士公会任务",
+    "zh": "%s 必须完成{{Samurai}}公会任务",
     "status": "qwen-mt-plus"
   },
   "8502": {
     "en": "Induct %s Into The Bushi Guild - %d Gold",
-    "zh": "将 %s 授予武士公会 - %d 金币",
+    "zh": "将 %s 授予{{Samurai}}公会 - %d 金币",
     "status": "qwen-mt-plus"
   },
   "8503": {
     "en": "%s Is Not Allowed In The Bushi Guild",
-    "zh": "%s 不被允许进入武士公会",
+    "zh": "%s 不被允许进入{{Samurai}}公会",
     "status": "qwen-mt-plus"
   },
   "8504": {
@@ -7806,7 +7806,7 @@
   },
   "8620": {
     "en": "Exit The Bushi Dojo",
-    "zh": "离开武士道场",
+    "zh": "离开{{Samurai}}道场",
     "status": "qwen-mt-plus"
   },
   "8621": {
@@ -7906,7 +7906,7 @@
   },
   "8640": {
     "en": "Return To Bushi Dojo Main Menu",
-    "zh": "返回武士道场主菜单",
+    "zh": "返回{{Samurai}}道场主菜单",
     "status": "qwen-mt-plus"
   },
   "8641": {
@@ -8111,32 +8111,32 @@
   },
   "8700": {
     "en": "VALEIA",
-    "zh": "瓦莱娅",
+    "zh": "{{Valeia}}",
     "status": "qwen-mt-plus"
   },
   "8701": {
     "en": "ISHAD N'HA",
-    "zh": "伊沙德恩哈",
+    "zh": "{{Ishad N'ha}}",
     "status": "qwen-mt-plus"
   },
   "8702": {
     "en": "BRIMLOCH ROON",
-    "zh": "布里姆洛赫·鲁恩",
+    "zh": "{{Brimloch Roon}}",
     "status": "qwen-mt-plus"
   },
   "8750": {
     "en": "The Village Of Valeia",
-    "zh": "瓦莱娅村",
+    "zh": "{{Valeia}}村",
     "status": "glossary"
   },
   "8751": {
     "en": "The Town Of Ishad N'ha",
-    "zh": "伊沙德恩哈镇",
+    "zh": "{{Ishad N'ha}}镇",
     "status": "qwen-mt-plus"
   },
   "8752": {
     "en": "The Port Of Brimloch Roon",
-    "zh": "布里姆洛赫·鲁恩港",
+    "zh": "{{Brimloch Roon}}港",
     "status": "qwen-mt-plus"
   },
   "8800": {
@@ -8166,7 +8166,7 @@
   },
   "8805": {
     "en": "Temple Of Ishad N'ha",
-    "zh": "伊沙德恩哈神庙",
+    "zh": "{{Ishad N'ha}}神庙",
     "status": "qwen-mt-plus"
   },
   "8806": {
@@ -8276,7 +8276,7 @@
   },
   "8865": {
     "en": "The Bushi Dojo",
-    "zh": "武士道场",
+    "zh": "{{Samurai}}道场",
     "status": "qwen-mt-plus"
   },
   "8866": {
@@ -9326,7 +9326,7 @@
   },
   "9965": {
     "en": "Mavin",
-    "zh": "马文",
+    "zh": "{{Mavin}}",
     "status": "qwen-mt-plus"
   }
 }

@@ -14,6 +14,7 @@ import sys
 sys.path.insert(0, r'D:\wwch\tools')
 from pe_inject import read_pe, patch_jmp, va_to_off
 from x86enc import Asm, EAX, ECX, EDX, EBX, EBP, ESI, EDI
+import glossary
 
 ORIG = r'D:\wwch\backup\deep6.exe.orig'
 OUT = os.environ.get('WW_OUT_EXE', r'D:\wwch\ref\deep6.gbk.exe')
@@ -450,6 +451,7 @@ def main():
     rbytes, _ = build_revstrmax(rev_va, table_va)
     reply_map = json.load(open(r'D:\wwch\ref\draw_map.json',
                                encoding='utf-8'))
+    reply_map = {k: glossary.resolve(v) for k, v in reply_map.items()}
     reply_data_va = rev_va + len(rbytes)
     reply_data_va = (reply_data_va + 3) & ~3
     reply_pad = b'\x00' * (reply_data_va - (rev_va + len(rbytes)))

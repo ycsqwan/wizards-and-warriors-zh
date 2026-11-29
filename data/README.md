@@ -15,6 +15,7 @@
 | `rsp_zh.json` | 回复菜单（rspBuff）译文 | `build_slots.py` |
 | `dat_names_*.json` | 物品 / 怪物 / NPC / 道具名译文 | `build_slots.py` |
 | `slot_map.txt` | `GBK码位 槽号` 两列，共 2598 字 | `build_fontset.py`、`hook_gbk.py` |
+| `glossary.tsv` | 术语表 `en / zh / tier / forbidden / note`；译文可用 `{{en}}` 引用 | `glossary.py`、`check_glossary.py` |
 | `slot_chars.txt` | `GBK码位 字符`，字体生成的字表顺序 | `build_fontset.py` |
 | `manifest.json` | 发布快照清单（文件名、大小、sha256） | `verify_package.py` |
 | `pakwork/*.orig.TXT` | 从原版 PAK 提取的 StringBuff 行（`gm=N M @= 原文`） | `pak_build_full.py` |

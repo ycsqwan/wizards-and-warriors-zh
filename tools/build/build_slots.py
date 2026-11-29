@@ -10,6 +10,9 @@ import json
 import os
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import glossary
+
 ROOT = r'D:\wwch\ref'
 ZH = os.path.join(ROOT, 'zh_full.json')
 EXTRA = [
@@ -29,7 +32,7 @@ DUMMY = '\uFFFD'          # placeholder record at slot 255, never referenced
 
 
 def add_text(chars, text):
-    for c in text or '':
+    for c in glossary.resolve(text) or '':
         if ord(c) > 0x7F:
             chars.add(c)
 
