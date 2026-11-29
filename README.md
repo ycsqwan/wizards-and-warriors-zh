@@ -16,10 +16,29 @@
 | `NPCDATA.PAK` StringBuff | 5516 / 5516 非空条目（7 条源串为空） |
 | `TEXTPAK.000` | 269 / 269 |
 | 字体 | Fusion Pixel 8/10/12px，29 个字体统一 2598 字槽表 |
-| 实机验证 | 铁匠铺购买（含全新启动重进）、Onabe 对话、商店提示文本 |
+| 实机验证 | 铁匠铺购买（含全新启动重进）、Onabe 对话、商店提示文本、战斗日志物品名 |
 | 已知遗留 | 卖出/修理/鉴定/解咒未实测；物品名已随 D6ITEM 中文化，句子内也显示中文 |
 
 历史问题与定位过程见 `docs/技术问题汇总.md`（含铁匠铺 `0x1AE09C` 崩溃的根因）。
+
+## 截图
+
+实机截图，640×480 原始分辨率。
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/01-main-menu.jpg" alt="主菜单"><br><sub>主菜单：开始游戏 / 播放片段 / 片尾字幕 / 退出游戏</sub></td>
+<td width="50%"><img src="docs/screenshots/02-valeia.jpg" alt="瓦莱娅村"><br><sub>瓦莱娅村：世界内消息栏</sub></td>
+</tr>
+<tr>
+<td><img src="docs/screenshots/03-inn.jpg" alt="旅店"><br><sub>旅店：物品标签与价格</sub></td>
+<td><img src="docs/screenshots/04-smithy.jpg" alt="铁匠铺"><br><sub>铁匠铺：物品详情、NPC 对话、购买提示（含中文物品名）</sub></td>
+</tr>
+<tr>
+<td><img src="docs/screenshots/05-shop.jpg" alt="商店"><br><sub>商店：睡眠飞镖与店主对话</sub></td>
+<td><img src="docs/screenshots/06-combat-log.jpg" alt="战斗日志"><br><sub>战斗日志：柳箭等物品名不再回退英文</sub></td>
+</tr>
+</table>
 
 ## 目录结构
 
