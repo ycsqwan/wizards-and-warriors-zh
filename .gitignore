@@ -1,0 +1,39 @@
+# 原版游戏与派生产物：一律不入库
+*.exe
+*.dll
+*.DAT
+*.DAT.orig
+*.PAK
+*.pak
+*.FNT
+*.P16
+*.p16
+*.GAM
+*.DIR
+*.BOL
+*.TOL
+*.FOL
+*.bsp
+*.BSP
+*.mdl
+
+# 字体位图 / 截图 / 发布目录
+ref/fontset*/
+test_full/
+backup/
+release*/
+*.bmp
+*.png
+*.zip
+*.7z
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 编辑器
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

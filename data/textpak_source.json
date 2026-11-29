@@ -1,0 +1,2423 @@
+[
+ {
+  "key": "text:5",
+  "id": 5,
+  "offset": 3232,
+  "length": 144,
+  "en": "The gaping mouth of a giant cave opens as if trying to swallow its next meal... @Cautiously, you enter the darkness of the mysterious cavern...",
+  "max_bytes": 143,
+  "max_cjk": 71
+ },
+ {
+  "key": "text:10",
+  "id": 10,
+  "offset": 3376,
+  "length": 168,
+  "en": "A faint odor wafts up from the depths of the crypt below, the musty smell of the long departed... @Descending into the darkness, you wonder what horrors might await...",
+  "max_bytes": 167,
+  "max_cjk": 83
+ },
+ {
+  "key": "text:15",
+  "id": 15,
+  "offset": 3544,
+  "length": 239,
+  "en": "A faint odor wafts up from the depths of the crypt below, the musty smell of the long departed... @Descending into the darkness, you remember the soft echoes of Gareth's final warning... @`Beware the Mavin Sword, for it will destroy you!'",
+  "max_bytes": 238,
+  "max_cjk": 118
+ },
+ {
+  "key": "text:20",
+  "id": 20,
+  "offset": 3783,
+  "length": 193,
+  "en": "With a guttural moan, the earthy creature slowly dissolves into the moist ground from which it came... @From beneath the underbrush, you see traces of a reddish substance flowing in the mud...",
+  "max_bytes": 192,
+  "max_cjk": 95
+ },
+ {
+  "key": "text:30",
+  "id": 30,
+  "offset": 3976,
+  "length": 200,
+  "en": "A derelict iron gate ominously guards the river channel as it seeps into the shadows of a dingy cavern... @Time seems to have had its way with the gate, weakening the structure with rust and decay...",
+  "max_bytes": 199,
+  "max_cjk": 99
+ },
+ {
+  "key": "text:40",
+  "id": 40,
+  "offset": 4176,
+  "length": 194,
+  "en": "The Hidden Circle has become too much of a nuisance. ]Murder Gorthius, his men, and make an example of these rogues... ]No one shall defy the Black Hand and live to tell about it. ] ]...Elyssia",
+  "max_bytes": 193,
+  "max_cjk": 94
+ },
+ {
+  "key": "text:50",
+  "id": 50,
+  "offset": 4370,
+  "length": 236,
+  "en": "The ancient crypt is sealed by a massive iron door, tightly seamed down the middle... @Close inspection reveals the door has been opened recently, but there is no appearance of a lock, or other mechanism for opening the iron barrier...",
+  "max_bytes": 235,
+  "max_cjk": 117
+ },
+ {
+  "key": "text:60",
+  "id": 60,
+  "offset": 4606,
+  "length": 69,
+  "en": "The river's current is too strong, and forces you back downstream...",
+  "max_bytes": 68,
+  "max_cjk": 34
+ },
+ {
+  "key": "text:70",
+  "id": 70,
+  "offset": 4675,
+  "length": 204,
+  "en": "Several primitive huts arise from the muddy river bed and into the sky above... @The inhabitants of this curious settlement are nowhere to be seen, possibly hidden somewhere within the wooden shanties...",
+  "max_bytes": 203,
+  "max_cjk": 101
+ },
+ {
+  "key": "text:80",
+  "id": 80,
+  "offset": 4879,
+  "length": 121,
+  "en": "Concealed beneath the earth in this secluded brick haven, the riches collected by the wily Gypsies shimmer invitingly...",
+  "max_bytes": 120,
+  "max_cjk": 60
+ },
+ {
+  "key": "text:90",
+  "id": 90,
+  "offset": 5000,
+  "length": 75,
+  "en": "The abandoned raft-house creeks unexpectedly as you enter its open door...",
+  "max_bytes": 74,
+  "max_cjk": 37
+ },
+ {
+  "key": "text:95",
+  "id": 95,
+  "offset": 5075,
+  "length": 65,
+  "en": "In the distance, you spy a wooden raft at rest upon the water...",
+  "max_bytes": 64,
+  "max_cjk": 32
+ },
+ {
+  "key": "text:100",
+  "id": 100,
+  "offset": 5140,
+  "length": 89,
+  "en": "Touching the Magic Toadem Pole, you feel a slight tingling sensation pass through you...",
+  "max_bytes": 88,
+  "max_cjk": 44
+ },
+ {
+  "key": "text:110",
+  "id": 110,
+  "offset": 5229,
+  "length": 147,
+  "en": "As the last remnants of the evil Offspring seep into the earth, a faint chorus of croaks and ribits can be heard from over the distant treetops...",
+  "max_bytes": 146,
+  "max_cjk": 73
+ },
+ {
+  "key": "text:120",
+  "id": 120,
+  "offset": 5376,
+  "length": 149,
+  "en": "The sinister Temple of the Serpent Cult looms before you... @No telling what kind of obscene rituals might be taking place within its scaly walls...",
+  "max_bytes": 148,
+  "max_cjk": 73
+ },
+ {
+  "key": "text:130",
+  "id": 130,
+  "offset": 5525,
+  "length": 151,
+  "en": "Behind you, a sudden flurry of battle and a rash of cries can be heard erupting from the small enclave where you had just left Gorthius and his men...",
+  "max_bytes": 150,
+  "max_cjk": 75
+ },
+ {
+  "key": "text:140",
+  "id": 140,
+  "offset": 5676,
+  "length": 69,
+  "en": "In the clearing stands a peaceful, radiant figure carved of stone...",
+  "max_bytes": 68,
+  "max_cjk": 34
+ },
+ {
+  "key": "text:500",
+  "id": 500,
+  "offset": 5745,
+  "length": 265,
+  "en": "The stars of the night sky look down upon you, as if a thousand eyes watching... @And though the air is filled with the murmurs of the forest, your ears can only hear the distant echo of Gareth's final warning... @`Beware the Mavin Sword, for it will destroy you!'",
+  "max_bytes": 264,
+  "max_cjk": 131
+ },
+ {
+  "key": "text:1000",
+  "id": 1000,
+  "offset": 6010,
+  "length": 95,
+  "en": "The crystal gemstone slowly begins to move, drawn by an unseen force toward the unusual rod...",
+  "max_bytes": 94,
+  "max_cjk": 47
+ },
+ {
+  "key": "text:1010",
+  "id": 1010,
+  "offset": 6105,
+  "length": 189,
+  "en": "An inscription on the locket reads: ]'And they prayed before her graven image, singing, ]SANCTUS KERAH, ]BLESSED BE KERAH, ]And the Angel appeared before them, and their way made clear...'",
+  "max_bytes": 188,
+  "max_cjk": 92
+ },
+ {
+  "key": "text:1020",
+  "id": 1020,
+  "offset": 6294,
+  "length": 116,
+  "en": "The statue of an angelic figure keeps vigilance over the chamber, its expression a poise born of divine serenity...",
+  "max_bytes": 115,
+  "max_cjk": 57
+ },
+ {
+  "key": "text:1025",
+  "id": 1025,
+  "offset": 6410,
+  "length": 116,
+  "en": "The statue of an angelic figure keeps vigilance over the chamber, its expression a poise born of divine serenity...",
+  "max_bytes": 115,
+  "max_cjk": 57
+ },
+ {
+  "key": "text:1030",
+  "id": 1030,
+  "offset": 6526,
+  "length": 121,
+  "en": "The stairway has collapsed, but it is difficult to tell whether this is the result of something natural, or otherwise...",
+  "max_bytes": 120,
+  "max_cjk": 60
+ },
+ {
+  "key": "text:1040",
+  "id": 1040,
+  "offset": 6647,
+  "length": 275,
+  "en": "As the corpse of F'Lokis Ra falls to the ground, a bright gold necklace spurts out from beneath the decayed wrappings... @It almost seems to have exploded from his chest, as if repulsed by some powerful force suddenly released from whatever magic had bonded them together...",
+  "max_bytes": 274,
+  "max_cjk": 136
+ },
+ {
+  "key": "text:1050",
+  "id": 1050,
+  "offset": 6922,
+  "length": 110,
+  "en": "Just out of reach beyond the rusted grate, a few glimmering objects lie resting at the bottom of the canal...",
+  "max_bytes": 109,
+  "max_cjk": 54
+ },
+ {
+  "key": "text:1060",
+  "id": 1060,
+  "offset": 7032,
+  "length": 184,
+  "en": "Two pristine urns engraved with strange runes stand perched inside the chamber... @Upon the face of each urn you read the following: @'Two Paths To Follow But Only One May You Choose'",
+  "max_bytes": 183,
+  "max_cjk": 90
+ },
+ {
+  "key": "text:1065",
+  "id": 1065,
+  "offset": 7216,
+  "length": 178,
+  "en": "A pristine urn engraved with strange runes stands perched beside the gate... @Upon the face of the urn you read the following: @'Two Paths To Follow But Only One May You Choose'",
+  "max_bytes": 177,
+  "max_cjk": 87
+ },
+ {
+  "key": "text:1070",
+  "id": 1070,
+  "offset": 7394,
+  "length": 103,
+  "en": "Mosaic letters on the floor read: @BATHE FRISSOL @The mesmerizing pool of liquid beckons invitingly...",
+  "max_bytes": 102,
+  "max_cjk": 50
+ },
+ {
+  "key": "text:1080",
+  "id": 1080,
+  "offset": 7497,
+  "length": 82,
+  "en": "Etched in the cold stone above the doorway, an inscription reads: @TOMB OF NIVIUS",
+  "max_bytes": 81,
+  "max_cjk": 40
+ },
+ {
+  "key": "text:1090",
+  "id": 1090,
+  "offset": 7579,
+  "length": 70,
+  "en": "Etched above the stone doorway, an inscription reads: ]TOMB OF ARTHOS",
+  "max_bytes": 69,
+  "max_cjk": 34
+ },
+ {
+  "key": "text:1100",
+  "id": 1100,
+  "offset": 7649,
+  "length": 70,
+  "en": "Etched above the stone doorway, an inscription reads: ]TOMB OF MASTUS",
+  "max_bytes": 69,
+  "max_cjk": 34
+ },
+ {
+  "key": "text:1110",
+  "id": 1110,
+  "offset": 7719,
+  "length": 123,
+  "en": "Etched above the stone doorway, an inscription reads: ]TOMB OF ... @No other name appears after the partial inscription...",
+  "max_bytes": 122,
+  "max_cjk": 60
+ },
+ {
+  "key": "text:1120",
+  "id": 1120,
+  "offset": 7842,
+  "length": 199,
+  "en": "As the ancient spirit fades into the shadows, a sense of foreboding evil pervades the chamber... @You feel something terrible has happened, as if the dead were whispering to you a dreadful secret...",
+  "max_bytes": 198,
+  "max_cjk": 98
+ },
+ {
+  "key": "text:1130",
+  "id": 1130,
+  "offset": 8041,
+  "length": 156,
+  "en": "The devious spectre dissolves into ethereal matter, creating a gentle breeze within the corridor... @Suddenly, the remnants of the ghost begin to reform...",
+  "max_bytes": 155,
+  "max_cjk": 77
+ },
+ {
+  "key": "text:1135",
+  "id": 1135,
+  "offset": 8197,
+  "length": 63,
+  "en": "Within the strange chamber, an ethereal mist begins to form...",
+  "max_bytes": 62,
+  "max_cjk": 31
+ },
+ {
+  "key": "text:1140",
+  "id": 1140,
+  "offset": 8260,
+  "length": 149,
+  "en": "As you enter the Mausoleum's interior sanctum, the curious scent of fresh earth assails your nostrils, followed by an uneasy twinge of foreboding...",
+  "max_bytes": 148,
+  "max_cjk": 74
+ },
+ {
+  "key": "text:1150",
+  "id": 1150,
+  "offset": 8409,
+  "length": 94,
+  "en": "Concealed within the flames of the burning pyre, a strange colored object catches your eye...",
+  "max_bytes": 93,
+  "max_cjk": 46
+ },
+ {
+  "key": "text:1200",
+  "id": 1200,
+  "offset": 8503,
+  "length": 80,
+  "en": "Across the chamber stands an unmoving figure, wrapped in cloth rotted yellow...",
+  "max_bytes": 79,
+  "max_cjk": 39
+ },
+ {
+  "key": "text:1210",
+  "id": 1210,
+  "offset": 8583,
+  "length": 126,
+  "en": "Small bits of bone lie scattered throughout the burial pit, a mass grave for those too poor for more fitting accomodations...",
+  "max_bytes": 125,
+  "max_cjk": 62
+ },
+ {
+  "key": "text:1220",
+  "id": 1220,
+  "offset": 8709,
+  "length": 95,
+  "en": "Strange fires billow up from the ground before you, the flames searing hot as you approach....",
+  "max_bytes": 94,
+  "max_cjk": 47
+ },
+ {
+  "key": "text:1230",
+  "id": 1230,
+  "offset": 8804,
+  "length": 186,
+  "en": "A channel of water floods the large canal before you, and nearby a delapidated dock lies partially collapsed... @Perhaps an explanation for this underground moat lies somewhere ahead...",
+  "max_bytes": 185,
+  "max_cjk": 92
+ },
+ {
+  "key": "text:1240",
+  "id": 1240,
+  "offset": 8990,
+  "length": 70,
+  "en": "Engraved in bold letters above the doorway you read: @ASYLON MORBIDUS",
+  "max_bytes": 69,
+  "max_cjk": 34
+ },
+ {
+  "key": "text:2000",
+  "id": 2000,
+  "offset": 9060,
+  "length": 26,
+  "en": "The Golden Serpent snaps!",
+  "max_bytes": 25,
+  "max_cjk": 12
+ },
+ {
+  "key": "text:2005",
+  "id": 2005,
+  "offset": 9086,
+  "length": 45,
+  "en": "The Golden Serpent dispenses aromatic cones!",
+  "max_bytes": 44,
+  "max_cjk": 22
+ },
+ {
+  "key": "text:2010",
+  "id": 2010,
+  "offset": 9131,
+  "length": 284,
+  "en": "Upon the engraved book atop the altar, you read the following words: ]THE SERVANT OF THE SERPENT @As the Serpent charms, the Servant bows... @While the Serpent schemes, the Servant dreams... @As the Serpent sleeps, the Servant waits... @When the Serpent strikes, the Servant prays...",
+  "max_bytes": 283,
+  "max_cjk": 139
+ },
+ {
+  "key": "text:2015",
+  "id": 2015,
+  "offset": 9415,
+  "length": 179,
+  "en": "As you ascend through the dreary temple corridor, a cold chill passes down your spine... @It seems that every stone has been painstakingly placed in a dull repetitious pattern...",
+  "max_bytes": 178,
+  "max_cjk": 88
+ },
+ {
+  "key": "text:2020",
+  "id": 2020,
+  "offset": 9594,
+  "length": 107,
+  "en": "As the incense is placed upon the brazier, the multicolored cones erupt into a pillar of fragrant smoke...",
+  "max_bytes": 106,
+  "max_cjk": 53
+ },
+ {
+  "key": "text:2025",
+  "id": 2025,
+  "offset": 9701,
+  "length": 158,
+  "en": "As the yellowish Spider Nectar is poured over the smoking coals, twin pillars of flame burst from the giant Serpent's eyes and ignite a halo of magic fire...",
+  "max_bytes": 157,
+  "max_cjk": 78
+ },
+ {
+  "key": "text:2030",
+  "id": 2030,
+  "offset": 9859,
+  "length": 115,
+  "en": "As you wave the Serpent's Wand above the burning pyre, something odd begins to form within the halo of the fire...",
+  "max_bytes": 114,
+  "max_cjk": 57
+ },
+ {
+  "key": "text:2040",
+  "id": 2040,
+  "offset": 9974,
+  "length": 224,
+  "en": "The golden figure of a serpent is surrounded by candles in a vivid display of reverence... @Studying the icon for a moment, you notice a small slit cut into a basket at its base, perhaps serving some unscrupulous purpose...",
+  "max_bytes": 223,
+  "max_cjk": 111
+ },
+ {
+  "key": "text:2050",
+  "id": 2050,
+  "offset": 10198,
+  "length": 190,
+  "en": "Sculpted with a venomous stare, a giant stone Serpent's Head watches over the temple sanctum... @Though sealed tightly shut, it is apparent the jaws of the marble beast were made to open...",
+  "max_bytes": 189,
+  "max_cjk": 94
+ },
+ {
+  "key": "text:2060",
+  "id": 2060,
+  "offset": 10388,
+  "length": 142,
+  "en": "Within the crux of the torture chamber, a wooden wheel sits upon a strange contraption which appears to be used for some sadistic practice...",
+  "max_bytes": 141,
+  "max_cjk": 70
+ },
+ {
+  "key": "text:2070",
+  "id": 2070,
+  "offset": 10530,
+  "length": 140,
+  "en": "With an obscene squish, the spider's egg is crushed beneath the jaws of the grind stone, sending the unborn remains into the drain below...",
+  "max_bytes": 139,
+  "max_cjk": 69
+ },
+ {
+  "key": "text:2080",
+  "id": 2080,
+  "offset": 10670,
+  "length": 117,
+  "en": "A thick pungent substance slowly drips from an archaic pipe fixture and lines the inner wall of the rusted trough...",
+  "max_bytes": 116,
+  "max_cjk": 58
+ },
+ {
+  "key": "text:2090",
+  "id": 2090,
+  "offset": 10787,
+  "length": 237,
+  "en": "Within the Temple Library, wooden shelves full of books and ancient tomes line the walls... @Several of the shelves possess a small hollow niche... @Studying the strange configuration, you suspect the room contains a deceitful scheme...",
+  "max_bytes": 236,
+  "max_cjk": 117
+ },
+ {
+  "key": "text:2100",
+  "id": 2100,
+  "offset": 11024,
+  "length": 235,
+  "en": "Striking the earth with a resounding 'thud', you rise to your feet, slightly winded from the fall... @In the next room you detect something massive moving about... @It appears to be advancing to investigate your imprudent commotion...",
+  "max_bytes": 234,
+  "max_cjk": 116
+ },
+ {
+  "key": "text:2110",
+  "id": 2110,
+  "offset": 11259,
+  "length": 167,
+  "en": "The hideously foul Naga trembles with a final shutter... @Looking over her coiled corpse, you wonder what will happen once the Snake Worshippers learn of your deed...",
+  "max_bytes": 166,
+  "max_cjk": 82
+ },
+ {
+  "key": "text:2120",
+  "id": 2120,
+  "offset": 11426,
+  "length": 199,
+  "en": "As if tranquilized by the mysterious liquid, the Naga Queen keels over in a deep sleep... @And though the Potion appears to have subdued the serpent, it is uncertain how long its effect will last...",
+  "max_bytes": 198,
+  "max_cjk": 98
+ },
+ {
+  "key": "text:2130",
+  "id": 2130,
+  "offset": 11625,
+  "length": 233,
+  "en": "With a confused look upon her face, the foolish priestess stumbles to the ground and dies... @Upon the floor beside her rests the 'Masque of Death', an unsuspected but fitting twist upon the name of the apparently powerless relic...",
+  "max_bytes": 232,
+  "max_cjk": 115
+ },
+ {
+  "key": "text:2140",
+  "id": 2140,
+  "offset": 11858,
+  "length": 63,
+  "en": "The mighty jaws of the giant Serpent's Head open invitingly...",
+  "max_bytes": 62,
+  "max_cjk": 31
+ },
+ {
+  "key": "text:2150",
+  "id": 2150,
+  "offset": 11921,
+  "length": 106,
+  "en": "As the coin clinks into the slot, each door within the chamber emits a strange click but fails to open...",
+  "max_bytes": 105,
+  "max_cjk": 52
+ },
+ {
+  "key": "text:2160",
+  "id": 2160,
+  "offset": 12027,
+  "length": 83,
+  "en": "As the coin clinks into the slot, you hear one of the giant doors begin to open...",
+  "max_bytes": 82,
+  "max_cjk": 41
+ },
+ {
+  "key": "text:2170",
+  "id": 2170,
+  "offset": 12110,
+  "length": 134,
+  "en": "From beyond the steel gate, a menacing hiss echoes throughout the temple corridor, the sound of something wicked and quite massive...",
+  "max_bytes": 133,
+  "max_cjk": 66
+ },
+ {
+  "key": "text:2180",
+  "id": 2180,
+  "offset": 12244,
+  "length": 199,
+  "en": "The Temple's Entrees]...Monkey Stew...]...Fondue Ala Monkey...]...Chilled Monkey Brain On Lettuce Plate...]...Sauteed Monkey Paws...]...Fried Monkey In Vinegar...]]The Servant Is Always Thankful!...",
+  "max_bytes": 198,
+  "max_cjk": 95
+ },
+ {
+  "key": "text:2190",
+  "id": 2190,
+  "offset": 12443,
+  "length": 136,
+  "en": "Upon the granite floor, a small chute descends into darkness...@It is much too small to fit through, and thus its purpose is unclear...",
+  "max_bytes": 135,
+  "max_cjk": 67
+ },
+ {
+  "key": "text:2200",
+  "id": 2200,
+  "offset": 12579,
+  "length": 119,
+  "en": "Entering the great Serpent Auditorium, you note that it is strangely still, save for one lone figure upon the stage...",
+  "max_bytes": 118,
+  "max_cjk": 59
+ },
+ {
+  "key": "text:2210",
+  "id": 2210,
+  "offset": 12698,
+  "length": 83,
+  "en": "Descending into the gritty chamber, you catch a scent of soot and burning flesh...",
+  "max_bytes": 82,
+  "max_cjk": 41
+ },
+ {
+  "key": "text:2220",
+  "id": 2220,
+  "offset": 12781,
+  "length": 53,
+  "en": "Atop the gate you read the following: @SERPENT HOLDS",
+  "max_bytes": 52,
+  "max_cjk": 25
+ },
+ {
+  "key": "text:3000",
+  "id": 3000,
+  "offset": 12834,
+  "length": 84,
+  "en": "Upon the letter, there are only strange colored markings, impossible to decipher...",
+  "max_bytes": 83,
+  "max_cjk": 41
+ },
+ {
+  "key": "text:3010",
+  "id": 3010,
+  "offset": 12918,
+  "length": 250,
+  "en": "As you approach the hidden coppice, the foul stench of burnt flesh guides you to a mangled and singed body resting upon a leafy grave... @Lying beside the body is a leather scroll case, untouched by whatever flame incinerated the unlucky traveler...",
+  "max_bytes": 249,
+  "max_cjk": 124
+ },
+ {
+  "key": "text:3020",
+  "id": 3020,
+  "offset": 13168,
+  "length": 189,
+  "en": "A cold and uninviting chill seeps from the crumbling stone of the entry hall... @It is as if the walls themselves disapprove of your presence, a sense that the living are unwelcome here...",
+  "max_bytes": 188,
+  "max_cjk": 93
+ },
+ {
+  "key": "text:3025",
+  "id": 3025,
+  "offset": 13357,
+  "length": 268,
+  "en": "The majestic fortress of Shurugeon Castle still stands defiant of those who would invade its towering walls... @And though tales of the legendary battles once fought here still inspire awe and wonder, its stones were abandoned long ago, left to fall in silent ruin...",
+  "max_bytes": 267,
+  "max_cjk": 133
+ },
+ {
+  "key": "text:3030",
+  "id": 3030,
+  "offset": 13625,
+  "length": 146,
+  "en": "With a painful gasp, the wounded Sorcerer embraces death... @His final whispered words his only legacy... @'Help me to finish what must be done!'",
+  "max_bytes": 145,
+  "max_cjk": 71
+ },
+ {
+  "key": "text:3040",
+  "id": 3040,
+  "offset": 13771,
+  "length": 216,
+  "en": "The musty odor of sweat and moisture reeks within the walls of the cave passage... @Echoing throughout the stony substrate, the sounds of picks and chisels can be heard, the monotonous melody of a hard day's work...",
+  "max_bytes": 215,
+  "max_cjk": 107
+ },
+ {
+  "key": "text:3050",
+  "id": 3050,
+  "offset": 13987,
+  "length": 104,
+  "en": "* By Order of King Freyedies * ]This Writ provides access to the Stout Kingdom and all Mines therein...",
+  "max_bytes": 103,
+  "max_cjk": 51
+ },
+ {
+  "key": "text:3060",
+  "id": 3060,
+  "offset": 14091,
+  "length": 301,
+  "en": "The strange hovel seems to have been lived-in up until a moment ago... @The air smells of fresh stew, the alluring scent of a home-cooked meal... @Perhaps the inhabitants have merely hidden from your presence... @Or possibly they were ambushed by some unknown danger which lurks within these hills...",
+  "max_bytes": 300,
+  "max_cjk": 148
+ },
+ {
+  "key": "text:3070",
+  "id": 3070,
+  "offset": 14392,
+  "length": 160,
+  "en": "A dilapidated rope bridge hangs suspended from the ceiling of the cavern... @It seems to be stable, though it is apparent it has not been used for some time...",
+  "max_bytes": 159,
+  "max_cjk": 79
+ },
+ {
+  "key": "text:3080",
+  "id": 3080,
+  "offset": 14552,
+  "length": 213,
+  "en": "Resting upon its altar of gold and stone, the Mavin Sword shimmers with a spectacle of divine brilliance... @The legendary sword seems to possess a magnitude of power beyond any ever beheld by your mortal eyes...",
+  "max_bytes": 212,
+  "max_cjk": 105
+ },
+ {
+  "key": "text:3090",
+  "id": 3090,
+  "offset": 14765,
+  "length": 239,
+  "en": "Taking the prophetic blade within hand, you are reminded of those few who have stood in this place before you... @And you wonder just how the blade will affect your destiny... @And for how long will you be able to keep your sacred oath...",
+  "max_bytes": 238,
+  "max_cjk": 118
+ },
+ {
+  "key": "text:3100",
+  "id": 3100,
+  "offset": 15004,
+  "length": 152,
+  "en": "As the giant two-headed wonder falls to the earth, a small golden lamp tumbles loose from its satchel... @Clearly, the cyclops has no use for it now...",
+  "max_bytes": 151,
+  "max_cjk": 75
+ },
+ {
+  "key": "text:3110",
+  "id": 3110,
+  "offset": 15156,
+  "length": 127,
+  "en": "The stone wall of the castle is covered with thick green algae, making it extremely slippery and nearly impossible to climb...",
+  "max_bytes": 126,
+  "max_cjk": 63
+ },
+ {
+  "key": "text:3115",
+  "id": 3115,
+  "offset": 15283,
+  "length": 118,
+  "en": "The stone walls of the castle are covered with thick green algae, making it quite slippery and impossible to climb...",
+  "max_bytes": 117,
+  "max_cjk": 58
+ },
+ {
+  "key": "text:3120",
+  "id": 3120,
+  "offset": 15401,
+  "length": 87,
+  "en": "A large portion of the stone wall has crumbled away, revealing the castle courtyard...",
+  "max_bytes": 86,
+  "max_cjk": 43
+ },
+ {
+  "key": "text:3200",
+  "id": 3200,
+  "offset": 15488,
+  "length": 145,
+  "en": "As the strange manbeast dies, distant howls begin to echo throughout the forest, grieving wolves perhaps bidding farewell to a fallen comrade...",
+  "max_bytes": 144,
+  "max_cjk": 72
+ },
+ {
+  "key": "text:3210",
+  "id": 3210,
+  "offset": 15633,
+  "length": 175,
+  "en": "A large tunnel burrows deep into the rocky face of the mountain... @Undoubtedly the Stout Mines of local lore, though no one appears to be about and it seems eerily silent...",
+  "max_bytes": 174,
+  "max_cjk": 86
+ },
+ {
+  "key": "text:3220",
+  "id": 3220,
+  "offset": 15808,
+  "length": 196,
+  "en": "High atop the mountainside, the mouth of a giant cavern opens wide... @Protected by a sheer rock face too steep to climb, the Dragon's Spire seems a perfect roost for any behemoth that can fly...",
+  "max_bytes": 195,
+  "max_cjk": 97
+ },
+ {
+  "key": "text:3230",
+  "id": 3230,
+  "offset": 16004,
+  "length": 79,
+  "en": "A narrow passage descends into the mountain, like the hole of a giant snake...",
+  "max_bytes": 78,
+  "max_cjk": 39
+ },
+ {
+  "key": "text:3240",
+  "id": 3240,
+  "offset": 16083,
+  "length": 68,
+  "en": "A cold wind rushes past, unnerving, and chilling you to the bone...",
+  "max_bytes": 67,
+  "max_cjk": 33
+ },
+ {
+  "key": "text:4000",
+  "id": 4000,
+  "offset": 16151,
+  "length": 281,
+  "en": "At the top of the tower stairs, the soft fragrance of burning candles and aromatic incense invades your nostrils... @Six golden pilasters, arranged to form a ceremonial circle, stretch toward the ceiling, as if reaching to grasp something invisible within the sweet-scented air...",
+  "max_bytes": 280,
+  "max_cjk": 139
+ },
+ {
+  "key": "text:4010",
+  "id": 4010,
+  "offset": 16432,
+  "length": 51,
+  "en": "Etched in the stone wall is a single word: @ARMORY",
+  "max_bytes": 50,
+  "max_cjk": 24
+ },
+ {
+  "key": "text:4020",
+  "id": 4020,
+  "offset": 16483,
+  "length": 179,
+  "en": "A horrid stench of decay permeates the dungeon cell block... @No doubt the lingering aftermath of the neglected prisoners who were left to rot and die within the dreadful cage...",
+  "max_bytes": 178,
+  "max_cjk": 88
+ },
+ {
+  "key": "text:4030",
+  "id": 4030,
+  "offset": 16662,
+  "length": 198,
+  "en": "Mercy, mercy... It has been four days since the darkness fell upon Castle Shurugeon.  We are prisoners in our own castle.  There must be a way to escape.  I fear I will soon be too weak to write...",
+  "max_bytes": 197,
+  "max_cjk": 98
+ },
+ {
+  "key": "text:4040",
+  "id": 4040,
+  "offset": 16860,
+  "length": 48,
+  "en": "Only within death shall the true light be seen.",
+  "max_bytes": 47,
+  "max_cjk": 23
+ },
+ {
+  "key": "text:4050",
+  "id": 4050,
+  "offset": 16908,
+  "length": 57,
+  "en": "Festering sickness shall choke the weak within its grip.",
+  "max_bytes": 56,
+  "max_cjk": 28
+ },
+ {
+  "key": "text:4060",
+  "id": 4060,
+  "offset": 16965,
+  "length": 45,
+  "en": "Without the light, the soul may wander free.",
+  "max_bytes": 44,
+  "max_cjk": 22
+ },
+ {
+  "key": "text:4070",
+  "id": 4070,
+  "offset": 17010,
+  "length": 68,
+  "en": "The face is born corrupt, for it shall conceal the darkened spirit.",
+  "max_bytes": 67,
+  "max_cjk": 33
+ },
+ {
+  "key": "text:4080",
+  "id": 4080,
+  "offset": 17078,
+  "length": 63,
+  "en": "The passions birthed from ivory shall delight the inner beast.",
+  "max_bytes": 62,
+  "max_cjk": 31
+ },
+ {
+  "key": "text:4090",
+  "id": 4090,
+  "offset": 17141,
+  "length": 284,
+  "en": "From the points of the arcane circle, arcs of lightning rush inward and engulf the evil Masque, binding it and the five elements together... @In a moment, all that remains is the glowing Masque... @Its expression has taken on a wicked gleam, as if it were suddenly, somehow, alive...",
+  "max_bytes": 283,
+  "max_cjk": 140
+ },
+ {
+  "key": "text:4100",
+  "id": 4100,
+  "offset": 17425,
+  "length": 283,
+  "en": "Nefarious black arms reach from the Masque and grab the demonic fiend with wicked embrace... @Shrieking in terror, the malignant spirit struggles to free itself... @And then suddenly, it is sucked into the mouth of the evil Masque, vanishing into oblivion as if it had never been...",
+  "max_bytes": 282,
+  "max_cjk": 140
+ },
+ {
+  "key": "text:4105",
+  "id": 4105,
+  "offset": 17708,
+  "length": 318,
+  "en": "As Haleabus falls to the chamber floor mortally wounded, nefarious black tentacles emerge from the unholy Masque and wrap the demonic fiend with wicked embrace... @Like some sinister beast who has come to feed, the diabolical arms of the Masque slowly devour his corpse, until at last the demon Haleabus is no more...",
+  "max_bytes": 317,
+  "max_cjk": 158
+ },
+ {
+  "key": "text:4110",
+  "id": 4110,
+  "offset": 18026,
+  "length": 228,
+  "en": "With a solemn and peaceful gaze in his eyes, D'Soto turns and fades into the shadows of Shurugeon Castle... @His soul has endured a century of torment at the hands of the fiend, and you pray he has, at long last, found peace...",
+  "max_bytes": 227,
+  "max_cjk": 113
+ },
+ {
+  "key": "text:4120",
+  "id": 4120,
+  "offset": 18254,
+  "length": 191,
+  "en": "Covered in thick and wooly cobwebs, a skeleton rests beyond the gate against the wall of the next chamber... @It seems oddly perched, staring out with a curious, almost pained, expression...",
+  "max_bytes": 190,
+  "max_cjk": 94
+ },
+ {
+  "key": "text:4125",
+  "id": 4125,
+  "offset": 18445,
+  "length": 226,
+  "en": "As the skeleton collapses into a heap of bones upon the floor, you would swear that a smile momentarily flashed across its face... @You get the feeling the old bones had been waiting to pull that lever for a very long time...",
+  "max_bytes": 225,
+  "max_cjk": 112
+ },
+ {
+  "key": "text:4130",
+  "id": 4130,
+  "offset": 18671,
+  "length": 160,
+  "en": "A stalwart iron gate guards the contents of the castle cell... @There appears to be no simple way to raise the gate, perhaps a deterant for would be theives...",
+  "max_bytes": 159,
+  "max_cjk": 79
+ },
+ {
+  "key": "text:4140",
+  "id": 4140,
+  "offset": 18831,
+  "length": 171,
+  "en": "A small hole has been dug into the cell floor and extends into the sewer below... @It would seem that at least one prisoner was able to escape the confines of his cage...",
+  "max_bytes": 170,
+  "max_cjk": 84
+ },
+ {
+  "key": "text:4200",
+  "id": 4200,
+  "offset": 19002,
+  "length": 112,
+  "en": "Scores of old wooden bunks line the walls of the chamber, barracks for the soldiers who were garrisoned here...",
+  "max_bytes": 111,
+  "max_cjk": 55
+ },
+ {
+  "key": "text:4210",
+  "id": 4210,
+  "offset": 19114,
+  "length": 62,
+  "en": "The once calm waters of the pool begin to churn and bubble...",
+  "max_bytes": 61,
+  "max_cjk": 30
+ },
+ {
+  "key": "text:4220",
+  "id": 4220,
+  "offset": 19176,
+  "length": 56,
+  "en": "You have an eerie feeling that someone is behind you...",
+  "max_bytes": 55,
+  "max_cjk": 27
+ },
+ {
+  "key": "text:4230",
+  "id": 4230,
+  "offset": 19232,
+  "length": 83,
+  "en": "The dungeon chamber lies dark and still, and a biting chill nips at your senses...",
+  "max_bytes": 82,
+  "max_cjk": 41
+ },
+ {
+  "key": "text:5000",
+  "id": 5000,
+  "offset": 19315,
+  "length": 232,
+  "en": "Chiseled inside a massive chunk of buried marble, the elegant throne room of the Stout kingdom glows with majestic splendor... @Regal sentries stand guard, ready to protect their king from intrusion by unwanted or uncivil guests...",
+  "max_bytes": 231,
+  "max_cjk": 115
+ },
+ {
+  "key": "text:5010",
+  "id": 5010,
+  "offset": 19547,
+  "length": 139,
+  "en": "Once endlessly aggravated by the constant axe and pick of the Stout, the stone walls of this corridor now lie abandoned to the darkness...",
+  "max_bytes": 138,
+  "max_cjk": 69
+ },
+ {
+  "key": "text:5020",
+  "id": 5020,
+  "offset": 19686,
+  "length": 138,
+  "en": "Enough riches for a dozen kings lies amassed within the magnificent vault, no doubt an irresistible temptation for the greedy at heart...",
+  "max_bytes": 137,
+  "max_cjk": 68
+ },
+ {
+  "key": "text:5030",
+  "id": 5030,
+  "offset": 19824,
+  "length": 206,
+  "en": "Two old and decrepit trolleys, once used to haul ore, sit atop corroded tracks... @The smell of deep earth permeates the moist air around you, perhaps hinting at the depths of the caverns that lie below...",
+  "max_bytes": 205,
+  "max_cjk": 102
+ },
+ {
+  "key": "text:5040",
+  "id": 5040,
+  "offset": 20030,
+  "length": 96,
+  "en": "Sulfurous fumes overwhelm you as the heat from the molten fire makes it difficult to breathe...",
+  "max_bytes": 95,
+  "max_cjk": 47
+ },
+ {
+  "key": "text:5050",
+  "id": 5050,
+  "offset": 20126,
+  "length": 169,
+  "en": "As King Freyedies collapses, a sadistic laugh echoes throughout the throne room, the sound of something otherworldly perhaps amused by the death of the noble monarch...",
+  "max_bytes": 168,
+  "max_cjk": 84
+ },
+ {
+  "key": "text:5060",
+  "id": 5060,
+  "offset": 20295,
+  "length": 113,
+  "en": "Covered in thick rust and corrosion, the trolley release mechanism appears to be broken and in need of repair...",
+  "max_bytes": 112,
+  "max_cjk": 56
+ },
+ {
+  "key": "text:5070",
+  "id": 5070,
+  "offset": 20408,
+  "length": 208,
+  "en": "A strange force within the water pulls you to the floor of the eerie pond... @Struggling to free yourself in the dark pool, you notice that all of your gold is being drawn down into the murky depths below...",
+  "max_bytes": 207,
+  "max_cjk": 103
+ },
+ {
+  "key": "text:5080",
+  "id": 5080,
+  "offset": 20616,
+  "length": 203,
+  "en": "The King's vault is filled with chests of gold and precious gems, all within arm's reach... @Although there is no one present to witness your forbidden entry, you feel as though you are being watched...",
+  "max_bytes": 202,
+  "max_cjk": 100
+ },
+ {
+  "key": "text:5090",
+  "id": 5090,
+  "offset": 20819,
+  "length": 86,
+  "en": "A shallow pool of crystal clear water illuminates the cavern with a tranquil light...",
+  "max_bytes": 85,
+  "max_cjk": 42
+ },
+ {
+  "key": "text:5100",
+  "id": 5100,
+  "offset": 20905,
+  "length": 191,
+  "en": "Stacks of marble tombstones decorate the abandoned cavern... @Inspecting the stones closely, it seems they do not belong here, perhaps deviously taken from their natural graves, elsewhere...",
+  "max_bytes": 190,
+  "max_cjk": 94
+ },
+ {
+  "key": "text:5110",
+  "id": 5110,
+  "offset": 21096,
+  "length": 138,
+  "en": "Several workers toil diligantly, striking the walls of the mine with sturdy rage, tearing the glittering gems from their earthly shell...",
+  "max_bytes": 137,
+  "max_cjk": 68
+ },
+ {
+  "key": "text:5120",
+  "id": 5120,
+  "offset": 21234,
+  "length": 88,
+  "en": "Within the Stout King's private chamber, several valuable treasures rest undisturbed...",
+  "max_bytes": 87,
+  "max_cjk": 43
+ },
+ {
+  "key": "text:5130",
+  "id": 5130,
+  "offset": 21322,
+  "length": 112,
+  "en": "You discover an iridescent metal blob within the pile of carbon ore, harder than steel and cold to the touch...",
+  "max_bytes": 111,
+  "max_cjk": 55
+ },
+ {
+  "key": "text:6000",
+  "id": 6000,
+  "offset": 21434,
+  "length": 196,
+  "en": "Closely inspecting the primitive cage, it seems to be of sturdy construction... @Perhaps this is not the first time an unsuspecting visitor has fallen prey to the witch hag's terrible trickery...",
+  "max_bytes": 195,
+  "max_cjk": 97
+ },
+ {
+  "key": "text:6010",
+  "id": 6010,
+  "offset": 21630,
+  "length": 192,
+  "en": "Inside the ancient chamber, a primitive idol lords over a bed of burning boogre bones... @Even from the far corner of the room, it is apparent the eyes of the strange Aku are following you...",
+  "max_bytes": 191,
+  "max_cjk": 95
+ },
+ {
+  "key": "text:6020",
+  "id": 6020,
+  "offset": 21822,
+  "length": 148,
+  "en": "The horrid rumble of S'Keser Da's bellowing snore echoes mightily throughout the hag queen's private chamber, a grim reminder of what lies ahead...",
+  "max_bytes": 147,
+  "max_cjk": 73
+ },
+ {
+  "key": "text:6030",
+  "id": 6030,
+  "offset": 21970,
+  "length": 209,
+  "en": "Kegs of a strange green brew line the back wall of what appears to be a tavern counter... @It seems the inhabitants of this prison have found a way to amuse themselves despite the horror of their condition...",
+  "max_bytes": 208,
+  "max_cjk": 103
+ },
+ {
+  "key": "text:6040",
+  "id": 6040,
+  "offset": 22179,
+  "length": 178,
+  "en": "Resting on one finger of a whittled skeleton is a ruby ring... @The ring seems to be the only remnant of the skeleton which has not been dissolved by the giant insect's venom...",
+  "max_bytes": 177,
+  "max_cjk": 88
+ },
+ {
+  "key": "text:6050",
+  "id": 6050,
+  "offset": 22357,
+  "length": 165,
+  "en": "As you enter the Arena, the Boogre spectators begin to chant and shout excitedly... @It is apparent that someone, or something, is about to accept your challenge...",
+  "max_bytes": 164,
+  "max_cjk": 81
+ },
+ {
+  "key": "text:6060",
+  "id": 6060,
+  "offset": 22522,
+  "length": 82,
+  "en": "After stepping through the chamber doorway, you feel light-headed and unsteady...",
+  "max_bytes": 81,
+  "max_cjk": 40
+ },
+ {
+  "key": "text:6065",
+  "id": 6065,
+  "offset": 22604,
+  "length": 110,
+  "en": "After stepping through the chamber doorway, you feel light-headed and unsteady, followed by a searing pain...",
+  "max_bytes": 109,
+  "max_cjk": 54
+ },
+ {
+  "key": "text:6070",
+  "id": 6070,
+  "offset": 22714,
+  "length": 204,
+  "en": "As if a strange and chaotic dream were coming to an end, the crazed Boogre hag stumbles to the ground and dies... @But the hag's curse still remains unbroken, possibly her last cruel unforgiving trick...",
+  "max_bytes": 203,
+  "max_cjk": 101
+ },
+ {
+  "key": "text:6080",
+  "id": 6080,
+  "offset": 22918,
+  "length": 191,
+  "en": "Stone slabs cut into the wall appear at various heights throughout this empty chamber... @Upon the walls, circular stone structures protect small holes cut deep within the granite surface...",
+  "max_bytes": 190,
+  "max_cjk": 94
+ },
+ {
+  "key": "text:6090",
+  "id": 6090,
+  "offset": 23109,
+  "length": 200,
+  "en": "The bizarre Aku idol vomits a twinkling cloud, surrounding you within a haze of swirling stars... @The strange magic has broken the hag's terrible curse, transforming you back to your natural form...",
+  "max_bytes": 199,
+  "max_cjk": 99
+ },
+ {
+  "key": "text:6100",
+  "id": 6100,
+  "offset": 23309,
+  "length": 171,
+  "en": "Small cages are cut into the walls of the dingy chamber... @Perhaps this is where the Boogre hag tosses those prisoners too stupid to cooperate with her fiendish plans...",
+  "max_bytes": 170,
+  "max_cjk": 84
+ },
+ {
+  "key": "text:6110",
+  "id": 6110,
+  "offset": 23480,
+  "length": 112,
+  "en": "Several constructed obstacles dance with lethal animation, a test of the Boogre's physical prowess, no doubt...",
+  "max_bytes": 111,
+  "max_cjk": 55
+ },
+ {
+  "key": "text:6120",
+  "id": 6120,
+  "offset": 23592,
+  "length": 176,
+  "en": "With a solid 'thud', you hit the hardened earth... @Having fallen victim to the trap, you glance around and quickly note that you seem to be imprisoned in some kind of cage...",
+  "max_bytes": 175,
+  "max_cjk": 87
+ },
+ {
+  "key": "text:6130",
+  "id": 6130,
+  "offset": 23768,
+  "length": 182,
+  "en": "A crude figurine hewn from stone sits atop a pedestal... @Dried flowers, squashed insects and a few brew casks are laid at its base, apparently put there as some kind of offering...",
+  "max_bytes": 181,
+  "max_cjk": 90
+ },
+ {
+  "key": "text:6140",
+  "id": 6140,
+  "offset": 23950,
+  "length": 103,
+  "en": "Placing the Boogre's Brew at the foot of the stone idol, you are overcome with a tingling sensation...",
+  "max_bytes": 102,
+  "max_cjk": 51
+ },
+ {
+  "key": "text:6150",
+  "id": 6150,
+  "offset": 24053,
+  "length": 110,
+  "en": "Entering the giant chamber, you sense that it is a place of congregation, a temple for exotic Boogre rites...",
+  "max_bytes": 109,
+  "max_cjk": 54
+ },
+ {
+  "key": "text:7000",
+  "id": 7000,
+  "offset": 24163,
+  "length": 147,
+  "en": "Several crates marked with Stout runes lay broken and empty on the cavern floor... @The wood appears rotten, as if abandoned here some time ago...",
+  "max_bytes": 146,
+  "max_cjk": 72
+ },
+ {
+  "key": "text:7010",
+  "id": 7010,
+  "offset": 24310,
+  "length": 209,
+  "en": "The intense heat of the Firebeast's flame forces you back into the cavern passage, burning your armor and skin alike... @Perhaps there is another way to get beyond this mechanical terror of bronze and fire...",
+  "max_bytes": 208,
+  "max_cjk": 103
+ },
+ {
+  "key": "text:7020",
+  "id": 7020,
+  "offset": 24519,
+  "length": 147,
+  "en": "The wooden bridge once spanned this fiery chasm, but it appears to have been damaged by the intense heat rising up from the molten depths below...",
+  "max_bytes": 146,
+  "max_cjk": 73
+ },
+ {
+  "key": "text:7030",
+  "id": 7030,
+  "offset": 24666,
+  "length": 193,
+  "en": "An unusual mechanism constructed of several wooden gears pulls against a thick rope extending into the cavern below... @It appears to operate in complete defiance of all known physical laws...",
+  "max_bytes": 192,
+  "max_cjk": 95
+ },
+ {
+  "key": "text:7040",
+  "id": 7040,
+  "offset": 24859,
+  "length": 225,
+  "en": "Surging from the darkness above, a cascading waterfall tumbles into the cavern stream... @The rushing sound of the flowing water echoes throughout the cave, an entrancing rustle to soothe any fear of what might lie beyond...",
+  "max_bytes": 224,
+  "max_cjk": 111
+ },
+ {
+  "key": "text:7050",
+  "id": 7050,
+  "offset": 25084,
+  "length": 89,
+  "en": "From beyond the great metallic door, the muffled sound of breathing is barely audible...",
+  "max_bytes": 88,
+  "max_cjk": 44
+ },
+ {
+  "key": "text:7060",
+  "id": 7060,
+  "offset": 25173,
+  "length": 145,
+  "en": "The Bronze Firebeast slowly recedes back into the cave passage from which it came... @It seems the lever has disabled the mechanized guardian...",
+  "max_bytes": 144,
+  "max_cjk": 71
+ },
+ {
+  "key": "text:7070",
+  "id": 7070,
+  "offset": 25318,
+  "length": 225,
+  "en": "The passage wall has caved in, and a giant boulder blocks the tunnel from further exploration... @Closely inspecting the ground, you observe recent footsteps in the dirt leading both in and out of the collapsed passageway...",
+  "max_bytes": 224,
+  "max_cjk": 111
+ },
+ {
+  "key": "text:7080",
+  "id": 7080,
+  "offset": 25543,
+  "length": 150,
+  "en": "Despite the intensity of the Firebeast's flames, the Dragon Armor protects your huddle, allowing you to pass the Bronze machine that breathes fire...",
+  "max_bytes": 149,
+  "max_cjk": 74
+ },
+ {
+  "key": "text:7090",
+  "id": 7090,
+  "offset": 25693,
+  "length": 126,
+  "en": "Touching the Divine Sigil of the Earth Oracle to the fallen boulder, you watch in wonder as the giant stone begins to move...",
+  "max_bytes": 125,
+  "max_cjk": 62
+ },
+ {
+  "key": "text:7100",
+  "id": 7100,
+  "offset": 25819,
+  "length": 200,
+  "en": "On each side of the bridge, the giant waterfall rushes by, plummeting into the depths far below... @Perhaps there is another way to discover what lies at the bottom... @And then again, perhaps not...",
+  "max_bytes": 199,
+  "max_cjk": 98
+ },
+ {
+  "key": "text:7105",
+  "id": 7105,
+  "offset": 26019,
+  "length": 112,
+  "en": "Beneath you, another bridge spans between the twin cascades, and you ponder the wisdom of taking a short cut...",
+  "max_bytes": 111,
+  "max_cjk": 55
+ },
+ {
+  "key": "text:7110",
+  "id": 7110,
+  "offset": 26131,
+  "length": 91,
+  "en": "The current of the underground stream is swift, and you struggle to navigate its waters...",
+  "max_bytes": 90,
+  "max_cjk": 45
+ },
+ {
+  "key": "text:7120",
+  "id": 7120,
+  "offset": 26222,
+  "length": 125,
+  "en": "The crystal underground lake seems bottomless, and you wonder what lost treasures might perchance be lying upon its floor...",
+  "max_bytes": 124,
+  "max_cjk": 62
+ },
+ {
+  "key": "text:7130",
+  "id": 7130,
+  "offset": 26347,
+  "length": 81,
+  "en": "Scratched in the rock of the cave wall, you see these cryptic runes:  @DoOH ImOM",
+  "max_bytes": 80,
+  "max_cjk": 39
+ },
+ {
+  "key": "text:7140",
+  "id": 7140,
+  "offset": 26428,
+  "length": 250,
+  "en": "Inside the inventor's cavern grotto, you spy several closed chests... @Though an easy temptation, you know that stealing from the blind is one thing, but stealing from someone with a friend who is a twenty ton inferno and can fly is quite another...",
+  "max_bytes": 249,
+  "max_cjk": 124
+ },
+ {
+  "key": "text:7150",
+  "id": 7150,
+  "offset": 26678,
+  "length": 97,
+  "en": "The scent of wild berries and green leaves is mingled in a slight breeze coming from up ahead...",
+  "max_bytes": 96,
+  "max_cjk": 48
+ },
+ {
+  "key": "text:7160",
+  "id": 7160,
+  "offset": 26775,
+  "length": 150,
+  "en": "The great green dragon is most impressive, and you suddenly realize why the little inventor gets so few visitors here inside his mountain bungalow...",
+  "max_bytes": 149,
+  "max_cjk": 74
+ },
+ {
+  "key": "text:8000",
+  "id": 8000,
+  "offset": 26925,
+  "length": 123,
+  "en": "An eerie darkness reaches out from the chamber as a deathly chill runs down your spine... @Perhaps an intuitive warning...",
+  "max_bytes": 122,
+  "max_cjk": 60
+ },
+ {
+  "key": "text:8010",
+  "id": 8010,
+  "offset": 27048,
+  "length": 193,
+  "en": "A stalwart breeze rushes past as you enter the chamber doorway... @Giant steel blades swirl about in a razor-like display of mincing carnage, their jagged edges caked with a dried red thick...",
+  "max_bytes": 192,
+  "max_cjk": 95
+ },
+ {
+  "key": "text:8020",
+  "id": 8020,
+  "offset": 27241,
+  "length": 89,
+  "en": "- Scroll of Banishing - ]To the horrors of this world shall I take thee into darkness...",
+  "max_bytes": 88,
+  "max_cjk": 43
+ },
+ {
+  "key": "text:8030",
+  "id": 8030,
+  "offset": 27330,
+  "length": 156,
+  "en": "Across the room stands an altar carved of stone, and upon its crest you spy a strange object... @The object looks like a Cross, or a Figure of some kind...",
+  "max_bytes": 155,
+  "max_cjk": 77
+ },
+ {
+  "key": "text:8040",
+  "id": 8040,
+  "offset": 27486,
+  "length": 148,
+  "en": "Passageways seem to diverge in every direction as you journey through the labyrinth, their destination vague and no doubt purposefully deceitful...",
+  "max_bytes": 147,
+  "max_cjk": 73
+ },
+ {
+  "key": "text:8050",
+  "id": 8050,
+  "offset": 27634,
+  "length": 192,
+  "en": "From beyond the grand doors, you hear the haunting sounds of strange music... @As you listen more intently, the music seems dirge-like and dreary, as if each note a sting of painful sorrow...",
+  "max_bytes": 191,
+  "max_cjk": 95
+ },
+ {
+  "key": "text:8060",
+  "id": 8060,
+  "offset": 27826,
+  "length": 184,
+  "en": "Without warning, the bridge tips to one side, throwing you into the murky waters below... @As you aright yourself in the foul sewage, you feel a slight current tugging you westward...",
+  "max_bytes": 183,
+  "max_cjk": 91
+ },
+ {
+  "key": "text:8070",
+  "id": 8070,
+  "offset": 28010,
+  "length": 226,
+  "en": "As if the sands of time had ceased their downward march, you replay the encounter again and again within your mind... @The cry from the Lich resounds with new found clarity, the death of a thousand souls screaming in unity...",
+  "max_bytes": 225,
+  "max_cjk": 112
+ },
+ {
+  "key": "text:8080",
+  "id": 8080,
+  "offset": 28236,
+  "length": 145,
+  "en": "Beneath the scrolling platforms and swinging blades lies a pool of befouled and putrid water, perhaps tainted by the curse of the undead Lich...",
+  "max_bytes": 144,
+  "max_cjk": 72
+ },
+ {
+  "key": "text:8090",
+  "id": 8090,
+  "offset": 28381,
+  "length": 202,
+  "en": "Floating upon the fiery surface of the molten lava, the metallic beam appears difficult to cross and unstable... @You feel the heat beneath you licking up from the magma, searing hot and very deadly...",
+  "max_bytes": 201,
+  "max_cjk": 100
+ },
+ {
+  "key": "text:8100",
+  "id": 8100,
+  "offset": 28583,
+  "length": 177,
+  "en": "Suspended from the ceiling are several stone slabs arranged at varying heights... @In the center of the room lies a massive stone pillar, oddly positioned and quite peculiar...",
+  "max_bytes": 176,
+  "max_cjk": 87
+ },
+ {
+  "key": "text:8110",
+  "id": 8110,
+  "offset": 28760,
+  "length": 179,
+  "en": "The Grand Chamber of the castle was once quite resplendant, though its tapestries have long faded, and its wealth fallen vacant save for the occasional echo of scampering rats...",
+  "max_bytes": 178,
+  "max_cjk": 89
+ },
+ {
+  "key": "text:8120",
+  "id": 8120,
+  "offset": 28939,
+  "length": 85,
+  "en": "Entering the small sanctum, you are immediately filled with a premonition of evil...",
+  "max_bytes": 84,
+  "max_cjk": 42
+ },
+ {
+  "key": "text:8130",
+  "id": 8130,
+  "offset": 29024,
+  "length": 120,
+  "en": "As the lumbering two-headed giant finally falls to the ground, you spy a small golden object dropping from its pouch...",
+  "max_bytes": 119,
+  "max_cjk": 59
+ },
+ {
+  "key": "text:8140",
+  "id": 8140,
+  "offset": 29144,
+  "length": 151,
+  "en": "Entering the private study of the ancient Lich, you tremble in anticipation of the wonderous artifacts he has no doubt collected over the centuries...",
+  "max_bytes": 150,
+  "max_cjk": 75
+ },
+ {
+  "key": "text:8150",
+  "id": 8150,
+  "offset": 29295,
+  "length": 65,
+  "en": "Mounds of treasure and boxes of gold litter the chamber floor...",
+  "max_bytes": 64,
+  "max_cjk": 32
+ },
+ {
+  "key": "text:8160",
+  "id": 8160,
+  "offset": 29360,
+  "length": 158,
+  "en": "As the last of the vampires slowly dissolves, you reflect on the fate of poor Adrianna, trapped here for all these years... @Friends can be so unforgiving...",
+  "max_bytes": 157,
+  "max_cjk": 78
+ },
+ {
+  "key": "text:9000",
+  "id": 9000,
+  "offset": 29518,
+  "length": 126,
+  "en": "The gentle voice of the Mermaiden resounds clearly within your mind, apparently by means of some strange magical telepathy...",
+  "max_bytes": 125,
+  "max_cjk": 62
+ },
+ {
+  "key": "text:9010",
+  "id": 9010,
+  "offset": 29644,
+  "length": 183,
+  "en": "The old and rusted cart crumbles unexpectedly from the strain of motion... @A metal rail gives way and strikes the sandy floor far below, possibly alerting others to your presence...",
+  "max_bytes": 182,
+  "max_cjk": 90
+ },
+ {
+  "key": "text:9020",
+  "id": 9020,
+  "offset": 29827,
+  "length": 118,
+  "en": "The Library balcony once held books of lore and method, but now it rests abandoned, save for a single golden chest...",
+  "max_bytes": 117,
+  "max_cjk": 58
+ },
+ {
+  "key": "text:9030",
+  "id": 9030,
+  "offset": 29945,
+  "length": 193,
+  "en": "As you enter the corridor, a large pillar collapses and crashes through the stone wall... @No doubt many years under the stress of the shifting sea has weakened these ancient stone edifices...",
+  "max_bytes": 192,
+  "max_cjk": 95
+ },
+ {
+  "key": "text:9040",
+  "id": 9040,
+  "offset": 30138,
+  "length": 157,
+  "en": "Close inspection of the lift reveals large teeth marks embedded in its wooden floor, but little other evidence of what might have taken the enormous bite...",
+  "max_bytes": 156,
+  "max_cjk": 78
+ },
+ {
+  "key": "text:9050",
+  "id": 9050,
+  "offset": 30295,
+  "length": 138,
+  "en": "Strong currents rush in from the dark shafts in the city wall... @Swimming against the gale waters would seem to be an impossible task...",
+  "max_bytes": 137,
+  "max_cjk": 68
+ },
+ {
+  "key": "text:9060",
+  "id": 9060,
+  "offset": 30433,
+  "length": 247,
+  "en": "Within the ancient chest you find one of the Lost Tablets, quietly resting upon a pillow of gossamer fabric... @As you gaze upon it, a sense of divine purpose arises within you, as if you were witness to a small revelation of some greater plan...",
+  "max_bytes": 246,
+  "max_cjk": 122
+ },
+ {
+  "key": "text:9065",
+  "id": 9065,
+  "offset": 30680,
+  "length": 111,
+  "en": "Within the ancient chest you find one of the Lost Tablets, quietly resting upon a pillow of gossamer fabric...",
+  "max_bytes": 110,
+  "max_cjk": 55
+ },
+ {
+  "key": "text:9070",
+  "id": 9070,
+  "offset": 30791,
+  "length": 257,
+  "en": "Stooped by her fanatical devotion to an uncaring Lord Cet, the deceptive doppelganger merely sinks to the ocean floor and dies... @Staring at the fallen figure, you muse upon how often such a fate seems to befall those who would make fashion of betrayal...",
+  "max_bytes": 256,
+  "max_cjk": 127
+ },
+ {
+  "key": "text:9100",
+  "id": 9100,
+  "offset": 31048,
+  "length": 85,
+  "en": "The massive doorway is tightly sealed... @Perhaps a way to open it lies elsewhere...",
+  "max_bytes": 84,
+  "max_cjk": 41
+ },
+ {
+  "key": "text:9110",
+  "id": 9110,
+  "offset": 31133,
+  "length": 175,
+  "en": "Giant metal cages occupy the four quadrants of the chamber... @You try not to imagine what your last moments would be like should you accidently become captured inside one...",
+  "max_bytes": 174,
+  "max_cjk": 86
+ },
+ {
+  "key": "text:9120",
+  "id": 9120,
+  "offset": 31308,
+  "length": 91,
+  "en": "You eyes swell and your chest heaves as the twenty foot Mother of Crabs turns to attack...",
+  "max_bytes": 90,
+  "max_cjk": 45
+ },
+ {
+  "key": "text:10000",
+  "id": 10000,
+  "offset": 31399,
+  "length": 188,
+  "en": "Eroded by time and wind, a massive pillar finally collapses into dust from the strain of its own burdensome weight... @A thick cloud soon fills the room, making it difficult to breathe...",
+  "max_bytes": 187,
+  "max_cjk": 93
+ },
+ {
+  "key": "text:10010",
+  "id": 10010,
+  "offset": 31587,
+  "length": 104,
+  "en": "The Baboon figurine attaches itself to the marble pedestal, as if drawn there by some invisible hand...",
+  "max_bytes": 103,
+  "max_cjk": 51
+ },
+ {
+  "key": "text:10020",
+  "id": 10020,
+  "offset": 31691,
+  "length": 167,
+  "en": "A warm odorless breeze gusts from the shadows of the gaping pit before you... @Looking down into the darkness, you ponder what might lie below, living or otherwise...",
+  "max_bytes": 166,
+  "max_cjk": 82
+ },
+ {
+  "key": "text:10030",
+  "id": 10030,
+  "offset": 31858,
+  "length": 193,
+  "en": "When the Idol is placed upon the Shrine, a loud grinding noise fills the air... @Directly in front of the Shrine, a pillar of stone arises from the pool of water, extending into the ceiling...",
+  "max_bytes": 192,
+  "max_cjk": 95
+ },
+ {
+  "key": "text:10040",
+  "id": 10040,
+  "offset": 32051,
+  "length": 167,
+  "en": "At the far side of the room, a ceremonial altar seems to sparkle with a radiant light... @Gazing at the sacramental dais, you wonder what its true purpose might be...",
+  "max_bytes": 166,
+  "max_cjk": 82
+ },
+ {
+  "key": "text:10050",
+  "id": 10050,
+  "offset": 32218,
+  "length": 133,
+  "en": "From a small crack in the ceiling of the Shrine, a narrow beam of light pierces the darkness and glimmers off the golden pedestal...",
+  "max_bytes": 132,
+  "max_cjk": 66
+ },
+ {
+  "key": "text:10060",
+  "id": 10060,
+  "offset": 32351,
+  "length": 122,
+  "en": "Elegantly poised in the sacred antechamber, a magnificent altar decorated in gold and silver draws your eye invitingly...",
+  "max_bytes": 121,
+  "max_cjk": 60
+ },
+ {
+  "key": "text:10070",
+  "id": 10070,
+  "offset": 32473,
+  "length": 253,
+  "en": "As the Divine Light from the heavens reaches the Sacred Urn, it suddenly shatters, spreading its ashen contents across the altar... @As if by magic, the powdery substance begins to congeal upon the sacred table, shaping itself into the form of a man...",
+  "max_bytes": 252,
+  "max_cjk": 125
+ },
+ {
+  "key": "text:10080",
+  "id": 10080,
+  "offset": 32726,
+  "length": 133,
+  "en": "Having fallen into the sandy pit, you glance about the small chamber and notice the stone buttons which seem to beckon your touch...",
+  "max_bytes": 132,
+  "max_cjk": 66
+ },
+ {
+  "key": "text:10090",
+  "id": 10090,
+  "offset": 32859,
+  "length": 187,
+  "en": "Close inspection of the wall exposes a stone that seems out of place... @As you press your weight against the block, it moves aside, revealing a passage that appears recently traveled...",
+  "max_bytes": 186,
+  "max_cjk": 92
+ },
+ {
+  "key": "text:10100",
+  "id": 10100,
+  "offset": 33046,
+  "length": 218,
+  "en": "Thousands of exotic runes embellish the walls of the antiquitous chamber... @And though you are unsure as to the meaning of the strange symbols, the colorful markings nonetheless bring delight as you gaze upon them...",
+  "max_bytes": 217,
+  "max_cjk": 108
+ },
+ {
+  "key": "text:10110",
+  "id": 10110,
+  "offset": 33264,
+  "length": 102,
+  "en": "A distant stairway ascends into the murky darkness, perhaps leading to some fortuitous destination...",
+  "max_bytes": 101,
+  "max_cjk": 50
+ },
+ {
+  "key": "text:10120",
+  "id": 10120,
+  "offset": 33366,
+  "length": 119,
+  "en": "Engraved upon the Altar, various scenes depict pairs of monkeyish creatures in all sorts of odd and contorted poses...",
+  "max_bytes": 118,
+  "max_cjk": 59
+ },
+ {
+  "key": "text:10130",
+  "id": 10130,
+  "offset": 33485,
+  "length": 113,
+  "en": "As the huge golem at last shudders and crumbles to the ground, you glean why they are called Temple Guardians...",
+  "max_bytes": 112,
+  "max_cjk": 56
+ },
+ {
+  "key": "text:10140",
+  "id": 10140,
+  "offset": 33598,
+  "length": 372,
+  "en": "A strange golden altar inhabits the chamber floor, a marvel of eccentric ornamentation... @You study it carefully, and after a moment comes a possible hint of recognition... @It is a Mystic Portal, spoken of in tales about the ancient ones... @According to legend, the Mystic Portal was a magic bridge between two diffent lands... @You wonder where this one might lead...",
+  "max_bytes": 371,
+  "max_cjk": 183
+ },
+ {
+  "key": "text:10150",
+  "id": 10150,
+  "offset": 33970,
+  "length": 70,
+  "en": "Despite all your efforts, the Portal does not appear to be working...",
+  "max_bytes": 69,
+  "max_cjk": 34
+ },
+ {
+  "key": "text:11000",
+  "id": 11000,
+  "offset": 34040,
+  "length": 188,
+  "en": "As you set the last of the Magical Tablets into its place in the wall, a low rumble begins to quake the chamber... @The gigantic doors begin to part but soon cease their forward motion...",
+  "max_bytes": 187,
+  "max_cjk": 93
+ },
+ {
+  "key": "text:11010",
+  "id": 11010,
+  "offset": 34228,
+  "length": 170,
+  "en": "The foul stench of decomposing flesh reeks throughout the hallway of the ancient castle... @The repugnant air is cold and crisp, and burns your lungs with each breath...",
+  "max_bytes": 169,
+  "max_cjk": 84
+ },
+ {
+  "key": "text:11020",
+  "id": 11020,
+  "offset": 34398,
+  "length": 160,
+  "en": "In the distance through the azure veil of the ocean, you discern the shimmering remnants of a sunken city, aglow with an aura of surreal and tranquil beauty...",
+  "max_bytes": 159,
+  "max_cjk": 79
+ },
+ {
+  "key": "text:11030",
+  "id": 11030,
+  "offset": 34558,
+  "length": 242,
+  "en": "The strange markings etched upon the Pyramid walls appear to be arranged in a particular, although elusive, pattern... @Three segments of the runed partition are missing, perhaps removed by curious scholars or some other intrusive faction...",
+  "max_bytes": 241,
+  "max_cjk": 120
+ },
+ {
+  "key": "text:11040",
+  "id": 11040,
+  "offset": 34800,
+  "length": 113,
+  "en": "Radiating throughout the entry chamber of the Shrine, a magical Aegis harbors the sanctum from unwanted entry...",
+  "max_bytes": 112,
+  "max_cjk": 56
+ },
+ {
+  "key": "text:11050",
+  "id": 11050,
+  "offset": 34913,
+  "length": 172,
+  "en": "The magic aura of the Aegis begins to dissipate, slowly releasing its grip upon the chamber walls... @Then, with a sudden crash like shattering glass, the aura vanishes...",
+  "max_bytes": 171,
+  "max_cjk": 85
+ },
+ {
+  "key": "text:11060",
+  "id": 11060,
+  "offset": 35085,
+  "length": 153,
+  "en": "In the far distance, a Warship approaches... @Hoisted atop its wooden mast you spy a black flag with skull and bones, menacingly wavering in the wind...",
+  "max_bytes": 152,
+  "max_cjk": 75
+ },
+ {
+  "key": "text:11070",
+  "id": 11070,
+  "offset": 35238,
+  "length": 201,
+  "en": "With a sudden jolt, the Warship comes to a halt in the water... @As there is no obvious cause for the lack of mobility, you suspect an answer to this curious predicament might lie beneath the waves...",
+  "max_bytes": 200,
+  "max_cjk": 99
+ },
+ {
+  "key": "text:11080",
+  "id": 11080,
+  "offset": 35439,
+  "length": 136,
+  "en": "Diligently working in the chilling depths of the water, you finally entice the ship to break free from the sandbar holding it at bay...",
+  "max_bytes": 135,
+  "max_cjk": 67
+ },
+ {
+  "key": "text:11090",
+  "id": 11090,
+  "offset": 35575,
+  "length": 149,
+  "en": "The great door seems to be sealed shut... @Perhaps the thieves who built this dig gave up their crusade here, unable to open the majestic barrier...",
+  "max_bytes": 148,
+  "max_cjk": 73
+ },
+ {
+  "key": "text:11100",
+  "id": 11100,
+  "offset": 35724,
+  "length": 43,
+  "en": "Ahead of you lies the great endless sea...",
+  "max_bytes": 42,
+  "max_cjk": 21
+ },
+ {
+  "key": "text:11110",
+  "id": 11110,
+  "offset": 35767,
+  "length": 165,
+  "en": "Upon emerging from the Shrine, you see that thieves have been working to open up this secret escape passage... @Probably lucky for them they were so unsuccessful...",
+  "max_bytes": 164,
+  "max_cjk": 81
+ },
+ {
+  "key": "text:11150",
+  "id": 11150,
+  "offset": 35932,
+  "length": 164,
+  "en": "Erupting from the desert like some sinister oasis of stone, the great Pyramid Tomb of Lord Cet Ude D'wa Kahn casts its looming shadow over the surrounding sands...",
+  "max_bytes": 163,
+  "max_cjk": 81
+ },
+ {
+  "key": "text:11160",
+  "id": 11160,
+  "offset": 36096,
+  "length": 117,
+  "en": "Almost buried by the sands of time on this Enchanted Isle, a magnificent Temple Shrine towers upward into the sky...",
+  "max_bytes": 116,
+  "max_cjk": 58
+ },
+ {
+  "key": "text:11170",
+  "id": 11170,
+  "offset": 36213,
+  "length": 196,
+  "en": "In the clearing just ahead, you behold a gigantic four-legged beast whose three serpentine heads rise far above the treetops... @It is the legendary Hydra, and it is guarding the mountain pass...",
+  "max_bytes": 195,
+  "max_cjk": 97
+ },
+ {
+  "key": "text:11180",
+  "id": 11180,
+  "offset": 36409,
+  "length": 84,
+  "en": "At the foot of the hills, an endless sea of desert sand stretches out before you...",
+  "max_bytes": 83,
+  "max_cjk": 41
+ },
+ {
+  "key": "text:11190",
+  "id": 11190,
+  "offset": 36493,
+  "length": 161,
+  "en": "With a final 'Argh!', Bloodbeard the Pirate, the meanest, most bloodthirstiest scourge of all the known seas, falls spitting and cursing into the sand to die...",
+  "max_bytes": 160,
+  "max_cjk": 80
+ },
+ {
+  "key": "text:11200",
+  "id": 11200,
+  "offset": 36654,
+  "length": 64,
+  "en": "Anchored off the pier, a small ship stands ready to set sail...",
+  "max_bytes": 63,
+  "max_cjk": 31
+ },
+ {
+  "key": "text:11210",
+  "id": 11210,
+  "offset": 36718,
+  "length": 71,
+  "en": "Anchored just off the shore, a pirate ship stands ready to set sail...",
+  "max_bytes": 70,
+  "max_cjk": 35
+ },
+ {
+  "key": "text:11220",
+  "id": 11220,
+  "offset": 36789,
+  "length": 91,
+  "en": "A pleasant scent tickles your nose, and makes you smile as you enter the peaceful grove...",
+  "max_bytes": 90,
+  "max_cjk": 45
+ },
+ {
+  "key": "text:11230",
+  "id": 11230,
+  "offset": 36880,
+  "length": 204,
+  "en": "According to the legend, when you catch a Leprechaun he gives you all his gold... @Standing before the mischievous puck's treasure, you hope it's been quite some time since anyone last nabbed this one...",
+  "max_bytes": 203,
+  "max_cjk": 101
+ },
+ {
+  "key": "text:11240",
+  "id": 11240,
+  "offset": 37084,
+  "length": 122,
+  "en": "An ancient fountain softly trickles within the nascent grove, its peaceful waters offering the promise of cool refresh...",
+  "max_bytes": 121,
+  "max_cjk": 60
+ },
+ {
+  "key": "text:11250",
+  "id": 11250,
+  "offset": 37206,
+  "length": 264,
+  "en": "Like some demonic vision from a witch's dream, a giant Skull Castle sits perched atop the blackrock crag... @You remember childhood tales about a lost island and skull fortress, and they always seemed to end in words like 'Death', 'Disease' and 'Dismemberment'...",
+  "max_bytes": 263,
+  "max_cjk": 131
+ },
+ {
+  "key": "text:11260",
+  "id": 11260,
+  "offset": 37470,
+  "length": 83,
+  "en": "Upon the island shore, you spot a beached shipwreck that shall set sail no more...",
+  "max_bytes": 82,
+  "max_cjk": 41
+ },
+ {
+  "key": "text:12000",
+  "id": 12000,
+  "offset": 37553,
+  "length": 205,
+  "en": "The unholy metal door does not budge, as if sealed by the weight of a thousand stones... @The vexing words uttered from the lips of the Dark Lord echo through your mind... @'You will remain here forever!'",
+  "max_bytes": 204,
+  "max_cjk": 101
+ },
+ {
+  "key": "text:12010",
+  "id": 12010,
+  "offset": 37758,
+  "length": 114,
+  "en": "As the last undead mummy collapses into dust, a slight breeze fills the corridor with a fetid and pungent odor...",
+  "max_bytes": 113,
+  "max_cjk": 56
+ },
+ {
+  "key": "text:12020",
+  "id": 12020,
+  "offset": 37872,
+  "length": 294,
+  "en": "From the tranquil pool, a divine presence emanates throughout the chamber... @Mosaic letters on the floor read: @POOL OF UNSPEAKABLE HOLINESS @It seems these waters are used to wash away any vestige of goodness and purity which might otherwise infect the evil denizens of the Pharoah's tomb...",
+  "max_bytes": 293,
+  "max_cjk": 145
+ },
+ {
+  "key": "text:12030",
+  "id": 12030,
+  "offset": 38166,
+  "length": 223,
+  "en": "The enchanting Portal glows for a moment, and then begins to draw bolts of magical energy from you... @It soon stops, however, and is suddenly still once more... @Perhaps it needs more energy, more bodies surrounding it...",
+  "max_bytes": 222,
+  "max_cjk": 110
+ },
+ {
+  "key": "text:12035",
+  "id": 12035,
+  "offset": 38389,
+  "length": 223,
+  "en": "The enchanting Portal glows for a moment, and then begins to draw bolts of magical energy from everyone... @It soon stops however, and then is still once more... @Perhaps it needs more energy, more bodies surrounding it...",
+  "max_bytes": 222,
+  "max_cjk": 110
+ },
+ {
+  "key": "text:12040",
+  "id": 12040,
+  "offset": 38612,
+  "length": 91,
+  "en": "An eerie sense of death pervades the chamber, growing stronger with each passing moment...",
+  "max_bytes": 90,
+  "max_cjk": 45
+ },
+ {
+  "key": "text:12050",
+  "id": 12050,
+  "offset": 38703,
+  "length": 102,
+  "en": "Suddenly the floor collapses beneath your feet, and you plunge into the darkness which lurks below...",
+  "max_bytes": 101,
+  "max_cjk": 50
+ },
+ {
+  "key": "text:12060",
+  "id": 12060,
+  "offset": 38805,
+  "length": 88,
+  "en": "This wall does not appear as solid as most, perhaps weakened over the course of time...",
+  "max_bytes": 87,
+  "max_cjk": 43
+ },
+ {
+  "key": "text:12070",
+  "id": 12070,
+  "offset": 38893,
+  "length": 149,
+  "en": "From the distant chamber you hear a strange commotion... @The dry scrape of stone against stone... @And then the footsteps of something unwelcome...",
+  "max_bytes": 148,
+  "max_cjk": 73
+ },
+ {
+  "key": "text:12080",
+  "id": 12080,
+  "offset": 39042,
+  "length": 329,
+  "en": "As you drop the Lich's Heart into the dark burning flames, the Black Fire crackles with delight, consuming both the flesh and the spirit of the immortal G'Ezerred Ra... @You wonder whether his misery has finally come to an end... @Or whether he has merely passed on to another plane, doomed forever to dwell in endless sorrow...",
+  "max_bytes": 328,
+  "max_cjk": 163
+ },
+ {
+  "key": "text:12090",
+  "id": 12090,
+  "offset": 39371,
+  "length": 170,
+  "en": "Looking into the Black Fire, you think back upon the strange nightmare which awoke you that fateful night so long ago, those haunting images now a part of you forever...",
+  "max_bytes": 169,
+  "max_cjk": 84
+ },
+ {
+  "key": "text:12100",
+  "id": 12100,
+  "offset": 39541,
+  "length": 178,
+  "en": "As the Mavin Sword is placed within the Black Fire, a wicked hiss shrieks from the Blade... @It crackles with new life, eerily radiant with the awesome glow of the ebon flame...",
+  "max_bytes": 177,
+  "max_cjk": 88
+ },
+ {
+  "key": "text:12105",
+  "id": 12105,
+  "offset": 39719,
+  "length": 180,
+  "en": "As the Staff of Death is placed within the Black Fire,a wicked hiss shrieks from the Staff... @It crackles with new life, eerily radiant with the awesome glow of the ebon flame...",
+  "max_bytes": 179,
+  "max_cjk": 89
+ },
+ {
+  "key": "text:12110",
+  "id": 12110,
+  "offset": 39899,
+  "length": 237,
+  "en": "An alluring pool of rose-colored waters beckons you to come bathe in its froth... @Mosaic letters on the floor read: @VAMPIRIC POOL @Despite the name, a feeling of health and strength overtakes you as you stand near the tranquil pond...",
+  "max_bytes": 236,
+  "max_cjk": 116
+ },
+ {
+  "key": "text:12120",
+  "id": 12120,
+  "offset": 40136,
+  "length": 168,
+  "en": "Suddenly, the wall moves, sealing off the corridor from which you came... @Pausing for a moment, you hear the sound of distant footsteps approaching in the darkness...",
+  "max_bytes": 167,
+  "max_cjk": 83
+ },
+ {
+  "key": "text:12130",
+  "id": 12130,
+  "offset": 40304,
+  "length": 120,
+  "en": "With a horrid shriek, the demon collapses to the ground, quivering for a moment and then dissolving into nothingness...",
+  "max_bytes": 119,
+  "max_cjk": 59
+ },
+ {
+  "key": "text:12140",
+  "id": 12140,
+  "offset": 40424,
+  "length": 210,
+  "en": "Cold slabs of stone seal the ancient coffins which are spread out before you... @Perhaps these are the tombs of the Dark Lord's most worthy followers, having earned a resting place near their unholy Pharaoh...",
+  "max_bytes": 209,
+  "max_cjk": 104
+ },
+ {
+  "key": "text:12150",
+  "id": 12150,
+  "offset": 40634,
+  "length": 206,
+  "en": "The lava bubbles and spits, as if reaching up to bite you... @Looking at the stone walkways, you wonder whether a hardy jump will land you on the opposite walkway, or hurl you into the molten rock below...",
+  "max_bytes": 205,
+  "max_cjk": 102
+ },
+ {
+  "key": "text:12160",
+  "id": 12160,
+  "offset": 40840,
+  "length": 105,
+  "en": "Without warning, the hallway floor disappears beneath you, hurling you deeper into the Pharaoh's tomb...",
+  "max_bytes": 104,
+  "max_cjk": 52
+ },
+ {
+  "key": "text:12170",
+  "id": 12170,
+  "offset": 40945,
+  "length": 105,
+  "en": "Through the break in the Pyramid floor, you notice a strange configuration in the chamber beneath you...",
+  "max_bytes": 104,
+  "max_cjk": 52
+ },
+ {
+  "key": "text:12180",
+  "id": 12180,
+  "offset": 41050,
+  "length": 167,
+  "en": "Turning the corner, you see that the walls of the hallway are splattered with dried blood... @It makes you wonder what could be responsible for this gruesome sight...",
+  "max_bytes": 166,
+  "max_cjk": 82
+ },
+ {
+  "key": "text:12190",
+  "id": 12190,
+  "offset": 41217,
+  "length": 79,
+  "en": "Boiling lava and leaping flame swirl around you in a dance of volcanic fury...",
+  "max_bytes": 78,
+  "max_cjk": 39
+ },
+ {
+  "key": "text:12200",
+  "id": 12200,
+  "offset": 41296,
+  "length": 117,
+  "en": "A golden Portal sprouts from the middle of the Pyramid floor, a veritable mate to the one found within the Shrine...",
+  "max_bytes": 116,
+  "max_cjk": 58
+ },
+ {
+  "key": "text:12210",
+  "id": 12210,
+  "offset": 41413,
+  "length": 254,
+  "en": "Entering the Burial Pyramid of the Evil Pharaoh, you know that it will be filled with many pitfalls and deathtraps... @You know, too, that you must soon discover the Dark Lord's inner sanctum, before endless hordes of his demonic minions overcome you...",
+  "max_bytes": 253,
+  "max_cjk": 126
+ },
+ {
+  "key": "text:12220",
+  "id": 12220,
+  "offset": 41667,
+  "length": 109,
+  "en": "Lying in a pool of blackened blood and juice, a shriveled rotted heart still twitches with sickened beats...",
+  "max_bytes": 108,
+  "max_cjk": 54
+ },
+ {
+  "key": "text:13000",
+  "id": 13000,
+  "offset": 41776,
+  "length": 1009,
+  "en": "The Divine Prophecy ] ]As it were in the Beginning, and until it shall be the End... ]The Prophecy of the Age hath been declared Divine... ]For the Darkest Shadow was born from Incarnate Desire... ]And the Angel's Defender shall be blessed in Heaven's Time... ] ]When Darkest Shadow has fallen upon Face of Beauty... ]And the Fire of the Unbelievers has Burned Still... ]From Horror's Masque shall be born his Lord's Familiar... ]Incarnate Desire unleashed, the Undead Prophecy fulfilled! ] ]From Heaven's Heart shall the Painful Cries be heard... ]And the Meddlings of Fools grant the Darkness Wise... ]For the Champion's Sword shall defy the Wicked Hand... ]Though the Shadow is Reborn and the Defender despised... ] ]As the Shadow's Darkness covers the Land... ]The Evil Face lost amidst a Heretic's Hate... ]Cries of Agony grapsed within the Wicked Hand... ]Shall then rise Mortal Hope, to deliver all from Fate! ] ]The last stanza of the scroll seems to be missing, as if torn away from the parchment...",
+  "max_bytes": 1008,
+  "max_cjk": 493
+ },
+ {
+  "key": "text:13010",
+  "id": 13010,
+  "offset": 42785,
+  "length": 219,
+  "en": "From me's boat ye cross the second sea.]And travel westwardly for far as the sea will take ye.]In me's secret isle I placed me old cart.]Travel me far east for eighteen beats...]Then dive and me treasure ye will see...",
+  "max_bytes": 218,
+  "max_cjk": 107
+ },
+ {
+  "key": "text:13020",
+  "id": 13020,
+  "offset": 43004,
+  "length": 274,
+  "en": "Fellow Stout Warriors,]The Clan of Three Swords desires your services within our guild.  Your skills and loyalty to King Freyedies would be an asset to both our ways of life.  There is much we can learn from each other.  Let us unite!]]...Damosh]...Blacksmith of Ishad N'ha",
+  "max_bytes": 273,
+  "max_cjk": 134
+ },
+ {
+  "key": "text:13030",
+  "id": 13030,
+  "offset": 43278,
+  "length": 271,
+  "en": "To Jathil of the Gezrite:]Before the coming of the last venture, the stones you so desperatly seek are no more...]Several have sought to tell you but none have found you until this day...]Be at peace and return to the Gezrites renewed...]Father Mumsey of the Last Temple",
+  "max_bytes": 270,
+  "max_cjk": 133
+ },
+ {
+  "key": "text:13040",
+  "id": 13040,
+  "offset": 43549,
+  "length": 90,
+  "en": "Lord Barrenhawk's Package]...Deliver unto Town Hall...]...In the village of Ishad N'ha...",
+  "max_bytes": 89,
+  "max_cjk": 43
+ },
+ {
+  "key": "text:13050",
+  "id": 13050,
+  "offset": 43639,
+  "length": 242,
+  "en": "For within the secret of a thousand hearts drips a seething lust... ]And within the dreams of every thirsty soul must you steal what is required... ]It is a test unto the end from wind and dust... ]Only a clever hand turns water into fire...",
+  "max_bytes": 241,
+  "max_cjk": 119
+ },
+ {
+  "key": "text:13060",
+  "id": 13060,
+  "offset": 43881,
+  "length": 215,
+  "en": "Fire : The First Book of Creation... ]And from the Fire rose the first sun... ]Born from the rage in Omeros' heart... ]For loneliness had driven him mad with anger... ]Thus the sun begat the light and he did see...",
+  "max_bytes": 214,
+  "max_cjk": 105
+ },
+ {
+  "key": "text:13070",
+  "id": 13070,
+  "offset": 44096,
+  "length": 240,
+  "en": "Wind : The Second Book of Creation... ]And Omeros spoke a Divine Word into Creation... ]Falling into the Fire that blazed beneath his hand... ]For this was Wind in the Void that was nothing... ]Motion had begun and Omeros did breathe it...",
+  "max_bytes": 239,
+  "max_cjk": 117
+ },
+ {
+  "key": "text:13080",
+  "id": 13080,
+  "offset": 44336,
+  "length": 267,
+  "en": "Water : The Third Book of Creation... ]But Creation was without Color and barren to look upon... ]So from his Divine Hand, Blood flowed into the Void... ]And Blood became Water as motion had begun it... ]For shape had begat form, though Omeros was without feeling...",
+  "max_bytes": 266,
+  "max_cjk": 131
+ },
+ {
+  "key": "text:13090",
+  "id": 13090,
+  "offset": 44603,
+  "length": 241,
+  "en": "Earth : The Fourth Book of Creation... ]For without touch Creation was still nothing... ]As there was no substance within the Void... ]Then Omeros died; his body falling into Creation... ]And his flesh became Earth and substance was born...",
+  "max_bytes": 240,
+  "max_cjk": 118
+ },
+ {
+  "key": "text:13100",
+  "id": 13100,
+  "offset": 44844,
+  "length": 214,
+  "en": "THE SERVANT OF THE SERPENT @As the Serpent charms, the Servant bows... @While the Serpent schemes, the Servant dreams... @As the Serpent sleeps, the Servant waits... @When the Serpent strikes, the Servant prays...",
+  "max_bytes": 213,
+  "max_cjk": 104
+ },
+ {
+  "key": "text:13110",
+  "id": 13110,
+  "offset": 45058,
+  "length": 242,
+  "en": "Excerpt from Ardibren's Journal:]Tomorrow the elements shall be assembled...]For then I shall journey to the last and from the earth harvest the demon's demise...]The demon is foolish for the last element dwells just outside the east wall...",
+  "max_bytes": 241,
+  "max_cjk": 119
+ },
+ {
+  "key": "text:13120",
+  "id": 13120,
+  "offset": 45300,
+  "length": 94,
+  "en": "From darkness I am born to devour the weak...]Prepare thy heart and dare conjure the fiend...",
+  "max_bytes": 93,
+  "max_cjk": 46
+ },
+ {
+  "key": "text:13130",
+  "id": 13130,
+  "offset": 45394,
+  "length": 122,
+  "en": "For I am the Light of this Age...]And so shall be placed upon an Altar of Sacrifice...]So in this may Truth be learned...",
+  "max_bytes": 121,
+  "max_cjk": 59
+ },
+ {
+  "key": "text:13150",
+  "id": 13150,
+  "offset": 45516,
+  "length": 83,
+  "en": "As you rub the Golden Lamp, a thick colored smoke begins to seep from its spout...",
+  "max_bytes": 82,
+  "max_cjk": 41
+ },
+ {
+  "key": "text:13160",
+  "id": 13160,
+  "offset": 45599,
+  "length": 53,
+  "en": "Suddenly, a radiant beast materializes before you...",
+  "max_bytes": 52,
+  "max_cjk": 26
+ },
+ {
+  "key": "text:13170",
+  "id": 13170,
+  "offset": 45652,
+  "length": 161,
+  "en": "Catching gusts of hot air billowing up from the lava, the Crested Cape upon your back inflates, then rises, gently floating you across the molten chasm below...",
+  "max_bytes": 160,
+  "max_cjk": 80
+ }
+]

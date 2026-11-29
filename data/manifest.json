@@ -1,0 +1,167 @@
+{
+ "date": "2026-11-29",
+ "font_scheme": "Fusion Pixel unified 8/10/12 zh_hans proportional",
+ "dialogue_fix": "GBK-aware Font_StrMax/RevStrMax; parser 1.5 rebuilt PAK",
+ "shop_crash_fix": "D6STRING 8 strings kept the English %-specifier order; verified in smithy (buy x4, fresh restart)",
+ "verified": "smithy buy flow, shop tooltip text, Onabe dialogue (Chinese after restoring Chinese PAKs)",
+ "status": {
+  "D6STRING": "1854/1854 non-empty (12 empty source strings)",
+  "GMDATA.StringBuff": "2857/2857",
+  "NPCDATA.StringBuff": "5516/5516 non-empty (7 empty source strings)",
+  "rspBuff": "English internal; display map",
+  "D6ITEM": "English internal; display map (shop crash was D6STRING %-order, not D6ITEM)",
+  "TEXTPAK": "269/269 (89 entries filled 2026-11-29)"
+ },
+ "files": [
+  {
+   "file": "D6ITEM.DAT",
+   "size": 243672,
+   "sha256": "7bf208bf68360c3679b5fc92923b0f19cba494dd83015111753233aabb11ba2b"
+  },
+  {
+   "file": "D6MONS.zh.dat",
+   "size": 126820,
+   "sha256": "29a57b5a855b7c6e7f5aa8dce2a6fcfeba184c3a1fda796e9e759c8c47f3d603"
+  },
+  {
+   "file": "D6NPC.zh.dat",
+   "size": 4968,
+   "sha256": "4366d3f3f5f3e67cc4fab6204e91b187d302235672570a2ea78793dc814dfaa7"
+  },
+  {
+   "file": "D6PROP.zh.dat",
+   "size": 13384,
+   "sha256": "feccf074221438060a0358e4530d4920ddc3a30f4ad6d8c3e40b0d000fdccfc6"
+  },
+  {
+   "file": "D6STRING.DAT",
+   "size": 49211,
+   "sha256": "aa91f9cb462c66b2dbc1143e30a149451dc6bc5fd01aed3f3493fe40ef93ba55"
+  },
+  {
+   "file": "D6TRLIST.zh.dat",
+   "size": 3780,
+   "sha256": "38ae56ecf5ff60a7620eb775460eecf90338df2a5dc9b6227bdb0d8f797ea183"
+  },
+  {
+   "file": "GMDATA.zh.pak",
+   "size": 128819,
+   "sha256": "ad82affc2a07837145b36439751a5cb1ad614f46412764be4e6a6bb8e64a49ed"
+  },
+  {
+   "file": "NPCDATA.zh.pak",
+   "size": 307505,
+   "sha256": "38369651b9b7365714ac4ff7472364f67f8247fa434a1dfd53a98008939044f5"
+  },
+  {
+   "file": "TEXTPAK.zh.000",
+   "size": 45813,
+   "sha256": "0ea361e261aeda5a364a314adef366410a708549776c834ba93fbdc2aaf6b4f8"
+  },
+  {
+   "file": "dat_mons_manual.json",
+   "size": 4693,
+   "sha256": "701fa6bd27f27297d3e02ac104c5db74fcabd6d3bac7e6b03467777584c8b4ec"
+  },
+  {
+   "file": "dat_names_mons_source.json",
+   "size": 55647,
+   "sha256": "96a99ba56079e835f393d54cab4cb5b33e3040f205b25c75caead18a06f64bcf"
+  },
+  {
+   "file": "dat_names_mons_zh.json",
+   "size": 15193,
+   "sha256": "ac3a72eced505f6e3610cb4397680904968eb709b74c75f110f313fea3a3256b"
+  },
+  {
+   "file": "dat_names_other_source.json",
+   "size": 74213,
+   "sha256": "c4e3e458c971e134038d76e48b9d0bbbbe625ebdeb0bc6e817ffd0711a51d698"
+  },
+  {
+   "file": "dat_names_other_zh.json",
+   "size": 14965,
+   "sha256": "a2a03bd0fae552dbc633c372c5d40f0e6d442c15d57047f6818208571509b45a"
+  },
+  {
+   "file": "dat_names_zh.json",
+   "size": 32105,
+   "sha256": "56ff38125337bf8f571771eb6eb0da105c4f2819a1f83613a7c4a705c6a54925"
+  },
+  {
+   "file": "dat_other_qc_overlay.json",
+   "size": 5106,
+   "sha256": "8140b03ab6df0e4aa8b6f5ef07554cfae197eeb203d236fc1583262301e26c09"
+  },
+  {
+   "file": "deep6.gbk.exe",
+   "size": 2484736,
+   "sha256": "ad54c18ccf439347fd4cf4726813cae5296a10a885e4e65a6a15d896ebbdb6ad"
+  },
+  {
+   "file": "draw_map.json",
+   "size": 53716,
+   "sha256": "7eb9f43b4a8d59516e877349375d8724eccc15b4b13bc7c1185f4df6366d5798"
+  },
+  {
+   "file": "item_manual_zh.json",
+   "size": 4340,
+   "sha256": "5657b73512acea807c89ff19ab7f896bdb6fcb568b3689fe368f79a689f1af80"
+  },
+  {
+   "file": "item_names_source.json",
+   "size": 164897,
+   "sha256": "62fa2e6e3e891c8f48e6ed38a60740cfb20d919b001c66a58a9b96bd01759c61"
+  },
+  {
+   "file": "item_qc_overlay.json",
+   "size": 4832,
+   "sha256": "3dbb1b92b9d2d07c812c2229dea18d402ec45d4301b38ea2d866cb02a205100c"
+  },
+  {
+   "file": "reply_map.json",
+   "size": 19540,
+   "sha256": "7813c9c7c86ddf35024eb538232a64a8cc8137869ff76067dc8c5b73c111ffef"
+  },
+  {
+   "file": "rsp_zh.json",
+   "size": 18266,
+   "sha256": "d0c2cc022440bcf247c129a53dcf021b7d5c835d12ad32df8f0801394e0fe496"
+  },
+  {
+   "file": "sb_all_zh.json",
+   "size": 583941,
+   "sha256": "05ffc83a88156574a5bf629690abc975508612b80842ca6a5993558027e2bb22"
+  },
+  {
+   "file": "slot_chars.txt",
+   "size": 7796,
+   "sha256": "f34bcb45b4cd08086e3cc590d5c7e8b3e7d9dfd7f1e44f2cfa2ef836c94d8690"
+  },
+  {
+   "file": "slot_map.txt",
+   "size": 27707,
+   "sha256": "533b6480b2716f9b889a47597fea0802faeb51ab8a9077db11386e48f83f595e"
+  },
+  {
+   "file": "slot_report.json",
+   "size": 136,
+   "sha256": "27418a552f12e82082beeabd33f71c87e6060056032adb549c061ec8c2c880dc"
+  },
+  {
+   "file": "textpak_fill.json",
+   "size": 15365,
+   "sha256": "131ed2ad63ff149d6d7db441cad05bbadb7bfb55550fd66511cd8d46bd6e15d8"
+  },
+  {
+   "file": "textpak_zh.json",
+   "size": 40263,
+   "sha256": "197aa5b9572fe7606d2c00f2710b696ccfcfc971d0e135724c3d68b0278aa534"
+  },
+  {
+   "file": "zh_full.json",
+   "size": 207950,
+   "sha256": "e4c7e59c19a5c1f7c8977df21039aee141f5ee1a5d57670fdba030de69f01617"
+  }
+ ]
+}

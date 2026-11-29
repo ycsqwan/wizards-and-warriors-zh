@@ -1,0 +1,9332 @@
+{
+  "1000": {
+    "en": "Warrior Guild",
+    "zh": "战士公会",
+    "status": "existing"
+  },
+  "1001": {
+    "en": "Wizard Guild",
+    "zh": "法师公会",
+    "status": "existing"
+  },
+  "1002": {
+    "en": "Priest Guild",
+    "zh": "牧师公会",
+    "status": "existing"
+  },
+  "1003": {
+    "en": "Thief Guild",
+    "zh": "盗贼公会",
+    "status": "existing"
+  },
+  "1004": {
+    "en": "Bushi Guild",
+    "zh": "武士公会",
+    "status": "existing"
+  },
+  "1005": {
+    "en": "Free Guild",
+    "zh": "自由公会",
+    "status": "existing"
+  },
+  "1006": {
+    "en": "Free Guild",
+    "zh": "自由公会",
+    "status": "existing"
+  },
+  "1007": {
+    "en": "Free Guild",
+    "zh": "自由公会",
+    "status": "existing"
+  },
+  "1100": {
+    "en": "Strength",
+    "zh": "力量",
+    "status": "existing"
+  },
+  "1101": {
+    "en": "Intellect",
+    "zh": "智力",
+    "status": "existing"
+  },
+  "1102": {
+    "en": "Spirituality",
+    "zh": "灵性",
+    "status": "existing"
+  },
+  "1103": {
+    "en": "Dexterity",
+    "zh": "敏捷",
+    "status": "existing"
+  },
+  "1104": {
+    "en": "Agility",
+    "zh": "身法",
+    "status": "existing"
+  },
+  "1105": {
+    "en": "Fortitude",
+    "zh": "体质",
+    "status": "existing"
+  },
+  "1106": {
+    "en": "Will",
+    "zh": "意志",
+    "status": "existing"
+  },
+  "1107": {
+    "en": "Presence",
+    "zh": "魅力",
+    "status": "existing"
+  },
+  "1200": {
+    "en": "STR",
+    "zh": "力",
+    "status": "existing"
+  },
+  "1201": {
+    "en": "INT",
+    "zh": "智",
+    "status": "existing"
+  },
+  "1202": {
+    "en": "SPI",
+    "zh": "灵",
+    "status": "existing"
+  },
+  "1203": {
+    "en": "DEX",
+    "zh": "敏",
+    "status": "existing"
+  },
+  "1204": {
+    "en": "AGI",
+    "zh": "身",
+    "status": "existing"
+  },
+  "1205": {
+    "en": "FOR",
+    "zh": "体",
+    "status": "existing"
+  },
+  "1206": {
+    "en": "WIL",
+    "zh": "意",
+    "status": "existing"
+  },
+  "1207": {
+    "en": "PRE",
+    "zh": "魅",
+    "status": "existing"
+  },
+  "1300": {
+    "en": "Human",
+    "zh": "人类",
+    "status": "existing"
+  },
+  "1301": {
+    "en": "Elf",
+    "zh": "妖精",
+    "status": "existing"
+  },
+  "1302": {
+    "en": "Dwarf",
+    "zh": "矮人",
+    "status": "existing"
+  },
+  "1303": {
+    "en": "Gnome",
+    "zh": "侏儒",
+    "status": "existing"
+  },
+  "1304": {
+    "en": "Pixie",
+    "zh": "仙子",
+    "status": "existing"
+  },
+  "1305": {
+    "en": "Omphaaz",
+    "zh": "奥法兹",
+    "status": "existing"
+  },
+  "1306": {
+    "en": "Whiskah",
+    "zh": "威斯卡",
+    "status": "qwen-mt-plus"
+  },
+  "1307": {
+    "en": "Gourk",
+    "zh": "古尔克",
+    "status": "qwen-mt-plus"
+  },
+  "1308": {
+    "en": "Ratling",
+    "zh": "拉特林",
+    "status": "qwen-mt-plus"
+  },
+  "1309": {
+    "en": "Lizzord",
+    "zh": "利佐德",
+    "status": "qwen-mt-plus"
+  },
+  "1400": {
+    "en": "Warrior",
+    "zh": "战士",
+    "status": "existing"
+  },
+  "1401": {
+    "en": "Wizard",
+    "zh": "法师",
+    "status": "existing"
+  },
+  "1402": {
+    "en": "Priest",
+    "zh": "牧师",
+    "status": "existing"
+  },
+  "1403": {
+    "en": "Rogue",
+    "zh": "盗贼",
+    "status": "existing"
+  },
+  "1404": {
+    "en": "Ranger",
+    "zh": "游侠",
+    "status": "existing"
+  },
+  "1405": {
+    "en": "Bard",
+    "zh": "吟游",
+    "status": "existing"
+  },
+  "1406": {
+    "en": "Samurai",
+    "zh": "武士",
+    "status": "existing"
+  },
+  "1407": {
+    "en": "Paladin",
+    "zh": "圣骑",
+    "status": "existing"
+  },
+  "1408": {
+    "en": "Barbarian",
+    "zh": "野蛮",
+    "status": "existing"
+  },
+  "1409": {
+    "en": "Monk",
+    "zh": "武僧",
+    "status": "existing"
+  },
+  "1410": {
+    "en": "Ninja",
+    "zh": "忍者",
+    "status": "existing"
+  },
+  "1411": {
+    "en": "Warlock",
+    "zh": "术师",
+    "status": "existing"
+  },
+  "1412": {
+    "en": "Assassin",
+    "zh": "刺客",
+    "status": "existing"
+  },
+  "1413": {
+    "en": "Zenmaster",
+    "zh": "禅师",
+    "status": "existing"
+  },
+  "1414": {
+    "en": "Valkyrie",
+    "zh": "女武神",
+    "status": "existing"
+  },
+  "1500": {
+    "en": "Male",
+    "zh": "男性",
+    "status": "existing"
+  },
+  "1501": {
+    "en": "Female",
+    "zh": "女性",
+    "status": "existing"
+  },
+  "1600": {
+    "en": "Evil",
+    "zh": "邪恶",
+    "status": "existing"
+  },
+  "1601": {
+    "en": "Neutral",
+    "zh": "中立",
+    "status": "existing"
+  },
+  "1602": {
+    "en": "Good",
+    "zh": "善良",
+    "status": "existing"
+  },
+  "1700": {
+    "en": "Noble",
+    "zh": "高贵",
+    "status": "existing"
+  },
+  "1701": {
+    "en": "Honorable",
+    "zh": "荣耀",
+    "status": "existing"
+  },
+  "1702": {
+    "en": "Virtuous",
+    "zh": "德行",
+    "status": "existing"
+  },
+  "1703": {
+    "en": "Righteous",
+    "zh": "正直",
+    "status": "existing"
+  },
+  "1704": {
+    "en": "",
+    "zh": "",
+    "status": ""
+  },
+  "1705": {
+    "en": "",
+    "zh": "",
+    "status": ""
+  },
+  "1706": {
+    "en": "",
+    "zh": "",
+    "status": ""
+  },
+  "1707": {
+    "en": "",
+    "zh": "",
+    "status": ""
+  },
+  "1708": {
+    "en": "Diabolic",
+    "zh": "恶魔",
+    "status": "existing"
+  },
+  "1709": {
+    "en": "Sinister",
+    "zh": "阴险",
+    "status": "existing"
+  },
+  "1710": {
+    "en": "Corrupt",
+    "zh": "堕落",
+    "status": "existing"
+  },
+  "1711": {
+    "en": "Incarnate",
+    "zh": "化身",
+    "status": "existing"
+  },
+  "1800": {
+    "en": "",
+    "zh": "",
+    "status": ""
+  },
+  "1801": {
+    "en": "Sword",
+    "zh": "剑",
+    "status": "existing"
+  },
+  "1802": {
+    "en": "Axe",
+    "zh": "斧",
+    "status": "existing"
+  },
+  "1803": {
+    "en": "Mace",
+    "zh": "锤",
+    "status": "existing"
+  },
+  "1804": {
+    "en": "Pole&Staff",
+    "zh": "长杆",
+    "status": "existing"
+  },
+  "1805": {
+    "en": "Dagger",
+    "zh": "匕首",
+    "status": "existing"
+  },
+  "1806": {
+    "en": "Bow",
+    "zh": "弓",
+    "status": "existing"
+  },
+  "1807": {
+    "en": "Throwing",
+    "zh": "投掷",
+    "status": "existing"
+  },
+  "1808": {
+    "en": "2nd Weapon",
+    "zh": "副手",
+    "status": "existing"
+  },
+  "1809": {
+    "en": "Shield",
+    "zh": "盾",
+    "status": "existing"
+  },
+  "1810": {
+    "en": "Kung Fu",
+    "zh": "功夫",
+    "status": "existing"
+  },
+  "1811": {
+    "en": "Sorcery",
+    "zh": "巫术",
+    "status": "existing"
+  },
+  "1812": {
+    "en": "Spiritcraft",
+    "zh": "灵术",
+    "status": "existing"
+  },
+  "1813": {
+    "en": "Suncraft",
+    "zh": "日术",
+    "status": "existing"
+  },
+  "1814": {
+    "en": "Mooncraft",
+    "zh": "月术",
+    "status": "existing"
+  },
+  "1815": {
+    "en": "Vinecraft",
+    "zh": "藤术",
+    "status": "existing"
+  },
+  "1816": {
+    "en": "Stonecraft",
+    "zh": "石术",
+    "status": "existing"
+  },
+  "1817": {
+    "en": "Fiendcraft",
+    "zh": "魔术",
+    "status": "existing"
+  },
+  "1818": {
+    "en": "Leadership",
+    "zh": "领导",
+    "status": "existing"
+  },
+  "1819": {
+    "en": "Athletics",
+    "zh": "运动",
+    "status": "existing"
+  },
+  "1820": {
+    "en": "Scout",
+    "zh": "侦察",
+    "status": "existing"
+  },
+  "1821": {
+    "en": "Traps&Locks",
+    "zh": "陷阱锁",
+    "status": "existing"
+  },
+  "1822": {
+    "en": "Pickpocket",
+    "zh": "扒窃",
+    "status": "existing"
+  },
+  "1823": {
+    "en": "Stealth",
+    "zh": "潜行",
+    "status": "existing"
+  },
+  "1824": {
+    "en": "Forge",
+    "zh": "锻造",
+    "status": "existing"
+  },
+  "1825": {
+    "en": "Artifacts",
+    "zh": "古器",
+    "status": "existing"
+  },
+  "1826": {
+    "en": "Enchants",
+    "zh": "附魔",
+    "status": "existing"
+  },
+  "1827": {
+    "en": "Blessings",
+    "zh": "祝福",
+    "status": "existing"
+  },
+  "1828": {
+    "en": "Gallantry",
+    "zh": "勇武",
+    "status": "existing"
+  },
+  "1829": {
+    "en": "Prowess",
+    "zh": "技艺",
+    "status": "existing"
+  },
+  "1830": {
+    "en": "Deathstrike",
+    "zh": "死击",
+    "status": "existing"
+  },
+  "1831": {
+    "en": "Incantation",
+    "zh": "咒文",
+    "status": "existing"
+  },
+  "1832": {
+    "en": "Music",
+    "zh": "音乐",
+    "status": "existing"
+  },
+  "1900": {
+    "en": "0th",
+    "zh": "零",
+    "status": "existing"
+  },
+  "1901": {
+    "en": "1st",
+    "zh": "一",
+    "status": "existing"
+  },
+  "1902": {
+    "en": "2nd",
+    "zh": "二",
+    "status": "existing"
+  },
+  "1903": {
+    "en": "3rd",
+    "zh": "三",
+    "status": "existing"
+  },
+  "1904": {
+    "en": "4th",
+    "zh": "四",
+    "status": "existing"
+  },
+  "1905": {
+    "en": "5th",
+    "zh": "五",
+    "status": "existing"
+  },
+  "1906": {
+    "en": "6th",
+    "zh": "六",
+    "status": "existing"
+  },
+  "1907": {
+    "en": "7th",
+    "zh": "七",
+    "status": "existing"
+  },
+  "1908": {
+    "en": "8th",
+    "zh": "八",
+    "status": "existing"
+  },
+  "1909": {
+    "en": "9th",
+    "zh": "九",
+    "status": "existing"
+  },
+  "2000": {
+    "en": "Spirit",
+    "zh": "灵魂",
+    "status": "existing"
+  },
+  "2001": {
+    "en": "Sun",
+    "zh": "日",
+    "status": "existing"
+  },
+  "2002": {
+    "en": "Moon",
+    "zh": "月",
+    "status": "existing"
+  },
+  "2003": {
+    "en": "Vine",
+    "zh": "藤",
+    "status": "existing"
+  },
+  "2004": {
+    "en": "Stone",
+    "zh": "石",
+    "status": "existing"
+  },
+  "2005": {
+    "en": "Fiend",
+    "zh": "魔",
+    "status": "existing"
+  },
+  "2100": {
+    "en": "OK",
+    "zh": "好",
+    "status": "existing"
+  },
+  "2101": {
+    "en": "STONE",
+    "zh": "石头",
+    "status": "qwen-mt-plus"
+  },
+  "2102": {
+    "en": "INANIMATE",
+    "zh": "无生命",
+    "status": "qwen-mt-plus"
+  },
+  "2103": {
+    "en": "DEAD",
+    "zh": "死亡",
+    "status": "qwen-mt-plus"
+  },
+  "2104": {
+    "en": "BONES",
+    "zh": "骨头",
+    "status": "qwen-mt-plus"
+  },
+  "2105": {
+    "en": "ASH",
+    "zh": "灰烬",
+    "status": "qwen-mt-plus"
+  },
+  "2106": {
+    "en": "LOST",
+    "zh": "失去",
+    "status": "qwen-mt-plus"
+  },
+  "2200": {
+    "en": "Asleep",
+    "zh": "睡着",
+    "status": "qwen-mt-plus"
+  },
+  "2201": {
+    "en": "Afraid",
+    "zh": "害怕",
+    "status": "qwen-mt-plus"
+  },
+  "2202": {
+    "en": "Silenced",
+    "zh": "被沉默",
+    "status": "qwen-mt-plus"
+  },
+  "2203": {
+    "en": "Paralyzed",
+    "zh": "麻痹",
+    "status": "qwen-mt-plus"
+  },
+  "2204": {
+    "en": "Blind",
+    "zh": "失明",
+    "status": "qwen-mt-plus"
+  },
+  "2205": {
+    "en": "Insane",
+    "zh": "疯狂",
+    "status": "qwen-mt-plus"
+  },
+  "2206": {
+    "en": "Poisoned",
+    "zh": "中毒",
+    "status": "qwen-mt-plus"
+  },
+  "2207": {
+    "en": "",
+    "zh": "",
+    "status": ""
+  },
+  "2208": {
+    "en": "",
+    "zh": "",
+    "status": ""
+  },
+  "2209": {
+    "en": "Ill",
+    "zh": "生病",
+    "status": "qwen-mt-plus"
+  },
+  "2210": {
+    "en": "Diseased",
+    "zh": "患病",
+    "status": "qwen-mt-plus"
+  },
+  "2211": {
+    "en": "Charmed",
+    "zh": "被魅惑",
+    "status": "qwen-mt-plus"
+  },
+  "2212": {
+    "en": "Cursed",
+    "zh": "被诅咒",
+    "status": "qwen-mt-plus"
+  },
+  "2213": {
+    "en": "Possessed",
+    "zh": "被附身",
+    "status": "qwen-mt-plus"
+  },
+  "2300": {
+    "en": "(Winded)",
+    "zh": "（气喘）",
+    "status": "qwen-mt-plus"
+  },
+  "2301": {
+    "en": "(Tired)",
+    "zh": "（疲惫）",
+    "status": "qwen-mt-plus"
+  },
+  "2302": {
+    "en": "(Weary)",
+    "zh": "（劳累）",
+    "status": "qwen-mt-plus"
+  },
+  "2303": {
+    "en": "(Exhausted)",
+    "zh": "（筋疲力尽）",
+    "status": "qwen-mt-plus"
+  },
+  "2400": {
+    "en": "War Cry",
+    "zh": "战吼",
+    "status": "qwen-mt-plus"
+  },
+  "2401": {
+    "en": "Giant Strike",
+    "zh": "巨型打击",
+    "status": "qwen-mt-plus"
+  },
+  "2402": {
+    "en": "Ironmight",
+    "zh": "铁腕",
+    "status": "qwen-mt-plus"
+  },
+  "2403": {
+    "en": "Fury",
+    "zh": "狂怒",
+    "status": "qwen-mt-plus"
+  },
+  "2404": {
+    "en": "Spellfire",
+    "zh": "法术之火",
+    "status": "qwen-mt-plus"
+  },
+  "2405": {
+    "en": "Guardian Ward",
+    "zh": "守护结界",
+    "status": "qwen-mt-plus"
+  },
+  "2406": {
+    "en": "Sneak",
+    "zh": "潜行",
+    "status": "qwen-mt-plus"
+  },
+  "2407": {
+    "en": "Hawk's Brow",
+    "zh": "鹰眼",
+    "status": "qwen-mt-plus"
+  },
+  "2408": {
+    "en": "Trickery",
+    "zh": "诡计",
+    "status": "qwen-mt-plus"
+  },
+  "2409": {
+    "en": "Ancestral Guide",
+    "zh": "先祖指引",
+    "status": "qwen-mt-plus"
+  },
+  "2410": {
+    "en": "Noble Cause",
+    "zh": "贵族使命",
+    "status": "qwen-mt-plus"
+  },
+  "2411": {
+    "en": "Berserk",
+    "zh": "狂战",
+    "status": "qwen-mt-plus"
+  },
+  "2412": {
+    "en": "Spirit Shield",
+    "zh": "灵魂护盾",
+    "status": "qwen-mt-plus"
+  },
+  "2413": {
+    "en": "Lethal Fist",
+    "zh": "致命拳",
+    "status": "qwen-mt-plus"
+  },
+  "2414": {
+    "en": "Mana Seed",
+    "zh": "法力种子",
+    "status": "qwen-mt-plus"
+  },
+  "2415": {
+    "en": "Backstab",
+    "zh": "背刺",
+    "status": "qwen-mt-plus"
+  },
+  "2416": {
+    "en": "Enlightenment",
+    "zh": "启蒙",
+    "status": "qwen-mt-plus"
+  },
+  "2417": {
+    "en": "Soul Bane",
+    "zh": "灵魂克星",
+    "status": "qwen-mt-plus"
+  },
+  "2418": {
+    "en": "Firebrand",
+    "zh": "火焰使者",
+    "status": "qwen-mt-plus"
+  },
+  "2419": {
+    "en": "Mindspeak",
+    "zh": "心灵之声",
+    "status": "qwen-mt-plus"
+  },
+  "2420": {
+    "en": "Snakeskin",
+    "zh": "蛇皮",
+    "status": "qwen-mt-plus"
+  },
+  "2421": {
+    "en": "Invincible Will",
+    "zh": "不屈意志",
+    "status": "qwen-mt-plus"
+  },
+  "2422": {
+    "en": "Divine Aura",
+    "zh": "神圣光环",
+    "status": "qwen-mt-plus"
+  },
+  "2423": {
+    "en": "DoubleStrike",
+    "zh": "双重打击",
+    "status": "qwen-mt-plus"
+  },
+  "2424": {
+    "en": "Mercury's Heel",
+    "zh": "水星之踵",
+    "status": "qwen-mt-plus"
+  },
+  "2425": {
+    "en": "Stunning Blow",
+    "zh": "震撼一击",
+    "status": "qwen-mt-plus"
+  },
+  "2426": {
+    "en": "Dodge",
+    "zh": "闪避",
+    "status": "qwen-mt-plus"
+  },
+  "2427": {
+    "en": "Fletchery",
+    "zh": "箭术",
+    "status": "qwen-mt-plus"
+  },
+  "2428": {
+    "en": "Ancient Lore",
+    "zh": "上古秘术",
+    "status": "qwen-mt-plus"
+  },
+  "2429": {
+    "en": "Blacksmith",
+    "zh": "锻造大师",
+    "status": "qwen-mt-plus"
+  },
+  "2430": {
+    "en": "Occultist",
+    "zh": "占卜师",
+    "status": "qwen-mt-plus"
+  },
+  "2431": {
+    "en": "Cabalist",
+    "zh": "卡巴拉学者",
+    "status": "qwen-mt-plus"
+  },
+  "2432": {
+    "en": "Healer",
+    "zh": "治疗者",
+    "status": "qwen-mt-plus"
+  },
+  "2433": {
+    "en": "Scroll Lore",
+    "zh": "卷轴秘术",
+    "status": "qwen-mt-plus"
+  },
+  "2434": {
+    "en": "Merchant",
+    "zh": "商人",
+    "status": "qwen-mt-plus"
+  },
+  "2435": {
+    "en": "Quick Learner",
+    "zh": "学习快",
+    "status": "qwen-mt-plus"
+  },
+  "2436": {
+    "en": "Soul Drain",
+    "zh": "灵魂汲取",
+    "status": "qwen-mt-plus"
+  },
+  "2437": {
+    "en": "Iron Lung",
+    "zh": "铁肺",
+    "status": "qwen-mt-plus"
+  },
+  "2438": {
+    "en": "Grave Bind",
+    "zh": "墓缚",
+    "status": "qwen-mt-plus"
+  },
+  "2439": {
+    "en": "Nature's Keeper",
+    "zh": "大自然守护者",
+    "status": "qwen-mt-plus"
+  },
+  "2440": {
+    "en": "Faery Wings",
+    "zh": "仙翼",
+    "status": "qwen-mt-plus"
+  },
+  "2441": {
+    "en": "Arm Of Argus",
+    "zh": "阿尔戈斯之臂",
+    "status": "qwen-mt-plus"
+  },
+  "2442": {
+    "en": "Boogreism",
+    "zh": "布格主义",
+    "status": "qwen-mt-plus"
+  },
+  "2443": {
+    "en": "Vampirism",
+    "zh": "吸血鬼化",
+    "status": "qwen-mt-plus"
+  },
+  "2444": {
+    "en": "Crusade",
+    "zh": "十字军",
+    "status": "qwen-mt-plus"
+  },
+  "2445": {
+    "en": "Oath Of Swords",
+    "zh": "剑之誓",
+    "status": "qwen-mt-plus"
+  },
+  "2446": {
+    "en": "Oath Of Scrolls",
+    "zh": "卷轴之誓",
+    "status": "qwen-mt-plus"
+  },
+  "2447": {
+    "en": "Arcane Void",
+    "zh": "奥术虚空",
+    "status": "qwen-mt-plus"
+  },
+  "2448": {
+    "en": "Bloodscent",
+    "zh": "血腥嗅觉",
+    "status": "qwen-mt-plus"
+  },
+  "2449": {
+    "en": "Blood Realm",
+    "zh": "血之领域",
+    "status": "qwen-mt-plus"
+  },
+  "2450": {
+    "en": "Regeneration",
+    "zh": "自愈",
+    "status": "qwen-mt-plus"
+  },
+  "2451": {
+    "en": "Night Vision",
+    "zh": "夜视",
+    "status": "qwen-mt-plus"
+  },
+  "2452": {
+    "en": "Lucky Charm",
+    "zh": "幸运符",
+    "status": "qwen-mt-plus"
+  },
+  "2453": {
+    "en": "Gold Digger",
+    "zh": "挖金者",
+    "status": "qwen-mt-plus"
+  },
+  "2454": {
+    "en": "Tiger Strike",
+    "zh": "虎击",
+    "status": "qwen-mt-plus"
+  },
+  "2455": {
+    "en": "Quickspeak",
+    "zh": "速语",
+    "status": "qwen-mt-plus"
+  },
+  "2456": {
+    "en": "Deadfall",
+    "zh": "死亡陷阱",
+    "status": "qwen-mt-plus"
+  },
+  "2457": {
+    "en": "Heroic Legacy",
+    "zh": "英雄传承",
+    "status": "qwen-mt-plus"
+  },
+  "2458": {
+    "en": "Guardian Angel",
+    "zh": "守护天使",
+    "status": "qwen-mt-plus"
+  },
+  "2459": {
+    "en": "Chi Master",
+    "zh": "气宗",
+    "status": "qwen-mt-plus"
+  },
+  "2460": {
+    "en": "Dragon Fire",
+    "zh": "龙焰",
+    "status": "qwen-mt-plus"
+  },
+  "2461": {
+    "en": "Cloak Of Night",
+    "zh": "夜幕斗篷",
+    "status": "qwen-mt-plus"
+  },
+  "2462": {
+    "en": "Evil Eye",
+    "zh": "邪眼",
+    "status": "qwen-mt-plus"
+  },
+  "2463": {
+    "en": "Vampire Breath",
+    "zh": "吸血鬼气息",
+    "status": "qwen-mt-plus"
+  },
+  "2464": {
+    "en": "Natural Leader",
+    "zh": "天生领袖",
+    "status": "qwen-mt-plus"
+  },
+  "2465": {
+    "en": "Musician",
+    "zh": "音乐家",
+    "status": "qwen-mt-plus"
+  },
+  "2500": {
+    "en": "Strength+1 Fortitude+1",
+    "zh": "力量+1 体质+1",
+    "status": "qwen-mt-plus"
+  },
+  "2501": {
+    "en": "Agility+1 Presence+1",
+    "zh": "敏捷+1 魅力+1",
+    "status": "qwen-mt-plus"
+  },
+  "2600": {
+    "en": "No Adjustments To Abilities",
+    "zh": "属性无调整",
+    "status": "qwen-mt-plus"
+  },
+  "2601": {
+    "en": "",
+    "zh": "",
+    "status": ""
+  },
+  "2602": {
+    "en": "Intelligence+2 Agility+1",
+    "zh": "智力+2 敏捷+1",
+    "status": "qwen-mt-plus"
+  },
+  "2603": {
+    "en": "Strength-1 Fortitude-1 Presence-1",
+    "zh": "力量-1 体质-1 魅力-1",
+    "status": "qwen-mt-plus"
+  },
+  "2604": {
+    "en": "Strength+2 Fortitude+1",
+    "zh": "力量+2 体质+1",
+    "status": "qwen-mt-plus"
+  },
+  "2605": {
+    "en": "Intelligence-1 Agility-2",
+    "zh": "智力-1 敏捷-2",
+    "status": "qwen-mt-plus"
+  },
+  "2606": {
+    "en": "Dexterity+2 Presence+2",
+    "zh": "敏感+2 魅力+2",
+    "status": "qwen-mt-plus"
+  },
+  "2607": {
+    "en": "Strength-2 Fortitude-2",
+    "zh": "力量-2 体质-2",
+    "status": "qwen-mt-plus"
+  },
+  "2608": {
+    "en": "Agility+3  Spirituality+2",
+    "zh": "身法+3 灵性+2",
+    "status": "qwen-mt-plus"
+  },
+  "2609": {
+    "en": "Strength-3  Fortitude-2",
+    "zh": "力量-3 体质-2",
+    "status": "qwen-mt-plus"
+  },
+  "2610": {
+    "en": "Strength+3 Intelligence+2 Spirituality+2",
+    "zh": "力量+3 智力+2 灵性+2",
+    "status": "qwen-mt-plus"
+  },
+  "2611": {
+    "en": "Agility-4  Dexterity-3",
+    "zh": "身法-4 敏捷-3",
+    "status": "qwen-mt-plus"
+  },
+  "2612": {
+    "en": "Agility+2  Spirituality+1",
+    "zh": "身法+2 灵性+1",
+    "status": "qwen-mt-plus"
+  },
+  "2613": {
+    "en": "Strength-1 Fortitude-1 Will-1",
+    "zh": "力量-1 体质-1 意志-1",
+    "status": "qwen-mt-plus"
+  },
+  "2614": {
+    "en": "Strength+2  Fortitude+2",
+    "zh": "力量+2 体质+2",
+    "status": "qwen-mt-plus"
+  },
+  "2615": {
+    "en": "Intelligence-2  Presence-2",
+    "zh": "智力-2 魅力-2",
+    "status": "qwen-mt-plus"
+  },
+  "2616": {
+    "en": "Dexterity+2 Agility+2 Intelligence+1",
+    "zh": "敏捷+2 身法+2 智力+1",
+    "status": "qwen-mt-plus"
+  },
+  "2617": {
+    "en": "Strength-2  Fortitude-3",
+    "zh": "力量-2 体质-3",
+    "status": "qwen-mt-plus"
+  },
+  "2618": {
+    "en": "Strength+2  Agility+2",
+    "zh": "力量+2 身法+2",
+    "status": "qwen-mt-plus"
+  },
+  "2619": {
+    "en": "Dexterity-2  Will-2",
+    "zh": "敏捷-2 意志-2",
+    "status": "qwen-mt-plus"
+  },
+  "2700": {
+    "en": "*Restricted*",
+    "zh": "*受限*",
+    "status": "qwen-mt-plus"
+  },
+  "2701": {
+    "en": "*Cursed*",
+    "zh": "*被诅咒*",
+    "status": "qwen-mt-plus"
+  },
+  "2702": {
+    "en": "Damage %d-%d",
+    "zh": "伤害 %d-%d",
+    "status": "qwen-mt-plus"
+  },
+  "2703": {
+    "en": "AC Rating %d.%d",
+    "zh": "AC评级 %d.%d",
+    "status": "qwen-mt-plus"
+  },
+  "2704": {
+    "en": "%d Gold",
+    "zh": "%d金币",
+    "status": "qwen-mt-plus"
+  },
+  "2705": {
+    "en": "%d Quantity",
+    "zh": "%d数量",
+    "status": "qwen-mt-plus"
+  },
+  "2706": {
+    "en": "%d.%d Lbs",
+    "zh": "%d.%d磅",
+    "status": "qwen-mt-plus"
+  },
+  "2707": {
+    "en": "%s Rating %c%d",
+    "zh": "%s评级 %c%d",
+    "status": "qwen-mt-plus"
+  },
+  "2708": {
+    "en": "AC Protection %c%d",
+    "zh": "AC防护 %c%d",
+    "status": "qwen-mt-plus"
+  },
+  "2709": {
+    "en": "%d Charges",
+    "zh": "%d次充能",
+    "status": "qwen-mt-plus"
+  },
+  "2710": {
+    "en": "Enchant%c%d",
+    "zh": "附魔%c%d",
+    "status": "qwen-mt-plus"
+  },
+  "2711": {
+    "en": "Modify %s - %d Points Remain",
+    "zh": "修改 %s - %d点剩余",
+    "status": "qwen-mt-plus"
+  },
+  "2712": {
+    "en": "Choose Ability - %d Points Remain",
+    "zh": "选择能力 - %d点剩余",
+    "status": "qwen-mt-plus"
+  },
+  "2713": {
+    "en": "Left-Click+ %s -Right-Click - %d Points Remain",
+    "zh": "左键+ %s -右键 - %d点剩余",
+    "status": "qwen-mt-plus"
+  },
+  "2714": {
+    "en": "Delete %s?",
+    "zh": "删除 %s？",
+    "status": "qwen-mt-plus"
+  },
+  "2715": {
+    "en": "Choose First Spell For Your Spellbook",
+    "zh": "为你的法术书选择第一本法术",
+    "status": "qwen-mt-plus"
+  },
+  "2716": {
+    "en": "Choose Second Spell For Your Spellbook",
+    "zh": "为你的法术书选择第二本法术",
+    "status": "qwen-mt-plus"
+  },
+  "2717": {
+    "en": "Choose %d Skill To Increase",
+    "zh": "选择要提升的%d技能",
+    "status": "qwen-mt-plus"
+  },
+  "2718": {
+    "en": "Choose %d Skills To Increase",
+    "zh": "选择要提升的%d技能",
+    "status": "qwen-mt-plus"
+  },
+  "2719": {
+    "en": "%s Spell",
+    "zh": "%s法术",
+    "status": "qwen-mt-plus"
+  },
+  "2720": {
+    "en": "Enter Character Name",
+    "zh": "输入角色名称",
+    "status": "existing"
+  },
+  "2721": {
+    "en": "PC ROSTER",
+    "zh": "PC名单",
+    "status": "qwen-mt-plus"
+  },
+  "2722": {
+    "en": "%s Is Ready For Adventure",
+    "zh": "%s 已准备好踏上冒险之旅",
+    "status": "qwen-mt-plus"
+  },
+  "2723": {
+    "en": "%s Is Dead",
+    "zh": "%s 已死亡",
+    "status": "qwen-mt-plus"
+  },
+  "2724": {
+    "en": "%s Is Turned To Stone",
+    "zh": "%s 已化为石像",
+    "status": "qwen-mt-plus"
+  },
+  "2725": {
+    "en": "%s Is In %s",
+    "zh": "%s 在 %s",
+    "status": "qwen-mt-plus"
+  },
+  "2726": {
+    "en": "%s Is In The Temple Morgue",
+    "zh": "%s 在神庙停尸房",
+    "status": "qwen-mt-plus"
+  },
+  "2727": {
+    "en": "%s Is Out On An Adventure",
+    "zh": "%s 正在进行冒险",
+    "status": "qwen-mt-plus"
+  },
+  "2728": {
+    "en": "Click Here To Create A New Character",
+    "zh": "点击此处创建新角色",
+    "status": "existing"
+  },
+  "2729": {
+    "en": "Revert Game To Start Of Last Adventure",
+    "zh": "将游戏恢复至上一次冒险的开始",
+    "status": "qwen-mt-plus"
+  },
+  "2730": {
+    "en": "Choose Book Of The %s Spells",
+    "zh": "选择 %s 法术之书",
+    "status": "qwen-mt-plus"
+  },
+  "2731": {
+    "en": "Add %s To Your Spellbook",
+    "zh": "将 %s 加入你的法术书",
+    "status": "qwen-mt-plus"
+  },
+  "2732": {
+    "en": "Lvl %d %s %d%c",
+    "zh": "等级 %d %s %d%c",
+    "status": "qwen-mt-plus"
+  },
+  "2733": {
+    "en": "Improve %s Skill To Lvl %d",
+    "zh": "将 %s 技能提升至等级 %d",
+    "status": "qwen-mt-plus"
+  },
+  "2734": {
+    "en": "Improve %s Skill To Lvl %d %d%c",
+    "zh": "将 %s 技能提升至等级 %d %d%c",
+    "status": "qwen-mt-plus"
+  },
+  "2735": {
+    "en": "%d GP",
+    "zh": "%d GP",
+    "status": "qwen-mt-plus"
+  },
+  "2736": {
+    "en": "%s Level %s",
+    "zh": "%s 等级 %s",
+    "status": "qwen-mt-plus"
+  },
+  "2737": {
+    "en": "%dth Level %s",
+    "zh": "%d 级 %s",
+    "status": "qwen-mt-plus"
+  },
+  "2738": {
+    "en": "1st Level %s",
+    "zh": "第1级 %s",
+    "status": "qwen-mt-plus"
+  },
+  "2739": {
+    "en": "%d'%d%c %dlbs ",
+    "zh": "%d 的 %d%c %d磅",
+    "status": "qwen-mt-plus"
+  },
+  "2740": {
+    "en": "%dyrs",
+    "zh": "%d 岁",
+    "status": "qwen-mt-plus"
+  },
+  "2741": {
+    "en": "HP %d/%d %s",
+    "zh": "生命值 %d/%d %s",
+    "status": "qwen-mt-plus"
+  },
+  "2742": {
+    "en": "You Gain %d HitPoint!",
+    "zh": "你获得了 %d 点生命值！",
+    "status": "qwen-mt-plus"
+  },
+  "2743": {
+    "en": "You Gain %d HitPoints!",
+    "zh": "你获得了 %d 点生命值！",
+    "status": "qwen-mt-plus"
+  },
+  "2744": {
+    "en": "You Made %s Level!",
+    "zh": "你达到了 %s 级！",
+    "status": "qwen-mt-plus"
+  },
+  "2745": {
+    "en": "You Made %dth Level!",
+    "zh": "你达到了 %d 级！",
+    "status": "qwen-mt-plus"
+  },
+  "2746": {
+    "en": "You Gain %d Ability Points",
+    "zh": "你获得了 %d 点能力点",
+    "status": "qwen-mt-plus"
+  },
+  "2747": {
+    "en": "You Increase Skills",
+    "zh": "你提升了技能",
+    "status": "qwen-mt-plus"
+  },
+  "2748": {
+    "en": "Choose %d Skill To Increase",
+    "zh": "选择要提升的%d技能",
+    "status": "qwen-mt-plus"
+  },
+  "2749": {
+    "en": "Choose %d Skills To Increase",
+    "zh": "选择要提升的%d技能",
+    "status": "qwen-mt-plus"
+  },
+  "2750": {
+    "en": "You Learn A New Spell",
+    "zh": "你学会了一个新法术",
+    "status": "qwen-mt-plus"
+  },
+  "2751": {
+    "en": "Choose A New Spell For Your Spellbook",
+    "zh": "为你的法术书选择一个新法术",
+    "status": "qwen-mt-plus"
+  },
+  "2752": {
+    "en": "OK",
+    "zh": "好",
+    "status": "existing"
+  },
+  "2753": {
+    "en": "NO",
+    "zh": "不",
+    "status": "qwen-mt-plus"
+  },
+  "2754": {
+    "en": "BACK",
+    "zh": "返回",
+    "status": "existing"
+  },
+  "2755": {
+    "en": "Leave Blank To Abort",
+    "zh": "留空以取消",
+    "status": "qwen-mt-plus"
+  },
+  "2756": {
+    "en": "Delete This Character?",
+    "zh": "删除该角色？",
+    "status": "existing"
+  },
+  "2757": {
+    "en": "Review Character Info and Inventory",
+    "zh": "查看角色信息与物品",
+    "status": "existing"
+  },
+  "2758": {
+    "en": "Exit The Town Inn",
+    "zh": "退出城镇旅店",
+    "status": "qwen-mt-plus"
+  },
+  "2759": {
+    "en": "Add %s To The Party",
+    "zh": "将%s加入队伍",
+    "status": "qwen-mt-plus"
+  },
+  "2760": {
+    "en": "Remove %s From The Party",
+    "zh": "从队伍中移除%s",
+    "status": "qwen-mt-plus"
+  },
+  "2761": {
+    "en": "Give All Party Gold To %s",
+    "zh": "将队伍所有金币交给%s",
+    "status": "qwen-mt-plus"
+  },
+  "2762": {
+    "en": "Choose %s As Your Character's Role",
+    "zh": "选择%s作为你的角色职业",
+    "status": "qwen-mt-plus"
+  },
+  "2763": {
+    "en": "Choose %s As Your Character's Clan",
+    "zh": "选择%s作为你的角色氏族",
+    "status": "qwen-mt-plus"
+  },
+  "2764": {
+    "en": "Choose %s As Your Character's Gender",
+    "zh": "选择%s作为你的角色性别",
+    "status": "qwen-mt-plus"
+  },
+  "2765": {
+    "en": "Choose This For Your Character's Likeness",
+    "zh": "为你的角色选择这个外观",
+    "status": "qwen-mt-plus"
+  },
+  "2766": {
+    "en": "Choose Your Character's Role",
+    "zh": "选择你的角色职业",
+    "status": "qwen-mt-plus"
+  },
+  "2767": {
+    "en": "Choose Your Character's Clan",
+    "zh": "选择你的角色氏族",
+    "status": "qwen-mt-plus"
+  },
+  "2768": {
+    "en": "Choose Your Character's Gender",
+    "zh": "选择你的角色性别",
+    "status": "qwen-mt-plus"
+  },
+  "2769": {
+    "en": "Choose Your Character's Likeness",
+    "zh": "选择你的角色外观",
+    "status": "qwen-mt-plus"
+  },
+  "2770": {
+    "en": "Go Back To Previous Section",
+    "zh": "返回上一节",
+    "status": "existing"
+  },
+  "2771": {
+    "en": "Return To Town Inn Main Menu",
+    "zh": "返回城镇旅店主菜单",
+    "status": "qwen-mt-plus"
+  },
+  "2772": {
+    "en": "Continue To Next Section",
+    "zh": "继续下一节",
+    "status": "existing"
+  },
+  "2773": {
+    "en": "Choose A Spellbook To Open",
+    "zh": "选择一本要打开的法术书",
+    "status": "qwen-mt-plus"
+  },
+  "2774": {
+    "en": "Select CONTINUE To Proceed or GO BACK",
+    "zh": "选择继续以继续，或返回",
+    "status": "qwen-mt-plus"
+  },
+  "2775": {
+    "en": "You Gain %d Ability Point",
+    "zh": "你获得%d点能力值",
+    "status": "qwen-mt-plus"
+  },
+  "2776": {
+    "en": "EXIT CHARACTER REVIEW",
+    "zh": "退出角色查看",
+    "status": "existing"
+  },
+  "2777": {
+    "en": "Your Party Is On An Adventure~Resume Savegame And Return~To Town Or REVERT The Game",
+    "zh": "你的队伍正在冒险~恢复存档并返回~城镇，或撤销游戏",
+    "status": "qwen-mt-plus"
+  },
+  "2778": {
+    "en": "This Option Reverts~The Game To The~Start Of The Last Adventure",
+    "zh": "此选项会将~游戏回滚到~上一次冒险的开始",
+    "status": "qwen-mt-plus"
+  },
+  "2779": {
+    "en": "Do You Wish To~Revert The Game?",
+    "zh": "你是否要~撤销游戏？",
+    "status": "qwen-mt-plus"
+  },
+  "2780": {
+    "en": "To Start New Party Return Last Party To Town",
+    "zh": "如需组建新队伍，请将旧队伍送回城镇",
+    "status": "qwen-mt-plus"
+  },
+  "2781": {
+    "en": "OUT ON",
+    "zh": "出发",
+    "status": "qwen-mt-plus"
+  },
+  "2782": {
+    "en": "ADVENTURE",
+    "zh": "冒险",
+    "status": "qwen-mt-plus"
+  },
+  "2783": {
+    "en": "TEMPLE",
+    "zh": "寺庙",
+    "status": "qwen-mt-plus"
+  },
+  "2784": {
+    "en": "MORGUE",
+    "zh": "殡仪馆",
+    "status": "qwen-mt-plus"
+  },
+  "2785": {
+    "en": "%s Has Special Items~Needed To Complete The Game",
+    "zh": "%s拥有完成游戏所需的特殊物品",
+    "status": "qwen-mt-plus"
+  },
+  "2786": {
+    "en": "%s Inherits %d Gold!",
+    "zh": "%s继承了%d金币！",
+    "status": "qwen-mt-plus"
+  },
+  "2787": {
+    "en": "You May Not Leave The Inn~With Characters At The Morgue",
+    "zh": "带有停尸角色时，你不能离开旅店",
+    "status": "qwen-mt-plus"
+  },
+  "2788": {
+    "en": "Left Click To Select - Right Click For Status",
+    "zh": "左键点击选择 - 右键查看状态",
+    "status": "qwen-mt-plus"
+  },
+  "2789": {
+    "en": "*Success*",
+    "zh": "*成功*",
+    "status": "qwen-mt-plus"
+  },
+  "2790": {
+    "en": "*Failure*",
+    "zh": "*失败*",
+    "status": "qwen-mt-plus"
+  },
+  "2791": {
+    "en": "Increased",
+    "zh": "提升了",
+    "status": "qwen-mt-plus"
+  },
+  "2792": {
+    "en": "Acquired",
+    "zh": "获得了",
+    "status": "qwen-mt-plus"
+  },
+  "2793": {
+    "en": "2-Handed Weapon",
+    "zh": "双手武器",
+    "status": "qwen-mt-plus"
+  },
+  "2794": {
+    "en": "2nd Weapon",
+    "zh": "副手",
+    "status": "qwen-mt-plus"
+  },
+  "2795": {
+    "en": "%s Skill",
+    "zh": "%s 技能",
+    "status": "qwen-mt-plus"
+  },
+  "2796": {
+    "en": "Minimum Strength %d",
+    "zh": "最小力量 %d",
+    "status": "qwen-mt-plus"
+  },
+  "2797": {
+    "en": "Special",
+    "zh": "特殊",
+    "status": "qwen-mt-plus"
+  },
+  "2798": {
+    "en": "Protect",
+    "zh": "保护",
+    "status": "qwen-mt-plus"
+  },
+  "2799": {
+    "en": "Repair Damage %d%c",
+    "zh": "修复伤害 %d%c",
+    "status": "qwen-mt-plus"
+  },
+  "2800": {
+    "en": "Dam%c%d",
+    "zh": "伤%c%d",
+    "status": "qwen-mt-plus"
+  },
+  "2801": {
+    "en": "Hit%c%d",
+    "zh": "命中%c%d",
+    "status": "qwen-mt-plus"
+  },
+  "2802": {
+    "en": "Tough:%d%c",
+    "zh": "坚韧：%d%c",
+    "status": "qwen-mt-plus"
+  },
+  "2803": {
+    "en": "Regen%c%d",
+    "zh": "回复%c%d",
+    "status": "qwen-mt-plus"
+  },
+  "2804": {
+    "en": "AC%c%d",
+    "zh": "AC%c%d",
+    "status": "qwen-mt-plus"
+  },
+  "2805": {
+    "en": "%d Charge",
+    "zh": "%d 充能",
+    "status": "qwen-mt-plus"
+  },
+  "2806": {
+    "en": "UNIDENTIFIED",
+    "zh": "未知",
+    "status": "qwen-mt-plus"
+  },
+  "2807": {
+    "en": "Lvl %d Spells",
+    "zh": "等级 %d 法术",
+    "status": "qwen-mt-plus"
+  },
+  "2808": {
+    "en": "Mana",
+    "zh": "法力",
+    "status": "qwen-mt-plus"
+  },
+  "2809": {
+    "en": "Price $%d",
+    "zh": "价格 $%d",
+    "status": "qwen-mt-plus"
+  },
+  "2810": {
+    "en": "Offer $%d",
+    "zh": "出价 $%d",
+    "status": "qwen-mt-plus"
+  },
+  "2811": {
+    "en": "Divvy",
+    "zh": "分摊",
+    "status": "qwen-mt-plus"
+  },
+  "2812": {
+    "en": "Black Fire Power",
+    "zh": "黑焰之力",
+    "status": "qwen-mt-plus"
+  },
+  "2813": {
+    "en": "?Strange Power?",
+    "zh": "?奇异之力?",
+    "status": "qwen-mt-plus"
+  },
+  "2814": {
+    "en": "Identify Cost $%d",
+    "zh": "鉴定费用 $%d",
+    "status": "qwen-mt-plus"
+  },
+  "2815": {
+    "en": "Repair Cost $%d",
+    "zh": "修复费用 $%d",
+    "status": "qwen-mt-plus"
+  },
+  "2816": {
+    "en": "Hit",
+    "zh": "命中",
+    "status": "qwen-mt-plus"
+  },
+  "2817": {
+    "en": "Parry",
+    "zh": "格挡",
+    "status": "qwen-mt-plus"
+  },
+  "2818": {
+    "en": "Armor",
+    "zh": "护甲",
+    "status": "qwen-mt-plus"
+  },
+  "2819": {
+    "en": "Shield",
+    "zh": "盾牌",
+    "status": "qwen-mt-plus"
+  },
+  "2820": {
+    "en": "Kills",
+    "zh": "杀敌",
+    "status": "qwen-mt-plus"
+  },
+  "2821": {
+    "en": "Assists",
+    "zh": "助攻",
+    "status": "qwen-mt-plus"
+  },
+  "2822": {
+    "en": "Speed",
+    "zh": "速度",
+    "status": "qwen-mt-plus"
+  },
+  "2823": {
+    "en": "%s Skill Is At Maximum",
+    "zh": "%s 技能已达上限",
+    "status": "qwen-mt-plus"
+  },
+  "2824": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "2825": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "2826": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "2827": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "2828": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "2829": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "2830": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "2900": {
+    "en": "Turn-Base Mode *ON*",
+    "zh": "回合制 *开启*",
+    "status": "qwen-mt-plus"
+  },
+  "2901": {
+    "en": "Real-Time Mode *ON*",
+    "zh": "实时模式 *开启*",
+    "status": "qwen-mt-plus"
+  },
+  "2902": {
+    "en": "Game~...Paused...",
+    "zh": "游戏~...暂停...",
+    "status": "qwen-mt-plus"
+  },
+  "3000": {
+    "en": "Normal",
+    "zh": "正常",
+    "status": "qwen-mt-plus"
+  },
+  "3001": {
+    "en": "Ogre",
+    "zh": "巨魔",
+    "status": "qwen-mt-plus"
+  },
+  "3002": {
+    "en": "Toad",
+    "zh": "蟾蜍",
+    "status": "qwen-mt-plus"
+  },
+  "3100": {
+    "en": "swings",
+    "zh": "挥砍",
+    "status": "qwen-mt-plus"
+  },
+  "3101": {
+    "en": "chops",
+    "zh": "斩击",
+    "status": "qwen-mt-plus"
+  },
+  "3102": {
+    "en": "thrusts",
+    "zh": "刺击",
+    "status": "qwen-mt-plus"
+  },
+  "3103": {
+    "en": "hurls",
+    "zh": "投掷",
+    "status": "qwen-mt-plus"
+  },
+  "3104": {
+    "en": "throws",
+    "zh": "扔出",
+    "status": "qwen-mt-plus"
+  },
+  "3105": {
+    "en": "fires",
+    "zh": "发射",
+    "status": "qwen-mt-plus"
+  },
+  "3106": {
+    "en": "shoots",
+    "zh": "射击",
+    "status": "qwen-mt-plus"
+  },
+  "3200": {
+    "en": "parries!",
+    "zh": "格挡！",
+    "status": "qwen-mt-plus"
+  },
+  "3201": {
+    "en": "blocks!",
+    "zh": "拦截！",
+    "status": "qwen-mt-plus"
+  },
+  "3202": {
+    "en": "deflects it!",
+    "zh": "弹开它！",
+    "status": "qwen-mt-plus"
+  },
+  "3300": {
+    "en": "shields it!",
+    "zh": "抵御！",
+    "status": "qwen-mt-plus"
+  },
+  "3301": {
+    "en": "shields it!",
+    "zh": "抵御！",
+    "status": "qwen-mt-plus"
+  },
+  "3302": {
+    "en": "shields it!",
+    "zh": "抵御！",
+    "status": "qwen-mt-plus"
+  },
+  "3400": {
+    "en": "%s dies!",
+    "zh": "%s 死亡！",
+    "status": "qwen-mt-plus"
+  },
+  "3401": {
+    "en": "The %s dies!",
+    "zh": "%s 死亡！",
+    "status": "qwen-mt-plus"
+  },
+  "3402": {
+    "en": "The spell fizzles!",
+    "zh": "法术失效！",
+    "status": "qwen-mt-plus"
+  },
+  "3403": {
+    "en": "%s lives!",
+    "zh": "%s 存活！",
+    "status": "qwen-mt-plus"
+  },
+  "3404": {
+    "en": "%s heals %d points",
+    "zh": "%s 恢复 %d 点生命值",
+    "status": "qwen-mt-plus"
+  },
+  "3405": {
+    "en": "%s sucks blood for %d life",
+    "zh": "%s 吸取 %d 点生命",
+    "status": "qwen-mt-plus"
+  },
+  "3406": {
+    "en": "%s freed of Boogre Curse!",
+    "zh": "%s 解除布格诅咒！",
+    "status": "qwen-mt-plus"
+  },
+  "3407": {
+    "en": "%s is Cursed into %s %s!",
+    "zh": "%s 被诅咒为 %s %s！",
+    "status": "qwen-mt-plus"
+  },
+  "3408": {
+    "en": "%s not affected!",
+    "zh": "%s 未受影响！",
+    "status": "qwen-mt-plus"
+  },
+  "3409": {
+    "en": "%s takes %d damage!",
+    "zh": "%s 受到 %d 点伤害！",
+    "status": "qwen-mt-plus"
+  },
+  "3410": {
+    "en": "%s not affected!",
+    "zh": "%s 未受影响！",
+    "status": "qwen-mt-plus"
+  },
+  "3411": {
+    "en": "%s not affected!",
+    "zh": "%s 未受影响！",
+    "status": "qwen-mt-plus"
+  },
+  "3412": {
+    "en": "%s not affected!",
+    "zh": "%s 未受影响！",
+    "status": "qwen-mt-plus"
+  },
+  "3413": {
+    "en": "%s becomes shadow!",
+    "zh": "%s 化为影子！",
+    "status": "qwen-mt-plus"
+  },
+  "3414": {
+    "en": "%s not affected!",
+    "zh": "%s 未受影响！",
+    "status": "qwen-mt-plus"
+  },
+  "3415": {
+    "en": "%s Weakens",
+    "zh": "%s 变弱",
+    "status": "qwen-mt-plus"
+  },
+  "3416": {
+    "en": "%s is unaffected!",
+    "zh": "%s 未受影响！",
+    "status": "qwen-mt-plus"
+  },
+  "3417": {
+    "en": "%s is unpoisoned!",
+    "zh": "%s 解毒！",
+    "status": "qwen-mt-plus"
+  },
+  "3418": {
+    "en": "%s awakens!",
+    "zh": "%s 醒来！",
+    "status": "qwen-mt-plus"
+  },
+  "3419": {
+    "en": "%s is released!",
+    "zh": "%s 被释放！",
+    "status": "qwen-mt-plus"
+  },
+  "3420": {
+    "en": "%s falls Asleep!",
+    "zh": "%s 入睡！",
+    "status": "qwen-mt-plus"
+  },
+  "3421": {
+    "en": "%s is Paralyzed!",
+    "zh": "%s 麻痹！",
+    "status": "qwen-mt-plus"
+  },
+  "3422": {
+    "en": "%s is Frightned!",
+    "zh": "%s 惊恐！",
+    "status": "qwen-mt-plus"
+  },
+  "3423": {
+    "en": "%s is Silenced!",
+    "zh": "%s 失声！",
+    "status": "qwen-mt-plus"
+  },
+  "3424": {
+    "en": "%s is Blinded!",
+    "zh": "%s 失明！",
+    "status": "qwen-mt-plus"
+  },
+  "3425": {
+    "en": "%s goes Insane!",
+    "zh": "%s 发狂了！",
+    "status": "qwen-mt-plus"
+  },
+  "3426": {
+    "en": "%s turns Invisible!",
+    "zh": "%s 变得隐形！",
+    "status": "qwen-mt-plus"
+  },
+  "3427": {
+    "en": "%s gains Bloodlust!",
+    "zh": "%s 获得嗜血！",
+    "status": "qwen-mt-plus"
+  },
+  "3428": {
+    "en": "%s gains Protection",
+    "zh": "%s 获得防护",
+    "status": "qwen-mt-plus"
+  },
+  "3429": {
+    "en": "%s not affected!",
+    "zh": "%s 不受影响！",
+    "status": "qwen-mt-plus"
+  },
+  "3430": {
+    "en": "%s Softened!",
+    "zh": "%s 变得柔软！",
+    "status": "qwen-mt-plus"
+  },
+  "3431": {
+    "en": "%s Hastened!",
+    "zh": "%s 加速！",
+    "status": "qwen-mt-plus"
+  },
+  "3432": {
+    "en": "%s not affected!",
+    "zh": "%s 不受影响！",
+    "status": "qwen-mt-plus"
+  },
+  "3433": {
+    "en": "%s Slowed",
+    "zh": "%s 变得迟缓",
+    "status": "qwen-mt-plus"
+  },
+  "3434": {
+    "en": "%s Gains 10 Hit Points",
+    "zh": "%s 获得10点生命值",
+    "status": "qwen-mt-plus"
+  },
+  "3435": {
+    "en": "%s not affected!",
+    "zh": "%s 不受影响！",
+    "status": "qwen-mt-plus"
+  },
+  "3436": {
+    "en": "%s not affected!",
+    "zh": "%s 不受影响！",
+    "status": "qwen-mt-plus"
+  },
+  "3437": {
+    "en": "%s not affected!",
+    "zh": "%s 不受影响！",
+    "status": "qwen-mt-plus"
+  },
+  "3438": {
+    "en": "%s casts %s",
+    "zh": "%s 施放了%s",
+    "status": "qwen-mt-plus"
+  },
+  "3439": {
+    "en": "%s Screams!",
+    "zh": "%s 尖叫！",
+    "status": "qwen-mt-plus"
+  },
+  "3440": {
+    "en": "%s Vomits!",
+    "zh": "%s 呕吐！",
+    "status": "qwen-mt-plus"
+  },
+  "3441": {
+    "en": "%s Gazes!",
+    "zh": "%s 凝视！",
+    "status": "qwen-mt-plus"
+  },
+  "3442": {
+    "en": "%s Breathes!",
+    "zh": "%s 呼吸！",
+    "status": "qwen-mt-plus"
+  },
+  "3443": {
+    "en": "%s Breathes!",
+    "zh": "%s 呼吸！",
+    "status": "qwen-mt-plus"
+  },
+  "3444": {
+    "en": "%s Breathes!",
+    "zh": "%s 呼吸！",
+    "status": "qwen-mt-plus"
+  },
+  "3445": {
+    "en": "%s invokes a Curse!",
+    "zh": "%s 降下诅咒！",
+    "status": "qwen-mt-plus"
+  },
+  "3446": {
+    "en": "%s removes Curse!",
+    "zh": "%s 解除诅咒！",
+    "status": "qwen-mt-plus"
+  },
+  "3447": {
+    "en": "%s Transforms!",
+    "zh": "%s 变身！",
+    "status": "qwen-mt-plus"
+  },
+  "3448": {
+    "en": "%s is Demon-Possessed!",
+    "zh": "%s 被恶魔附身！",
+    "status": "qwen-mt-plus"
+  },
+  "3449": {
+    "en": "%s is Released!",
+    "zh": "%s 被解救！",
+    "status": "qwen-mt-plus"
+  },
+  "3450": {
+    "en": "%s Breathes!",
+    "zh": "%s 呼吸！",
+    "status": "qwen-mt-plus"
+  },
+  "3451": {
+    "en": " but is Silenced!",
+    "zh": "但被沉默！",
+    "status": "qwen-mt-plus"
+  },
+  "3452": {
+    "en": "%s uses %s",
+    "zh": "%s 使用了%s",
+    "status": "qwen-mt-plus"
+  },
+  "3453": {
+    "en": "%s uses %s",
+    "zh": "%s 使用了%s",
+    "status": "qwen-mt-plus"
+  },
+  "3454": {
+    "en": " to no avail!",
+    "zh": "却毫无效果！",
+    "status": "qwen-mt-plus"
+  },
+  "3455": {
+    "en": " to no avail!",
+    "zh": "却毫无效果！",
+    "status": "qwen-mt-plus"
+  },
+  "3456": {
+    "en": " to no avail!",
+    "zh": "却毫无效果！",
+    "status": "qwen-mt-plus"
+  },
+  "3457": {
+    "en": " to no avail!",
+    "zh": "却毫无效果！",
+    "status": "qwen-mt-plus"
+  },
+  "3458": {
+    "en": "%s gives %s",
+    "zh": "%s 给出了%s",
+    "status": "qwen-mt-plus"
+  },
+  "3459": {
+    "en": "%s gives %s",
+    "zh": "%s 给出了%s",
+    "status": "qwen-mt-plus"
+  },
+  "3460": {
+    "en": "%s doesn't take %s",
+    "zh": "%s 没有接受%s",
+    "status": "qwen-mt-plus"
+  },
+  "3461": {
+    "en": "%s ignores %s",
+    "zh": "%s 忽略了%s",
+    "status": "qwen-mt-plus"
+  },
+  "3462": {
+    "en": "%s%s",
+    "zh": "%s%s",
+    "status": "qwen-mt-plus"
+  },
+  "3463": {
+    "en": "%s%s %s",
+    "zh": "%s%s %s",
+    "status": "qwen-mt-plus"
+  },
+  "3464": {
+    "en": "%s's quiver is empty!",
+    "zh": "%s 的箭囊已空！",
+    "status": "qwen-mt-plus"
+  },
+  "3465": {
+    "en": "%s %s",
+    "zh": "%s %s",
+    "status": "qwen-mt-plus"
+  },
+  "3466": {
+    "en": "%s %s",
+    "zh": "%s %s",
+    "status": "qwen-mt-plus"
+  },
+  "3467": {
+    "en": "%s %s",
+    "zh": "%s %s",
+    "status": "qwen-mt-plus"
+  },
+  "3468": {
+    "en": "%s %s",
+    "zh": "%s %s",
+    "status": "qwen-mt-plus"
+  },
+  "3469": {
+    "en": "%s %s",
+    "zh": "%s %s",
+    "status": "qwen-mt-plus"
+  },
+  "3470": {
+    "en": "%s %s",
+    "zh": "%s %s",
+    "status": "qwen-mt-plus"
+  },
+  "3471": {
+    "en": "%s is Poisoned!",
+    "zh": "%s 中毒了！",
+    "status": "qwen-mt-plus"
+  },
+  "3472": {
+    "en": "%s falls Asleep!",
+    "zh": "%s 睡着了！",
+    "status": "qwen-mt-plus"
+  },
+  "3473": {
+    "en": "%s is Paralyzed!",
+    "zh": "%s 被麻痹了！",
+    "status": "qwen-mt-plus"
+  },
+  "3474": {
+    "en": "%s is Frightned!",
+    "zh": "%s 被吓呆了！",
+    "status": "qwen-mt-plus"
+  },
+  "3475": {
+    "en": "%s's %s is destroyed!",
+    "zh": "%s 的 %s 被摧毁了！",
+    "status": "qwen-mt-plus"
+  },
+  "3476": {
+    "en": "%s misses! (OutOfRange)",
+    "zh": "%s 未命中！（超距）",
+    "status": "qwen-mt-plus"
+  },
+  "3477": {
+    "en": "%s %s",
+    "zh": "%s %s",
+    "status": "qwen-mt-plus"
+  },
+  "3478": {
+    "en": "Dead %s gets deader...",
+    "zh": "死去的 %s 变得更死...",
+    "status": "qwen-mt-plus"
+  },
+  "3479": {
+    "en": "%s too close...",
+    "zh": "%s 太近了...",
+    "status": "qwen-mt-plus"
+  },
+  "3480": {
+    "en": "%s misses!",
+    "zh": "%s 未命中！",
+    "status": "qwen-mt-plus"
+  },
+  "3481": {
+    "en": "%s's %s breaks!",
+    "zh": "%s 的 %s 断裂了！",
+    "status": "qwen-mt-plus"
+  },
+  "3482": {
+    "en": "%s %s",
+    "zh": "%s %s",
+    "status": "qwen-mt-plus"
+  },
+  "3483": {
+    "en": "%s %s",
+    "zh": "%s %s",
+    "status": "qwen-mt-plus"
+  },
+  "3484": {
+    "en": "%s takes no damage!",
+    "zh": "%s 没有受到伤害！",
+    "status": "qwen-mt-plus"
+  },
+  "3485": {
+    "en": "%s hit for %d damage!",
+    "zh": "%s 受到 %d 点伤害！",
+    "status": "qwen-mt-plus"
+  },
+  "3486": {
+    "en": "%s is unhurt!",
+    "zh": "%s 没受伤！",
+    "status": "qwen-mt-plus"
+  },
+  "3487": {
+    "en": "%s misses!",
+    "zh": "%s 未命中！",
+    "status": "qwen-mt-plus"
+  },
+  "3488": {
+    "en": "%s %s",
+    "zh": "%s %s",
+    "status": "qwen-mt-plus"
+  },
+  "3489": {
+    "en": "%s misses! (OutOfRange)",
+    "zh": "%s 未命中！（超距）",
+    "status": "qwen-mt-plus"
+  },
+  "3490": {
+    "en": "Dead %s gets deader...",
+    "zh": "死去的 %s 变得更死...",
+    "status": "qwen-mt-plus"
+  },
+  "3491": {
+    "en": "%s too close...",
+    "zh": "%s 太近了...",
+    "status": "qwen-mt-plus"
+  },
+  "3492": {
+    "en": "%s misses!",
+    "zh": "%s 未命中！",
+    "status": "qwen-mt-plus"
+  },
+  "3493": {
+    "en": "%s %s",
+    "zh": "%s %s",
+    "status": "qwen-mt-plus"
+  },
+  "3494": {
+    "en": "%s %s",
+    "zh": "%s %s",
+    "status": "qwen-mt-plus"
+  },
+  "3495": {
+    "en": "%s takes no damage!",
+    "zh": "%s 没有受到伤害！",
+    "status": "qwen-mt-plus"
+  },
+  "3496": {
+    "en": "%s hit for %d damage!",
+    "zh": "%s 受到 %d 点伤害！",
+    "status": "qwen-mt-plus"
+  },
+  "3497": {
+    "en": "%s is unhurt!",
+    "zh": "%s 没受伤！",
+    "status": "qwen-mt-plus"
+  },
+  "3498": {
+    "en": "%s attemps to Steal",
+    "zh": "%s 试图偷窃",
+    "status": "qwen-mt-plus"
+  },
+  "3499": {
+    "en": "%s gets nothing",
+    "zh": "%s 一无所获",
+    "status": "qwen-mt-plus"
+  },
+  "3500": {
+    "en": "%s gets nothing",
+    "zh": "%s 一无所获",
+    "status": "qwen-mt-plus"
+  },
+  "3501": {
+    "en": "%s whiffs!",
+    "zh": "%s 偷空了！",
+    "status": "qwen-mt-plus"
+  },
+  "3502": {
+    "en": "%s stole something!",
+    "zh": "%s 偷到了东西！",
+    "status": "qwen-mt-plus"
+  },
+  "3503": {
+    "en": "%s caught stealing!",
+    "zh": "%s 被抓到偷窃！",
+    "status": "qwen-mt-plus"
+  },
+  "3504": {
+    "en": "%s gets nothing",
+    "zh": "%s 一无所获",
+    "status": "qwen-mt-plus"
+  },
+  "3505": {
+    "en": "%s caught stealing!",
+    "zh": "%s 被抓到偷窃！",
+    "status": "qwen-mt-plus"
+  },
+  "3506": {
+    "en": "%s gets nothing",
+    "zh": "%s 一无所获",
+    "status": "qwen-mt-plus"
+  },
+  "3507": {
+    "en": "%s caught stealing!",
+    "zh": "%s 又被抓住偷窃！",
+    "status": "qwen-mt-plus"
+  },
+  "3508": {
+    "en": "%s gets nothing",
+    "zh": "%s 什么也得不到",
+    "status": "qwen-mt-plus"
+  },
+  "3509": {
+    "en": "%s defending...",
+    "zh": "%s 正在防御……",
+    "status": "qwen-mt-plus"
+  },
+  "3510": {
+    "en": "%s dismounts...",
+    "zh": "%s 下马了……",
+    "status": "qwen-mt-plus"
+  },
+  "3511": {
+    "en": "%s mounts the %s",
+    "zh": "%s 骑上了 %s",
+    "status": "qwen-mt-plus"
+  },
+  "3512": {
+    "en": "%s can't mount the %s",
+    "zh": "%s 无法骑上 %s",
+    "status": "qwen-mt-plus"
+  },
+  "3513": {
+    "en": "%s Earns %d Exp",
+    "zh": "%s 获得 %d 经验",
+    "status": "qwen-mt-plus"
+  },
+  "3514": {
+    "en": "%s gets %d Gold",
+    "zh": "%s 获得 %d 黄金",
+    "status": "qwen-mt-plus"
+  },
+  "3515": {
+    "en": "%s steals %d Gold!",
+    "zh": "%s 偷走了 %d 黄金！",
+    "status": "qwen-mt-plus"
+  },
+  "3516": {
+    "en": "%s's %s returns!",
+    "zh": "%s 的 %s 回来了！",
+    "status": "qwen-mt-plus"
+  },
+  "3517": {
+    "en": "%s gets %s %s",
+    "zh": "%s 获得 %s %s",
+    "status": "qwen-mt-plus"
+  },
+  "3518": {
+    "en": "%s buys %s %s",
+    "zh": "%s 购买 %s %s",
+    "status": "qwen-mt-plus"
+  },
+  "3519": {
+    "en": "%s steals %s %s!",
+    "zh": "%s 偷走了 %s %s！",
+    "status": "qwen-mt-plus"
+  },
+  "3520": {
+    "en": "%s can't carry any more",
+    "zh": "%s 已经装不下更多物品",
+    "status": "qwen-mt-plus"
+  },
+  "3521": {
+    "en": "%s gets nothing",
+    "zh": "%s 一无所获",
+    "status": "qwen-mt-plus"
+  },
+  "3522": {
+    "en": "%s can see again!",
+    "zh": "%s 又能看见了！",
+    "status": "qwen-mt-plus"
+  },
+  "3523": {
+    "en": "%s gains Heroic Might!",
+    "zh": "%s 获得英雄之力！",
+    "status": "qwen-mt-plus"
+  },
+  "3524": {
+    "en": "%s regains sanity!",
+    "zh": "%s 恢复理智！",
+    "status": "qwen-mt-plus"
+  },
+  "3525": {
+    "en": "%s gains Nimble!",
+    "zh": "%s 获得敏捷！",
+    "status": "qwen-mt-plus"
+  },
+  "3526": {
+    "en": "%s gains Lure!",
+    "zh": "%s 获得魅惑！",
+    "status": "qwen-mt-plus"
+  },
+  "3527": {
+    "en": "%s gains Repel!",
+    "zh": "%s 获得驱散！",
+    "status": "qwen-mt-plus"
+  },
+  "3528": {
+    "en": "%s is made well!",
+    "zh": "%s 被治愈！",
+    "status": "qwen-mt-plus"
+  },
+  "3529": {
+    "en": "%s eradicated of disease!",
+    "zh": "%s 病毒被清除！",
+    "status": "qwen-mt-plus"
+  },
+  "3530": {
+    "en": "%s gains Vine Of Life!",
+    "zh": "%s 获得生命藤蔓！",
+    "status": "qwen-mt-plus"
+  },
+  "3531": {
+    "en": "%s saved by Vine Of Life!",
+    "zh": "%s 被生命藤蔓救下！",
+    "status": "qwen-mt-plus"
+  },
+  "3532": {
+    "en": "%s is unsilenced!",
+    "zh": "%s 解除了沉默！",
+    "status": "qwen-mt-plus"
+  },
+  "3533": {
+    "en": "%s regains poise!",
+    "zh": "%s 重新找回平衡！",
+    "status": "qwen-mt-plus"
+  },
+  "3534": {
+    "en": "%s's enchantments destroyed!",
+    "zh": "%s 的附魔被摧毁！",
+    "status": "qwen-mt-plus"
+  },
+  "3535": {
+    "en": "%s gains Lavawalk!",
+    "zh": "%s 获得熔岩步！",
+    "status": "qwen-mt-plus"
+  },
+  "3536": {
+    "en": "%s gains Reflect Damage!",
+    "zh": "%s 获得反射伤害！",
+    "status": "qwen-mt-plus"
+  },
+  "3537": {
+    "en": "%s not affected!",
+    "zh": "%s 完全免疫！",
+    "status": "qwen-mt-plus"
+  },
+  "3538": {
+    "en": "%s is unstoned!",
+    "zh": "%s 被解除石化！",
+    "status": "qwen-mt-plus"
+  },
+  "3539": {
+    "en": "%s is turned to Stone!",
+    "zh": "%s 被变成石头！",
+    "status": "qwen-mt-plus"
+  },
+  "3540": {
+    "en": "%s is not slain!",
+    "zh": "%s 并未被杀死！",
+    "status": "qwen-mt-plus"
+  },
+  "3541": {
+    "en": "%s takes critical damage!",
+    "zh": "%s 受到了致命伤害！",
+    "status": "qwen-mt-plus"
+  },
+  "3542": {
+    "en": "%s is slain!",
+    "zh": "%s 被杀死了！",
+    "status": "qwen-mt-plus"
+  },
+  "3543": {
+    "en": "%s Frenzies!",
+    "zh": "%s 进入狂暴状态！",
+    "status": "qwen-mt-plus"
+  },
+  "3544": {
+    "en": "%s becomes a Walking Bomb!",
+    "zh": "%s 变成了行走的炸弹！",
+    "status": "qwen-mt-plus"
+  },
+  "3545": {
+    "en": "%s not affected!",
+    "zh": "%s 未受影响！",
+    "status": "qwen-mt-plus"
+  },
+  "3546": {
+    "en": "%s gains Merlin's Shield!",
+    "zh": "%s 获得梅林之盾！",
+    "status": "qwen-mt-plus"
+  },
+  "3547": {
+    "en": "%s not possessed!",
+    "zh": "%s 未被附身！",
+    "status": "qwen-mt-plus"
+  },
+  "3548": {
+    "en": "%s is possessed!",
+    "zh": "%s 已被附身！",
+    "status": "qwen-mt-plus"
+  },
+  "3549": {
+    "en": "%s freed from Twisted Master!",
+    "zh": "%s 从扭曲大师手中获释！",
+    "status": "qwen-mt-plus"
+  },
+  "3550": {
+    "en": "%s possessed by Twisted Master!",
+    "zh": "%s 被扭曲大师附身！",
+    "status": "qwen-mt-plus"
+  },
+  "3551": {
+    "en": "%s freed from the Evil Curse!",
+    "zh": "%s 摆脱了邪恶诅咒！",
+    "status": "qwen-mt-plus"
+  },
+  "3552": {
+    "en": "%s is hexed by an Evil Curse!",
+    "zh": "%s 中了邪恶诅咒！",
+    "status": "qwen-mt-plus"
+  },
+  "3553": {
+    "en": "%s is charmed!",
+    "zh": "%s 被魅惑！",
+    "status": "qwen-mt-plus"
+  },
+  "3554": {
+    "en": "%s is insane!",
+    "zh": "%s 精神错乱！",
+    "status": "qwen-mt-plus"
+  },
+  "3555": {
+    "en": "(MINDLEECH) %s...",
+    "zh": "(心灵吸取) %s...",
+    "status": "qwen-mt-plus"
+  },
+  "3556": {
+    "en": "%s not affected!",
+    "zh": "%s 未受影响！",
+    "status": "qwen-mt-plus"
+  },
+  "3557": {
+    "en": "%s yields 50 gold!",
+    "zh": "%s 赚得50金币！",
+    "status": "qwen-mt-plus"
+  },
+  "3558": {
+    "en": "%d %ss appear!",
+    "zh": "%d 出现了%s个怪物！",
+    "status": "qwen-mt-plus"
+  },
+  "3559": {
+    "en": "But nothing appears...",
+    "zh": "但什么也没出现……",
+    "status": "qwen-mt-plus"
+  },
+  "3560": {
+    "en": "%s takes %d Reflect Damage!",
+    "zh": "%s 承受了%d点反射伤害！",
+    "status": "qwen-mt-plus"
+  },
+  "3561": {
+    "en": "GIANTSTRIKES %s",
+    "zh": "巨人打击 %s",
+    "status": "qwen-mt-plus"
+  },
+  "3562": {
+    "en": "%s takes %d Soulbane Damage!",
+    "zh": "%s 承受了%d点灵魂枯竭伤害！",
+    "status": "qwen-mt-plus"
+  },
+  "3563": {
+    "en": "%s saved by Guardian Angel!",
+    "zh": "%s 被守护天使救下！",
+    "status": "qwen-mt-plus"
+  },
+  "3564": {
+    "en": "%s creates Mana Vacuum!",
+    "zh": "%s 创造了魔力真空！",
+    "status": "qwen-mt-plus"
+  },
+  "3565": {
+    "en": "%s is Mana Drained!",
+    "zh": "%s 的魔力被抽干！",
+    "status": "qwen-mt-plus"
+  },
+  "3566": {
+    "en": " which fizzles!",
+    "zh": "结果无效！",
+    "status": "qwen-mt-plus"
+  },
+  "3567": {
+    "en": "%s cloaks in shadows!",
+    "zh": "%s 隐入阴影！",
+    "status": "qwen-mt-plus"
+  },
+  "3568": {
+    "en": "%s tries to cloak but fails",
+    "zh": "%s 试图隐身但失败了",
+    "status": "qwen-mt-plus"
+  },
+  "3569": {
+    "en": "%s breathes Fire",
+    "zh": "%s 喷出火焰",
+    "status": "qwen-mt-plus"
+  },
+  "3570": {
+    "en": "%s gazes with Evil Eye",
+    "zh": "%s 以邪眼凝视",
+    "status": "qwen-mt-plus"
+  },
+  "3571": {
+    "en": "%s breathes Frost",
+    "zh": "%s 呼出寒霜",
+    "status": "qwen-mt-plus"
+  },
+  "3572": {
+    "en": "%s is too tired for Dragon Fire",
+    "zh": "%s 太累，无法施展龙焰",
+    "status": "qwen-mt-plus"
+  },
+  "3573": {
+    "en": "%s is too tired for Evil Eye",
+    "zh": "%s 太累，无法施展邪眼",
+    "status": "qwen-mt-plus"
+  },
+  "3574": {
+    "en": "%s is too tired for Vampire Breath",
+    "zh": "%s 太累，无法施展吸血鬼之息",
+    "status": "qwen-mt-plus"
+  },
+  "3575": {
+    "en": "%s buys %s for $%s",
+    "zh": "%s 以$%s购买了%s",
+    "status": "qwen-mt-plus"
+  },
+  "3576": {
+    "en": "%s sells %s for $%s",
+    "zh": "%s 以$%s卖出了%s",
+    "status": "qwen-mt-plus"
+  },
+  "3577": {
+    "en": "%s heals %d points!",
+    "zh": "%s 恢复了%d点生命值！",
+    "status": "qwen-mt-plus"
+  },
+  "3578": {
+    "en": "%s takes %d damage!",
+    "zh": "%s 受到%d点伤害！",
+    "status": "qwen-mt-plus"
+  },
+  "3579": {
+    "en": "%s gains %d hit points!",
+    "zh": "%s 增加了%d点生命值！",
+    "status": "qwen-mt-plus"
+  },
+  "3580": {
+    "en": "%s loses %d hit points!",
+    "zh": "%s 减少了%d点生命值！",
+    "status": "qwen-mt-plus"
+  },
+  "3581": {
+    "en": "%s gains %s!",
+    "zh": "%s 获得了%s！",
+    "status": "qwen-mt-plus"
+  },
+  "3582": {
+    "en": "%s loses %s!",
+    "zh": "%s 失去了%s！",
+    "status": "qwen-mt-plus"
+  },
+  "3583": {
+    "en": "%s acquires %s trait!",
+    "zh": "%s 获得了%s特质！",
+    "status": "qwen-mt-plus"
+  },
+  "3584": {
+    "en": "%s loses %s trait!",
+    "zh": "%s 失去了%s特质！",
+    "status": "qwen-mt-plus"
+  },
+  "3585": {
+    "en": "%s learns %s spell!",
+    "zh": "%s 学会了 %s 法术！",
+    "status": "qwen-mt-plus"
+  },
+  "3586": {
+    "en": "%s forgets %s spell!",
+    "zh": "%s 忘记了 %s 法术！",
+    "status": "qwen-mt-plus"
+  },
+  "3587": {
+    "en": "%s gains %s skill!",
+    "zh": "%s 获得了 %s 技能！",
+    "status": "qwen-mt-plus"
+  },
+  "3588": {
+    "en": "%s loses %s skill!",
+    "zh": "%s 失去了 %s 技能！",
+    "status": "qwen-mt-plus"
+  },
+  "3589": {
+    "en": "%s smashes the %s!",
+    "zh": "%s 砸碎了 %s！",
+    "status": "qwen-mt-plus"
+  },
+  "3590": {
+    "en": "%s invokes the Mavin Sword!",
+    "zh": "%s 召唤出了马文之剑！",
+    "status": "qwen-mt-plus"
+  },
+  "3591": {
+    "en": "%s possesses %s!!",
+    "zh": "%s 拥有了 %s！！",
+    "status": "qwen-mt-plus"
+  },
+  "3592": {
+    "en": "%s has been tricked!",
+    "zh": "%s 上当了！",
+    "status": "qwen-mt-plus"
+  },
+  "3593": {
+    "en": "The spell fails!",
+    "zh": "法术失败了！",
+    "status": "qwen-mt-plus"
+  },
+  "3594": {
+    "en": "%s turns to bone!",
+    "zh": "%s 变成了骨头！",
+    "status": "qwen-mt-plus"
+  },
+  "3595": {
+    "en": "%s turns to ash!",
+    "zh": "%s 化作了灰烬！",
+    "status": "qwen-mt-plus"
+  },
+  "3596": {
+    "en": "%s feels nauseous and gags!",
+    "zh": "%s 感到恶心，干呕！",
+    "status": "qwen-mt-plus"
+  },
+  "3597": {
+    "en": "%s is diseased!",
+    "zh": "%s 患上了疾病！",
+    "status": "qwen-mt-plus"
+  },
+  "3598": {
+    "en": "%s spits ooze!",
+    "zh": "%s 咳出黏液！",
+    "status": "qwen-mt-plus"
+  },
+  "3599": {
+    "en": "%s tries to fight but %s!",
+    "zh": "%s 试图战斗，但 %s！",
+    "status": "qwen-mt-plus"
+  },
+  "3600": {
+    "en": "%s tries to cast a spell but %s!",
+    "zh": "%s 试图施法，但 %s！",
+    "status": "qwen-mt-plus"
+  },
+  "3601": {
+    "en": "%s tries to use it but %s!",
+    "zh": "%s 试图使用它，但 %s！",
+    "status": "qwen-mt-plus"
+  },
+  "3602": {
+    "en": "%s tries to steal but %s!",
+    "zh": "%s 试图偷窃，但 %s！",
+    "status": "qwen-mt-plus"
+  },
+  "3603": {
+    "en": "gags",
+    "zh": "干呕",
+    "status": "qwen-mt-plus"
+  },
+  "3604": {
+    "en": "is cursed",
+    "zh": "被诅咒",
+    "status": "qwen-mt-plus"
+  },
+  "3605": {
+    "en": "%s loses %s from wasting disease...",
+    "zh": "%s 因消耗性疾病失去了 %s...",
+    "status": "qwen-mt-plus"
+  },
+  "3606": {
+    "en": "%s loses %d Hit Point from wasting disease...",
+    "zh": "%s 因消耗性疾病失去了 %d 生命值...",
+    "status": "qwen-mt-plus"
+  },
+  "3607": {
+    "en": "%s loses %d Hit Points from wasting disease...",
+    "zh": "%s 因消耗性疾病失去了 %d 点生命值...",
+    "status": "qwen-mt-plus"
+  },
+  "3608": {
+    "en": "%s is Stunned!",
+    "zh": "%s 被眩晕了！",
+    "status": "qwen-mt-plus"
+  },
+  "3609": {
+    "en": "%s is knocked unconscious!",
+    "zh": "%s 被击昏了！",
+    "status": "qwen-mt-plus"
+  },
+  "3610": {
+    "en": "%s is Diseased!",
+    "zh": "%s 患上了疾病！",
+    "status": "qwen-mt-plus"
+  },
+  "3611": {
+    "en": "%s vanishes!",
+    "zh": "%s 消失了！",
+    "status": "qwen-mt-plus"
+  },
+  "3612": {
+    "en": "%s teleporting to Portal!",
+    "zh": "%s 正在传送至传送门！",
+    "status": "qwen-mt-plus"
+  },
+  "3613": {
+    "en": "Portal created!",
+    "zh": "传送门已生成！",
+    "status": "qwen-mt-plus"
+  },
+  "3614": {
+    "en": "It",
+    "zh": "它",
+    "status": "qwen-mt-plus"
+  },
+  "3615": {
+    "en": "%s casts Twisted Master on %s!",
+    "zh": "%s 对 %s 施放了扭曲大师！",
+    "status": "qwen-mt-plus"
+  },
+  "3616": {
+    "en": "%s casts Twisted Master!",
+    "zh": "%s 施放了扭曲大师！",
+    "status": "qwen-mt-plus"
+  },
+  "3617": {
+    "en": "%s calls for help!",
+    "zh": "%s 呼救！",
+    "status": "qwen-mt-plus"
+  },
+  "3618": {
+    "en": "%s spits swamp gas!",
+    "zh": "%s 喷出沼气！",
+    "status": "qwen-mt-plus"
+  },
+  "3619": {
+    "en": "%s is mana drained!",
+    "zh": "%s 的魔力被抽干了！",
+    "status": "qwen-mt-plus"
+  },
+  "3620": {
+    "en": "%s whistles for help!",
+    "zh": "%s 吹口哨求援！",
+    "status": "qwen-mt-plus"
+  },
+  "3621": {
+    "en": "%s electrifies!",
+    "zh": "%s 被电击了！",
+    "status": "qwen-mt-plus"
+  },
+  "3622": {
+    "en": "%s squawks!",
+    "zh": "%s 尖叫了一声！",
+    "status": "qwen-mt-plus"
+  },
+  "3623": {
+    "en": "%s radiates!",
+    "zh": "%s 发射辐射！",
+    "status": "qwen-mt-plus"
+  },
+  "3624": {
+    "en": "%s plays %s",
+    "zh": "%s 弹奏 %s",
+    "status": "qwen-mt-plus"
+  },
+  "3625": {
+    "en": "%s regains %d Mana!",
+    "zh": "%s 恢复了 %d 点魔力！",
+    "status": "qwen-mt-plus"
+  },
+  "3626": {
+    "en": "%s regains all Mana!",
+    "zh": "%s 恢复了全部魔力！",
+    "status": "qwen-mt-plus"
+  },
+  "3627": {
+    "en": "%s uses Mana Potion",
+    "zh": "%s 使用了魔力药水",
+    "status": "qwen-mt-plus"
+  },
+  "3628": {
+    "en": "%s uses Kerielle's Elixer",
+    "zh": "%s 使用了凯瑞尔的灵药",
+    "status": "qwen-mt-plus"
+  },
+  "3629": {
+    "en": "%s rubs the Golden Lamp",
+    "zh": "%s 摩擦了金灯",
+    "status": "qwen-mt-plus"
+  },
+  "3630": {
+    "en": "But Nothing Happens...",
+    "zh": "但什么也没发生……",
+    "status": "qwen-mt-plus"
+  },
+  "3631": {
+    "en": "%s invokes the Curse of the Mavin!",
+    "zh": "%s 施放了马文的诅咒！",
+    "status": "qwen-mt-plus"
+  },
+  "3632": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "3633": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "3634": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "3635": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "3636": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "3637": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "3638": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "3639": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "3640": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "3800": {
+    "en": "YES",
+    "zh": "是",
+    "status": "existing"
+  },
+  "3801": {
+    "en": "NO",
+    "zh": "否",
+    "status": "existing"
+  },
+  "3802": {
+    "en": "OK",
+    "zh": "好",
+    "status": "existing"
+  },
+  "3900": {
+    "en": "A",
+    "zh": "A",
+    "status": "qwen-mt-plus"
+  },
+  "3901": {
+    "en": "An",
+    "zh": "An",
+    "status": "qwen-mt-plus"
+  },
+  "3950": {
+    "en": "a",
+    "zh": "a",
+    "status": "qwen-mt-plus"
+  },
+  "3951": {
+    "en": "an",
+    "zh": "an",
+    "status": "qwen-mt-plus"
+  },
+  "4000": {
+    "en": "<empty>",
+    "zh": "<空>",
+    "status": "qwen-mt-plus"
+  },
+  "4001": {
+    "en": "Low",
+    "zh": "低",
+    "status": "qwen-mt-plus"
+  },
+  "4002": {
+    "en": "High",
+    "zh": "高",
+    "status": "qwen-mt-plus"
+  },
+  "4003": {
+    "en": "Low",
+    "zh": "低",
+    "status": "qwen-mt-plus"
+  },
+  "4004": {
+    "en": "Medium",
+    "zh": "中",
+    "status": "qwen-mt-plus"
+  },
+  "4005": {
+    "en": "High",
+    "zh": "高",
+    "status": "qwen-mt-plus"
+  },
+  "4006": {
+    "en": "Software Driver",
+    "zh": "软件驱动",
+    "status": "qwen-mt-plus"
+  },
+  "4007": {
+    "en": "D3D 640x480",
+    "zh": "D3D 640x480",
+    "status": "qwen-mt-plus"
+  },
+  "4008": {
+    "en": "Off",
+    "zh": "关闭",
+    "status": "qwen-mt-plus"
+  },
+  "4009": {
+    "en": "On",
+    "zh": "开启",
+    "status": "qwen-mt-plus"
+  },
+  "4010": {
+    "en": "Low",
+    "zh": "低",
+    "status": "qwen-mt-plus"
+  },
+  "4011": {
+    "en": "High",
+    "zh": "高",
+    "status": "qwen-mt-plus"
+  },
+  "4012": {
+    "en": "Low",
+    "zh": "低",
+    "status": "qwen-mt-plus"
+  },
+  "4013": {
+    "en": "Medium",
+    "zh": "中",
+    "status": "qwen-mt-plus"
+  },
+  "4014": {
+    "en": "High",
+    "zh": "高",
+    "status": "qwen-mt-plus"
+  },
+  "4015": {
+    "en": "Lowest",
+    "zh": "最低",
+    "status": "qwen-mt-plus"
+  },
+  "4016": {
+    "en": "Low",
+    "zh": "低",
+    "status": "qwen-mt-plus"
+  },
+  "4017": {
+    "en": "Medium",
+    "zh": "中",
+    "status": "qwen-mt-plus"
+  },
+  "4018": {
+    "en": "High",
+    "zh": "高",
+    "status": "qwen-mt-plus"
+  },
+  "4019": {
+    "en": "Low",
+    "zh": "低",
+    "status": "qwen-mt-plus"
+  },
+  "4020": {
+    "en": "Medium",
+    "zh": "中等",
+    "status": "qwen-mt-plus"
+  },
+  "4021": {
+    "en": "High",
+    "zh": "高",
+    "status": "qwen-mt-plus"
+  },
+  "4022": {
+    "en": "Easy",
+    "zh": "简单",
+    "status": "qwen-mt-plus"
+  },
+  "4023": {
+    "en": "Normal",
+    "zh": "正常",
+    "status": "qwen-mt-plus"
+  },
+  "4024": {
+    "en": "Hard",
+    "zh": "困难",
+    "status": "qwen-mt-plus"
+  },
+  "4025": {
+    "en": "Seldom",
+    "zh": "很少",
+    "status": "qwen-mt-plus"
+  },
+  "4026": {
+    "en": "Average",
+    "zh": "平均",
+    "status": "qwen-mt-plus"
+  },
+  "4027": {
+    "en": "Often",
+    "zh": "经常",
+    "status": "qwen-mt-plus"
+  },
+  "4028": {
+    "en": "Easy",
+    "zh": "简单",
+    "status": "qwen-mt-plus"
+  },
+  "4029": {
+    "en": "Normal",
+    "zh": "正常",
+    "status": "qwen-mt-plus"
+  },
+  "4030": {
+    "en": "Hard",
+    "zh": "困难",
+    "status": "qwen-mt-plus"
+  },
+  "4031": {
+    "en": "Safe",
+    "zh": "安全",
+    "status": "qwen-mt-plus"
+  },
+  "4032": {
+    "en": "Protected",
+    "zh": "受保护",
+    "status": "qwen-mt-plus"
+  },
+  "4033": {
+    "en": "Guarded",
+    "zh": "被守护",
+    "status": "qwen-mt-plus"
+  },
+  "4034": {
+    "en": "Deathmatch",
+    "zh": "死斗模式",
+    "status": "qwen-mt-plus"
+  },
+  "4035": {
+    "en": "Off",
+    "zh": "关闭",
+    "status": "qwen-mt-plus"
+  },
+  "4036": {
+    "en": "On",
+    "zh": "开启",
+    "status": "qwen-mt-plus"
+  },
+  "4037": {
+    "en": "Off",
+    "zh": "关闭",
+    "status": "qwen-mt-plus"
+  },
+  "4038": {
+    "en": "On",
+    "zh": "开启",
+    "status": "qwen-mt-plus"
+  },
+  "4039": {
+    "en": "Look",
+    "zh": "观察",
+    "status": "qwen-mt-plus"
+  },
+  "4040": {
+    "en": "Move",
+    "zh": "移动",
+    "status": "qwen-mt-plus"
+  },
+  "4041": {
+    "en": "The Gamma Setting Will Be~Updated The Next Time~The Game Is Started",
+    "zh": "下次启动游戏时，伽马设置将被更新",
+    "status": "qwen-mt-plus"
+  },
+  "4042": {
+    "en": "The Model Textures Will Be~Updated The Next Time~The Game Is Started",
+    "zh": "下次启动游戏时，模型贴图将被更新",
+    "status": "qwen-mt-plus"
+  },
+  "4043": {
+    "en": "The Driver Setting Will Be~Updated The Next Time~The Game Is Started",
+    "zh": "下次启动游戏时，驱动设置将被更新",
+    "status": "qwen-mt-plus"
+  },
+  "4044": {
+    "en": "This Option Destroys~All Current Game Data",
+    "zh": "此选项会销毁所有当前的游戏数据",
+    "status": "qwen-mt-plus"
+  },
+  "4045": {
+    "en": "Do You Wish To~Reset The Game Adventures?",
+    "zh": "您是否要重置游戏冒险？",
+    "status": "qwen-mt-plus"
+  },
+  "4046": {
+    "en": "D3D 800x600",
+    "zh": "D3D 800x600",
+    "status": "qwen-mt-plus"
+  },
+  "4047": {
+    "en": "D3D 1024x768",
+    "zh": "D3D 1024x768",
+    "status": "qwen-mt-plus"
+  },
+  "4300": {
+    "en": "X Axis Action:",
+    "zh": "X轴动作：",
+    "status": "qwen-mt-plus"
+  },
+  "4301": {
+    "en": "Y Axis Action:",
+    "zh": "Y轴动作：",
+    "status": "qwen-mt-plus"
+  },
+  "4302": {
+    "en": "Forward:",
+    "zh": "前进：",
+    "status": "qwen-mt-plus"
+  },
+  "4303": {
+    "en": "Back:",
+    "zh": "后退：",
+    "status": "qwen-mt-plus"
+  },
+  "4304": {
+    "en": "Strafe Right:",
+    "zh": "向右横移：",
+    "status": "qwen-mt-plus"
+  },
+  "4305": {
+    "en": "Strafe Left:",
+    "zh": "向左横移：",
+    "status": "qwen-mt-plus"
+  },
+  "4306": {
+    "en": "Turn Right:",
+    "zh": "向右转：",
+    "status": "qwen-mt-plus"
+  },
+  "4307": {
+    "en": "Turn Left:",
+    "zh": "向左转：",
+    "status": "qwen-mt-plus"
+  },
+  "4308": {
+    "en": "Look Up:",
+    "zh": "向上看：",
+    "status": "qwen-mt-plus"
+  },
+  "4309": {
+    "en": "Look Down:",
+    "zh": "向下看：",
+    "status": "qwen-mt-plus"
+  },
+  "4310": {
+    "en": "Center View:",
+    "zh": "视野居中：",
+    "status": "qwen-mt-plus"
+  },
+  "4311": {
+    "en": "Run:",
+    "zh": "跑步：",
+    "status": "qwen-mt-plus"
+  },
+  "4312": {
+    "en": "Jump/Climb/Swim:",
+    "zh": "跳跃/攀爬/游泳：",
+    "status": "qwen-mt-plus"
+  },
+  "4313": {
+    "en": "Fly:",
+    "zh": "飞行：",
+    "status": "qwen-mt-plus"
+  },
+  "4314": {
+    "en": "Camera View:",
+    "zh": "摄像机视角：",
+    "status": "qwen-mt-plus"
+  },
+  "4315": {
+    "en": "Camera Right:",
+    "zh": "摄像机右转：",
+    "status": "qwen-mt-plus"
+  },
+  "4316": {
+    "en": "Camera Left:",
+    "zh": "摄像机左转：",
+    "status": "qwen-mt-plus"
+  },
+  "4317": {
+    "en": "Camera Reset:",
+    "zh": "摄像机重置：",
+    "status": "qwen-mt-plus"
+  },
+  "4318": {
+    "en": "View Distance In:",
+    "zh": "视距拉近：",
+    "status": "qwen-mt-plus"
+  },
+  "4319": {
+    "en": "View Distance Out:",
+    "zh": "视距拉远：",
+    "status": "qwen-mt-plus"
+  },
+  "4320": {
+    "en": "View Resolution:",
+    "zh": "视角分辨率：",
+    "status": "qwen-mt-plus"
+  },
+  "4321": {
+    "en": "Y Axis Toggle:",
+    "zh": "Y轴切换：",
+    "status": "qwen-mt-plus"
+  },
+  "4322": {
+    "en": "Pause:",
+    "zh": "暂停：",
+    "status": "qwen-mt-plus"
+  },
+  "4323": {
+    "en": "Text Window Resize:",
+    "zh": "文本窗口缩放：",
+    "status": "qwen-mt-plus"
+  },
+  "4324": {
+    "en": "Real-Time Toggle:",
+    "zh": "实时切换：",
+    "status": "qwen-mt-plus"
+  },
+  "4325": {
+    "en": "Safemode Override:",
+    "zh": "安全模式覆盖：",
+    "status": "qwen-mt-plus"
+  },
+  "4326": {
+    "en": "Pass Turn:",
+    "zh": "过渡回合：",
+    "status": "qwen-mt-plus"
+  },
+  "4327": {
+    "en": "Talk Hotkey:",
+    "zh": "对话快捷键：",
+    "status": "qwen-mt-plus"
+  },
+  "4328": {
+    "en": "Fight Hotkey:",
+    "zh": "战斗快捷键：",
+    "status": "qwen-mt-plus"
+  },
+  "4329": {
+    "en": "Magic Hotkey:",
+    "zh": "法术快捷键：",
+    "status": "qwen-mt-plus"
+  },
+  "4330": {
+    "en": "Steal Hotkey:",
+    "zh": "偷窃快捷键：",
+    "status": "qwen-mt-plus"
+  },
+  "4331": {
+    "en": "Use-Give Hotkey:",
+    "zh": "使用/赠送快捷键：",
+    "status": "qwen-mt-plus"
+  },
+  "4332": {
+    "en": "Carry Hotkey:",
+    "zh": "携带快捷键：",
+    "status": "qwen-mt-plus"
+  },
+  "4333": {
+    "en": "Automap Hotkey:",
+    "zh": "自动地图快捷键：",
+    "status": "qwen-mt-plus"
+  },
+  "4334": {
+    "en": "Camera Rotate:",
+    "zh": "摄像机旋转：",
+    "status": "qwen-mt-plus"
+  },
+  "4335": {
+    "en": "Camera Zoom-In:",
+    "zh": "摄像机变焦进：",
+    "status": "qwen-mt-plus"
+  },
+  "4336": {
+    "en": "Camera Zoom-Out:",
+    "zh": "摄像机变焦出：",
+    "status": "qwen-mt-plus"
+  },
+  "4500": {
+    "en": "TOWN",
+    "zh": "城镇",
+    "status": "qwen-mt-plus"
+  },
+  "4501": {
+    "en": "SPOKE",
+    "zh": "支路",
+    "status": "qwen-mt-plus"
+  },
+  "4502": {
+    "en": "ENTRY",
+    "zh": "入口",
+    "status": "qwen-mt-plus"
+  },
+  "4503": {
+    "en": "XIT",
+    "zh": "出口",
+    "status": "qwen-mt-plus"
+  },
+  "4600": {
+    "en": "FIGHT",
+    "zh": "战斗",
+    "status": "qwen-mt-plus"
+  },
+  "4601": {
+    "en": "MAGIC",
+    "zh": "法术",
+    "status": "qwen-mt-plus"
+  },
+  "4602": {
+    "en": "STEAL",
+    "zh": "偷窃",
+    "status": "qwen-mt-plus"
+  },
+  "4603": {
+    "en": "USE/GIVE",
+    "zh": "使用/赠送",
+    "status": "qwen-mt-plus"
+  },
+  "4604": {
+    "en": "TALK",
+    "zh": "对话",
+    "status": "qwen-mt-plus"
+  },
+  "4605": {
+    "en": "CARRY OBJECT",
+    "zh": "携带物品",
+    "status": "qwen-mt-plus"
+  },
+  "4606": {
+    "en": "SPECIAL OPS",
+    "zh": "特殊行动",
+    "status": "qwen-mt-plus"
+  },
+  "4607": {
+    "en": "VIEW MAP",
+    "zh": "查看地图",
+    "status": "qwen-mt-plus"
+  },
+  "4608": {
+    "en": "USE/GIVE",
+    "zh": "使用/赠送",
+    "status": "qwen-mt-plus"
+  },
+  "4650": {
+    "en": "DRAGON FIRE",
+    "zh": "龙焰",
+    "status": "qwen-mt-plus"
+  },
+  "4651": {
+    "en": "EVIL EYE",
+    "zh": "邪恶之眼",
+    "status": "qwen-mt-plus"
+  },
+  "4652": {
+    "en": "VAMPIRE BREATH",
+    "zh": "吸血鬼之息",
+    "status": "qwen-mt-plus"
+  },
+  "4653": {
+    "en": "VAMPIRE BITE",
+    "zh": "吸血鬼之咬",
+    "status": "qwen-mt-plus"
+  },
+  "4654": {
+    "en": "SHADOW CLOAK",
+    "zh": "影子斗篷",
+    "status": "qwen-mt-plus"
+  },
+  "4700": {
+    "en": "ENGAGE ENEMY",
+    "zh": "与敌人交战",
+    "status": "qwen-mt-plus"
+  },
+  "4701": {
+    "en": "WAIT FOR ORDERS",
+    "zh": "等待指令",
+    "status": "qwen-mt-plus"
+  },
+  "4750": {
+    "en": "STAND GROUND",
+    "zh": "坚守阵地",
+    "status": "qwen-mt-plus"
+  },
+  "4751": {
+    "en": "FOLLOW LEADER",
+    "zh": "跟随领袖",
+    "status": "qwen-mt-plus"
+  },
+  "4800": {
+    "en": "NORMAL MODE",
+    "zh": "普通模式",
+    "status": "qwen-mt-plus"
+  },
+  "4801": {
+    "en": "ATTACK MODE",
+    "zh": "进攻模式",
+    "status": "qwen-mt-plus"
+  },
+  "4802": {
+    "en": "DEFEND MODE",
+    "zh": "防御模式",
+    "status": "qwen-mt-plus"
+  },
+  "4803": {
+    "en": "RETREAT MODE",
+    "zh": "退却模式",
+    "status": "qwen-mt-plus"
+  },
+  "4804": {
+    "en": "HOLD POSITION",
+    "zh": "原地待命",
+    "status": "qwen-mt-plus"
+  },
+  "4805": {
+    "en": "SNEAK",
+    "zh": "潜行",
+    "status": "qwen-mt-plus"
+  },
+  "4806": {
+    "en": "FLY",
+    "zh": "飞行",
+    "status": "qwen-mt-plus"
+  },
+  "4807": {
+    "en": "CAMERA VIEW",
+    "zh": "摄像机视角",
+    "status": "qwen-mt-plus"
+  },
+  "4808": {
+    "en": "GROUP PARTY",
+    "zh": "组队",
+    "status": "qwen-mt-plus"
+  },
+  "4809": {
+    "en": "SPLIT PARTY",
+    "zh": "分队",
+    "status": "qwen-mt-plus"
+  },
+  "4810": {
+    "en": "CANCEL",
+    "zh": "取消",
+    "status": "qwen-mt-plus"
+  },
+  "5000": {
+    "en": "QUIT",
+    "zh": "退出",
+    "status": "qwen-mt-plus"
+  },
+  "5001": {
+    "en": "SETUP",
+    "zh": "设置",
+    "status": "qwen-mt-plus"
+  },
+  "5002": {
+    "en": "SAVE GAME",
+    "zh": "保存游戏",
+    "status": "qwen-mt-plus"
+  },
+  "5003": {
+    "en": "Exit The Game~Without Saving?",
+    "zh": "退出游戏~不保存？",
+    "status": "qwen-mt-plus"
+  },
+  "5004": {
+    "en": "GOLD",
+    "zh": "黄金",
+    "status": "qwen-mt-plus"
+  },
+  "5005": {
+    "en": "%dQty $%d GP",
+    "zh": "%d数量 $%d GP",
+    "status": "qwen-mt-plus"
+  },
+  "5006": {
+    "en": "$%d GP",
+    "zh": "$%d GP",
+    "status": "qwen-mt-plus"
+  },
+  "5007": {
+    "en": "Warship Helm",
+    "zh": "战舰舵手",
+    "status": "qwen-mt-plus"
+  },
+  "5008": {
+    "en": "DEAD",
+    "zh": "死亡",
+    "status": "qwen-mt-plus"
+  },
+  "5009": {
+    "en": "STONE",
+    "zh": "石头",
+    "status": "qwen-mt-plus"
+  },
+  "5010": {
+    "en": "PARALYZED",
+    "zh": "麻痹",
+    "status": "qwen-mt-plus"
+  },
+  "5011": {
+    "en": "ASLEEP",
+    "zh": "睡眠",
+    "status": "qwen-mt-plus"
+  },
+  "5012": {
+    "en": "Devices",
+    "zh": "装置",
+    "status": "qwen-mt-plus"
+  },
+  "5013": {
+    "en": "Traps",
+    "zh": "陷阱",
+    "status": "qwen-mt-plus"
+  },
+  "5014": {
+    "en": "Party Options",
+    "zh": "小队选项",
+    "status": "qwen-mt-plus"
+  },
+  "5015": {
+    "en": "NO ONE TO JOIN",
+    "zh": "无人可加入",
+    "status": "qwen-mt-plus"
+  },
+  "5016": {
+    "en": "GROUP IS MOUNTED",
+    "zh": "小队已骑乘",
+    "status": "qwen-mt-plus"
+  },
+  "5017": {
+    "en": "FORM NEW GROUP",
+    "zh": "组建新小队",
+    "status": "qwen-mt-plus"
+  },
+  "5018": {
+    "en": "JOIN %s",
+    "zh": "加入 %s",
+    "status": "qwen-mt-plus"
+  },
+  "5019": {
+    "en": "Combat Mode",
+    "zh": "战斗模式",
+    "status": "qwen-mt-plus"
+  },
+  "5020": {
+    "en": "Follow Mode",
+    "zh": "跟随模式",
+    "status": "qwen-mt-plus"
+  },
+  "5021": {
+    "en": "...Waiting...~For Other Players",
+    "zh": "...等待...~其他玩家",
+    "status": "qwen-mt-plus"
+  },
+  "5022": {
+    "en": "%s Can't Reach The %s",
+    "zh": "%s 无法到达 %s",
+    "status": "qwen-mt-plus"
+  },
+  "5023": {
+    "en": "FIGHT",
+    "zh": "战斗",
+    "status": "qwen-mt-plus"
+  },
+  "5024": {
+    "en": "MAGIC",
+    "zh": "魔法",
+    "status": "qwen-mt-plus"
+  },
+  "5025": {
+    "en": "USE",
+    "zh": "使用",
+    "status": "qwen-mt-plus"
+  },
+  "5026": {
+    "en": "GIVE",
+    "zh": "给予",
+    "status": "qwen-mt-plus"
+  },
+  "5027": {
+    "en": "CARRY",
+    "zh": "携带",
+    "status": "qwen-mt-plus"
+  },
+  "5028": {
+    "en": "STEAL",
+    "zh": "偷取",
+    "status": "qwen-mt-plus"
+  },
+  "5029": {
+    "en": "Exit The Game~Without Saving?",
+    "zh": "退出游戏~不保存？",
+    "status": "qwen-mt-plus"
+  },
+  "5030": {
+    "en": "...Waiting...~For Other Players",
+    "zh": "...等待...~其他玩家",
+    "status": "qwen-mt-plus"
+  },
+  "5031": {
+    "en": "...Loading...~Please Wait",
+    "zh": "...加载中...~请稍候",
+    "status": "qwen-mt-plus"
+  },
+  "5032": {
+    "en": "...Loading...~Please Wait",
+    "zh": "...加载中...~请稍候",
+    "status": "qwen-mt-plus"
+  },
+  "5033": {
+    "en": "...Waiting...~For Controller",
+    "zh": "...等待...~控制器",
+    "status": "qwen-mt-plus"
+  },
+  "5034": {
+    "en": "...Loading...~Please Wait",
+    "zh": "...加载中...~请稍候",
+    "status": "qwen-mt-plus"
+  },
+  "5035": {
+    "en": "Primary Device",
+    "zh": "主设备",
+    "status": "qwen-mt-plus"
+  },
+  "5036": {
+    "en": "Device Error~AudioInit: %d",
+    "zh": "设备错误~AudioInit: %d",
+    "status": "qwen-mt-plus"
+  },
+  "5037": {
+    "en": "Device Error~Can't Find CD-ROM Drive",
+    "zh": "设备错误~无法找到光驱",
+    "status": "qwen-mt-plus"
+  },
+  "5038": {
+    "en": "Please Insert~CD-ROM DISC 2",
+    "zh": "请插入~CD-ROM 第二张光盘",
+    "status": "qwen-mt-plus"
+  },
+  "5039": {
+    "en": "QUIT THE GAME",
+    "zh": "退出游戏",
+    "status": "qwen-mt-plus"
+  },
+  "5040": {
+    "en": "SINGLE PLAYER",
+    "zh": "单人模式",
+    "status": "qwen-mt-plus"
+  },
+  "5041": {
+    "en": "MULTI-PLAYER CONNECT",
+    "zh": "多人联机",
+    "status": "qwen-mt-plus"
+  },
+  "5042": {
+    "en": "SYSTEM CONFIGURATION",
+    "zh": "系统设置",
+    "status": "qwen-mt-plus"
+  },
+  "5043": {
+    "en": "PLAY INTRO",
+    "zh": "播放片头",
+    "status": "qwen-mt-plus"
+  },
+  "5044": {
+    "en": "CREDITS",
+    "zh": "片尾字幕",
+    "status": "qwen-mt-plus"
+  },
+  "5045": {
+    "en": "%s Is Dead~Play A Healthy Character",
+    "zh": "%s 已死亡~请选择健康的角色",
+    "status": "qwen-mt-plus"
+  },
+  "5046": {
+    "en": "Network Error~%s Unable To Join",
+    "zh": "网络错误~%s 无法加入",
+    "status": "qwen-mt-plus"
+  },
+  "5047": {
+    "en": "%s Needs An Item...",
+    "zh": "%s 需要一件物品...",
+    "status": "qwen-mt-plus"
+  },
+  "5048": {
+    "en": "%s Uses The %s...",
+    "zh": "%s 使用了 %s...",
+    "status": "qwen-mt-plus"
+  },
+  "5049": {
+    "en": "%s Tries The %s, But Nothing Happens...",
+    "zh": "%s 尝试使用 %s，但没有任何效果...",
+    "status": "qwen-mt-plus"
+  },
+  "5050": {
+    "en": "Strange Waters Vitalize %s!",
+    "zh": "怪异之水使 %s 充满活力！",
+    "status": "qwen-mt-plus"
+  },
+  "5051": {
+    "en": "Strange Waters Poison %s!",
+    "zh": "怪异之水使 %s 中毒！",
+    "status": "qwen-mt-plus"
+  },
+  "5052": {
+    "en": "Mystic Fire Burns %s!",
+    "zh": "神秘之火灼烧 %s！",
+    "status": "qwen-mt-plus"
+  },
+  "5053": {
+    "en": "Mystic Fire Heals %s!",
+    "zh": "神秘之火治愈 %s！",
+    "status": "qwen-mt-plus"
+  },
+  "5054": {
+    "en": "Lava Burns %s!",
+    "zh": "岩浆灼烧 %s！",
+    "status": "qwen-mt-plus"
+  },
+  "5055": {
+    "en": "%s takes %d damage!",
+    "zh": "%s 受到 %d 点伤害！",
+    "status": "qwen-mt-plus"
+  },
+  "5056": {
+    "en": "%d %s Nearby!",
+    "zh": "%d %s 在附近！",
+    "status": "qwen-mt-plus"
+  },
+  "5057": {
+    "en": "%s is drowning!",
+    "zh": "%s 正在溺水！",
+    "status": "qwen-mt-plus"
+  },
+  "5058": {
+    "en": "%s takes %d poison damage",
+    "zh": "%s 受到 %d 点毒伤",
+    "status": "qwen-mt-plus"
+  },
+  "5059": {
+    "en": "%s dies from poison!",
+    "zh": "%s 因中毒而死！",
+    "status": "qwen-mt-plus"
+  },
+  "5060": {
+    "en": "%s takes %d crush damage!",
+    "zh": "%s 受到 %d 点碾压伤害！",
+    "status": "qwen-mt-plus"
+  },
+  "5061": {
+    "en": "Dropping %s from the session!",
+    "zh": "将 %s 从会话中移除！",
+    "status": "qwen-mt-plus"
+  },
+  "5062": {
+    "en": "Inventory Full~Unable To Divvy",
+    "zh": "物品栏已满~无法分配",
+    "status": "qwen-mt-plus"
+  },
+  "5063": {
+    "en": "Divvy %s",
+    "zh": "分配 %s",
+    "status": "qwen-mt-plus"
+  },
+  "5064": {
+    "en": "%d/%d Lbs.",
+    "zh": "%d/%d 磅",
+    "status": "qwen-mt-plus"
+  },
+  "5065": {
+    "en": "Group %s",
+    "zh": "组队 %s",
+    "status": "qwen-mt-plus"
+  },
+  "5066": {
+    "en": "Enter Character Name",
+    "zh": "输入角色名称",
+    "status": "qwen-mt-plus"
+  },
+  "5067": {
+    "en": "Getting the %s",
+    "zh": "正在获取 %s",
+    "status": "qwen-mt-plus"
+  },
+  "5068": {
+    "en": "Going to the %s",
+    "zh": "前往 %s",
+    "status": "qwen-mt-plus"
+  },
+  "5069": {
+    "en": "Open File Error~Filename: %s",
+    "zh": "打开文件错误~文件名：%s",
+    "status": "qwen-mt-plus"
+  },
+  "5070": {
+    "en": "* Savegame *~Version Incompatible",
+    "zh": "* 存档 *~版本不兼容",
+    "status": "qwen-mt-plus"
+  },
+  "5071": {
+    "en": "Create File Error~Filename: %s",
+    "zh": "创建文件错误~文件名：%s",
+    "status": "qwen-mt-plus"
+  },
+  "5072": {
+    "en": "Open File Error~Filename: %s",
+    "zh": "打开文件错误~文件名：%s",
+    "status": "qwen-mt-plus"
+  },
+  "5073": {
+    "en": "Create File Error~Filename: %s",
+    "zh": "创建文件错误~文件名：%s",
+    "status": "qwen-mt-plus"
+  },
+  "5074": {
+    "en": "%s %2d, %4d  12:%02d AM",
+    "zh": "%s %2d，%4d 12:%02d 上午",
+    "status": "qwen-mt-plus"
+  },
+  "5075": {
+    "en": "%s %2d, %4d  %2d:%02d PM",
+    "zh": "%s %2d，%4d %2d:%02d 下午",
+    "status": "qwen-mt-plus"
+  },
+  "5076": {
+    "en": "%s %2d, %4d  %2d:%02d PM",
+    "zh": "%s %2d，%4d %2d:%02d 下午",
+    "status": "qwen-mt-plus"
+  },
+  "5077": {
+    "en": "%s %2d, %4d  %2d:%02d AM",
+    "zh": "%s %2d，%4d %2d:%02d 上午",
+    "status": "qwen-mt-plus"
+  },
+  "5078": {
+    "en": "Overwrite Existing Game?",
+    "zh": "覆盖现有游戏？",
+    "status": "qwen-mt-plus"
+  },
+  "5079": {
+    "en": "Savegame Description",
+    "zh": "存档描述",
+    "status": "qwen-mt-plus"
+  },
+  "5080": {
+    "en": "Delete This Game?",
+    "zh": "删除此游戏？",
+    "status": "qwen-mt-plus"
+  },
+  "5081": {
+    "en": "%s set off %s %s Trap!",
+    "zh": "%s 触发了 %s %s 陷阱！",
+    "status": "qwen-mt-plus"
+  },
+  "5082": {
+    "en": "%s inspects the %s...",
+    "zh": "%s 检查着 %s...",
+    "status": "qwen-mt-plus"
+  },
+  "5083": {
+    "en": "Object",
+    "zh": "物品",
+    "status": "qwen-mt-plus"
+  },
+  "5084": {
+    "en": "%s fails to pick the Lock",
+    "zh": "%s 未能打开锁",
+    "status": "qwen-mt-plus"
+  },
+  "5085": {
+    "en": "%s disarms the %s Trap!",
+    "zh": "%s 解除了 %s 陷阱！",
+    "status": "qwen-mt-plus"
+  },
+  "5086": {
+    "en": "%s fails to disarm the Trap",
+    "zh": "%s 未能解除陷阱",
+    "status": "qwen-mt-plus"
+  },
+  "5087": {
+    "en": "%s protected by Lavawalk!",
+    "zh": "%s 受到熔岩步保护！",
+    "status": "qwen-mt-plus"
+  },
+  "5088": {
+    "en": "%s dies of Bloodthirst!",
+    "zh": "%s 因嗜血而死！",
+    "status": "qwen-mt-plus"
+  },
+  "5089": {
+    "en": "%s dying of Bloodthirst!",
+    "zh": "%s 正因嗜血而濒死！",
+    "status": "qwen-mt-plus"
+  },
+  "5090": {
+    "en": "%s is equipped!",
+    "zh": "%s 已装备！",
+    "status": "qwen-mt-plus"
+  },
+  "5091": {
+    "en": "%s can't carry any more!",
+    "zh": "%s 无法再携带更多物品！",
+    "status": "qwen-mt-plus"
+  },
+  "5092": {
+    "en": "%s takes the %s...",
+    "zh": "%s 拿起了 %s...",
+    "status": "qwen-mt-plus"
+  },
+  "5093": {
+    "en": "Please Insert~CD-ROM DISC %d",
+    "zh": "请插入~CD-ROM 光盘 %d",
+    "status": "qwen-mt-plus"
+  },
+  "5094": {
+    "en": "Movies~Not Available",
+    "zh": "影片~不可用",
+    "status": "qwen-mt-plus"
+  },
+  "5095": {
+    "en": "NOT",
+    "zh": "不",
+    "status": "qwen-mt-plus"
+  },
+  "5096": {
+    "en": "READY",
+    "zh": "准备就绪",
+    "status": "qwen-mt-plus"
+  },
+  "5097": {
+    "en": "DRAGON FIRE",
+    "zh": "龙焰",
+    "status": "qwen-mt-plus"
+  },
+  "5098": {
+    "en": "EVIL EYE",
+    "zh": "邪眼",
+    "status": "qwen-mt-plus"
+  },
+  "5099": {
+    "en": "VAMPIRE BREATH",
+    "zh": "吸血鬼之息",
+    "status": "qwen-mt-plus"
+  },
+  "5100": {
+    "en": "VAMPIRE BITE",
+    "zh": "吸血鬼之咬",
+    "status": "qwen-mt-plus"
+  },
+  "5101": {
+    "en": "SHADOW CLOAK",
+    "zh": "影子斗篷",
+    "status": "qwen-mt-plus"
+  },
+  "5102": {
+    "en": "FLYING",
+    "zh": "飞行",
+    "status": "qwen-mt-plus"
+  },
+  "5103": {
+    "en": "%s flying!",
+    "zh": "%s 正在飞行！",
+    "status": "qwen-mt-plus"
+  },
+  "5104": {
+    "en": "%s stops flying",
+    "zh": "%s 停止飞行",
+    "status": "qwen-mt-plus"
+  },
+  "5105": {
+    "en": "%s can't fly carrying %s!",
+    "zh": "%s 携带 %s 时无法飞行！",
+    "status": "qwen-mt-plus"
+  },
+  "5106": {
+    "en": "GROUP IS FLYING",
+    "zh": "小队正在飞行",
+    "status": "qwen-mt-plus"
+  },
+  "5107": {
+    "en": "Disarm Trap",
+    "zh": "解除陷阱",
+    "status": "qwen-mt-plus"
+  },
+  "5108": {
+    "en": "DISARM",
+    "zh": "解除",
+    "status": "qwen-mt-plus"
+  },
+  "5109": {
+    "en": "Easy",
+    "zh": "容易",
+    "status": "qwen-mt-plus"
+  },
+  "5110": {
+    "en": "Moderate",
+    "zh": "中等",
+    "status": "qwen-mt-plus"
+  },
+  "5111": {
+    "en": "Difficult",
+    "zh": "困难",
+    "status": "qwen-mt-plus"
+  },
+  "5112": {
+    "en": "Intricate",
+    "zh": "精密",
+    "status": "qwen-mt-plus"
+  },
+  "5113": {
+    "en": "Impossible",
+    "zh": "不可能",
+    "status": "qwen-mt-plus"
+  },
+  "5114": {
+    "en": "The Entire Party~Has Been Wiped Out!",
+    "zh": "整个队伍~全军覆没！",
+    "status": "qwen-mt-plus"
+  },
+  "5115": {
+    "en": "%s picks the Lock!",
+    "zh": "%s 打开了锁！",
+    "status": "qwen-mt-plus"
+  },
+  "5116": {
+    "en": "Pick Lock",
+    "zh": "开锁",
+    "status": "qwen-mt-plus"
+  },
+  "5117": {
+    "en": "Once",
+    "zh": "一次",
+    "status": "qwen-mt-plus"
+  },
+  "5118": {
+    "en": "Repeat",
+    "zh": "重复",
+    "status": "qwen-mt-plus"
+  },
+  "5119": {
+    "en": "TALK",
+    "zh": "谈话",
+    "status": "qwen-mt-plus"
+  },
+  "5120": {
+    "en": "REPLY",
+    "zh": "回答",
+    "status": "qwen-mt-plus"
+  },
+  "5121": {
+    "en": "MAP",
+    "zh": "地图",
+    "status": "qwen-mt-plus"
+  },
+  "5122": {
+    "en": "Use",
+    "zh": "使用",
+    "status": "qwen-mt-plus"
+  },
+  "5123": {
+    "en": "Give",
+    "zh": "交给",
+    "status": "qwen-mt-plus"
+  },
+  "5124": {
+    "en": "%s dies from %s's curse!",
+    "zh": "%s 因 %s 的诅咒而死亡！",
+    "status": "qwen-mt-plus"
+  },
+  "5125": {
+    "en": "%s loses 1 hit point from %s's curse!",
+    "zh": "%s 因 %s 的诅咒而失去1点生命值！",
+    "status": "qwen-mt-plus"
+  },
+  "5126": {
+    "en": "TRADE",
+    "zh": "交易",
+    "status": "qwen-mt-plus"
+  },
+  "5127": {
+    "en": "Buy",
+    "zh": "购买",
+    "status": "qwen-mt-plus"
+  },
+  "5128": {
+    "en": "Sell",
+    "zh": "卖出",
+    "status": "qwen-mt-plus"
+  },
+  "5129": {
+    "en": "%s drinks but is not affected!",
+    "zh": "%s 喝了，但没有受到影响！",
+    "status": "qwen-mt-plus"
+  },
+  "5130": {
+    "en": "%s drinks and feels refreshed!",
+    "zh": "%s 喝了，感觉神清气爽！",
+    "status": "qwen-mt-plus"
+  },
+  "5131": {
+    "en": "%s drinks and is healed!",
+    "zh": "%s 喝了，被治愈了！",
+    "status": "qwen-mt-plus"
+  },
+  "5132": {
+    "en": "%s drinks and is cured!",
+    "zh": "%s 喝了，被解除了疾病！",
+    "status": "qwen-mt-plus"
+  },
+  "5133": {
+    "en": "%s drinks and is healed!",
+    "zh": "%s 喝了，被治愈了！",
+    "status": "qwen-mt-plus"
+  },
+  "5134": {
+    "en": "%s drinks and is poisoned!",
+    "zh": "%s 喝了，中毒了！",
+    "status": "qwen-mt-plus"
+  },
+  "5135": {
+    "en": "%s drinks and is diseased!",
+    "zh": "%s 喝了，染病了！",
+    "status": "qwen-mt-plus"
+  },
+  "5136": {
+    "en": "%s drinks and is paralyzed!",
+    "zh": "%s 喝了，被麻痹了！",
+    "status": "qwen-mt-plus"
+  },
+  "5137": {
+    "en": "%s drinks and is turned into stone!",
+    "zh": "%s 喝了，被变成了石头！",
+    "status": "qwen-mt-plus"
+  },
+  "5138": {
+    "en": "%s drinks and dies!",
+    "zh": "%s 喝了，死了！",
+    "status": "qwen-mt-plus"
+  },
+  "5139": {
+    "en": "%s drinks and is mana charged!",
+    "zh": "%s 喝了，获得了法力充能！",
+    "status": "qwen-mt-plus"
+  },
+  "5140": {
+    "en": "%s drinks and is mana drained!",
+    "zh": "%s 喝了，失去了法力！",
+    "status": "qwen-mt-plus"
+  },
+  "5141": {
+    "en": "%s forces open the Lock!",
+    "zh": "%s 强行打开了锁！",
+    "status": "qwen-mt-plus"
+  },
+  "5142": {
+    "en": "%s forces open the %s!",
+    "zh": "%s 强行打开了 %s！",
+    "status": "qwen-mt-plus"
+  },
+  "5143": {
+    "en": "The Lock is jammed!",
+    "zh": "锁被卡住了！",
+    "status": "qwen-mt-plus"
+  },
+  "5144": {
+    "en": "%s jammed the Lock!",
+    "zh": "%s 卡住了锁！",
+    "status": "qwen-mt-plus"
+  },
+  "5145": {
+    "en": "%s fails to force the Lock",
+    "zh": "%s 未能强行打开锁",
+    "status": "qwen-mt-plus"
+  },
+  "5146": {
+    "en": "Skill %d",
+    "zh": "技能 %d",
+    "status": "qwen-mt-plus"
+  },
+  "5147": {
+    "en": "START THE GAME",
+    "zh": "开始游戏",
+    "status": "existing"
+  },
+  "5148": {
+    "en": "Cloak",
+    "zh": "斗篷",
+    "status": "qwen-mt-plus"
+  },
+  "5149": {
+    "en": "Cloaked",
+    "zh": "隐形斗篷",
+    "status": "qwen-mt-plus"
+  },
+  "5150": {
+    "en": "Invisible",
+    "zh": "隐形",
+    "status": "qwen-mt-plus"
+  },
+  "5151": {
+    "en": "Dragon Fire",
+    "zh": "龙焰",
+    "status": "qwen-mt-plus"
+  },
+  "5152": {
+    "en": "Evil Eye",
+    "zh": "邪眼",
+    "status": "qwen-mt-plus"
+  },
+  "5153": {
+    "en": "Vampire Breath",
+    "zh": "吸血鬼之息",
+    "status": "qwen-mt-plus"
+  },
+  "5154": {
+    "en": "Vampire Bite",
+    "zh": "吸血鬼之咬",
+    "status": "qwen-mt-plus"
+  },
+  "5155": {
+    "en": "Shadow Cloak",
+    "zh": "影子斗篷",
+    "status": "qwen-mt-plus"
+  },
+  "5156": {
+    "en": "Flying",
+    "zh": "飞行",
+    "status": "qwen-mt-plus"
+  },
+  "5157": {
+    "en": "The %s opens!",
+    "zh": "%s 打开了！",
+    "status": "qwen-mt-plus"
+  },
+  "5158": {
+    "en": "The %s does not open...",
+    "zh": "%s 没有打开……",
+    "status": "qwen-mt-plus"
+  },
+  "5159": {
+    "en": "CTRL TO TARGET",
+    "zh": "按 CTRL 键瞄准",
+    "status": "qwen-mt-plus"
+  },
+  "5160": {
+    "en": "LMOUSE TO SELECT",
+    "zh": "按左键选择",
+    "status": "qwen-mt-plus"
+  },
+  "5161": {
+    "en": "RMOUSE TO REVIEW",
+    "zh": "按右键查看",
+    "status": "qwen-mt-plus"
+  },
+  "5162": {
+    "en": "Unknown Entity",
+    "zh": "未知实体",
+    "status": "qwen-mt-plus"
+  },
+  "5163": {
+    "en": "CD-ROM DISC FAILURE",
+    "zh": "CD-ROM 光盘故障",
+    "status": "qwen-mt-plus"
+  },
+  "5164": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "5165": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "5166": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "5167": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "5168": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "5169": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "5500": {
+    "en": "Warriors are experts in physical combat, and can use almost any kind of weapon and armor",
+    "zh": "战士是近战专家，几乎可以使用任何种类的武器和盔甲。",
+    "status": "qwen-mt-plus"
+  },
+  "5501": {
+    "en": "Wizards are experts in Sun and Stone magic spells, which are more offensive and destructive in nature",
+    "zh": "法师擅长日术与石术，这些法术更具攻击性和破坏力。",
+    "status": "qwen-mt-plus"
+  },
+  "5502": {
+    "en": "Priests are experts in Spirit and Vine magic spells, which are more defensive and beneficial in nature",
+    "zh": "牧师擅长灵术与藤术，这些法术更偏向防御与增益。",
+    "status": "qwen-mt-plus"
+  },
+  "5503": {
+    "en": "Rogues are masters at disarming traps, and make excellent thieves and pickpockets",
+    "zh": "盗贼精通解除陷阱，是出色的窃贼与扒手。",
+    "status": "qwen-mt-plus"
+  },
+  "5504": {
+    "en": "Rangers are fighters who gain an advantage with all ranged weapons, and are able to learn nature spells and acquire thief abilities",
+    "zh": "游侠是擅长远程武器的战士，能够学习自然法术并掌握盗贼技能。",
+    "status": "qwen-mt-plus"
+  },
+  "5505": {
+    "en": "The Bard is a master thief, magician, and musician, able to steal, disarm traps, learn spells, and play magical instruments",
+    "zh": "吟游者既是盗贼、魔法师，也是音乐家，既能偷窃、解除陷阱，又能学习法术并演奏魔法乐器。",
+    "status": "qwen-mt-plus"
+  },
+  "5506": {
+    "en": "The Samurai is the swiftest of swordsmen, and as a shugenja is able to learn spells of the fire magic variety",
+    "zh": "武士是剑术最快的高手，身为修验者还能学习火系法术。",
+    "status": "qwen-mt-plus"
+  },
+  "5507": {
+    "en": "Paladins are the most noble of knights, and are able to learn spells of the healing magic variety",
+    "zh": "圣骑是最高贵的骑士，能够学习治疗系法术。",
+    "status": "qwen-mt-plus"
+  },
+  "5508": {
+    "en": "Barbarians are the toughest of fighters, gaining enhanced combat abilities, and are able to learn thieving skills",
+    "zh": "野蛮人是最坚韧的战士，拥有强化的战斗能力，并能习得盗窃技能。",
+    "status": "qwen-mt-plus"
+  },
+  "5509": {
+    "en": "The Monk is devoted to both mind and body, able to master the art of Kung Fu, as well as learn magic spells of the spiritual variety",
+    "zh": "武僧身心兼修，既能精通功夫，又能学习精神类法术。",
+    "status": "qwen-mt-plus"
+  },
+  "5510": {
+    "en": "The Ninja is the master of the night, adept at Kung Fu, acquiring thief skills, and is able to learn the magic of the dark",
+    "zh": "忍者是黑夜的主宰，擅长功夫，掌握盗贼技能，并能学习黑暗魔法。",
+    "status": "qwen-mt-plus"
+  },
+  "5511": {
+    "en": "The Warlock is the mightiest sorcerer of all, able to acquire magic spells of all the different varieties",
+    "zh": "术师是所有角色中最强大的法师，能够掌握各种类型的魔法。",
+    "status": "qwen-mt-plus"
+  },
+  "5512": {
+    "en": "The Assassin is the deadliest character of all, with all powers of the Ninja, master of concealment, critical strike, and diabolic magic",
+    "zh": "刺客是所有角色中最致命的，兼具忍者的各项能力，精通潜行、暴击以及恶魔魔法。",
+    "status": "qwen-mt-plus"
+  },
+  "5513": {
+    "en": "The Zenmaster is highest role possible, a devout monk, master of all skills and magics, able to develop mind and body beyond all others",
+    "zh": "禅师是所能达到的最高职业，是一位虔诚的僧侣，精通所有技能与魔法，能够将身心修炼至超越常人的境界。",
+    "status": "qwen-mt-plus"
+  },
+  "5514": {
+    "en": "The Valkyrie, legendary escort of the dead, these female heroines acquire special combat skills, protections, and magic of the stone",
+    "zh": "女武神，传说中的亡者护送者，这些女性英雄习得特殊的战斗技巧、防护能力以及石之魔法。",
+    "status": "qwen-mt-plus"
+  },
+  "5600": {
+    "en": "Strength affects your ability to use weapons, how heavy an armor you can wear, and how much you can carry",
+    "zh": "力量影响你使用武器的能力、能穿戴的盔甲重量，以及你能携带的物品数量。",
+    "status": "qwen-mt-plus"
+  },
+  "5601": {
+    "en": "Intelligence affects your ability to learn new skills and new magic spells, and is important for things like disarming traps",
+    "zh": "智力影响你学习新技能和新魔法咒文的能力，并且在解除陷阱等方面至关重要。",
+    "status": "qwen-mt-plus"
+  },
+  "5602": {
+    "en": "Spirituality affects your ability to learn new magic spells and increase your magic powers",
+    "zh": "灵性影响你学习新魔法咒文及提升魔法力量的能力。",
+    "status": "qwen-mt-plus"
+  },
+  "5603": {
+    "en": "Dexterity affects your ability to use weapons effectively, and is important for things like pickpocketing",
+    "zh": "敏捷影响你有效使用武器的能力，同时在扒窃等活动中也十分重要。",
+    "status": "qwen-mt-plus"
+  },
+  "5604": {
+    "en": "Agility affects how fast you can move and attack, and how well you can dodge attacks from others",
+    "zh": "身法影响你的移动与攻击速度，以及躲避敌人攻击的能力。",
+    "status": "qwen-mt-plus"
+  },
+  "5605": {
+    "en": "Fortitude affects your toughness and endurance, and how fast you are able to recover from wounds",
+    "zh": "体质影响你的坚韧与耐力，以及从伤势中恢复的速度。",
+    "status": "qwen-mt-plus"
+  },
+  "5606": {
+    "en": "Will affects how fast you replentish your magic powers, and your resistance to certain types of magic spells and enchantments",
+    "zh": "意志影响你魔法能量的恢复速度，以及对某些类型魔法与附魔的抗性。",
+    "status": "qwen-mt-plus"
+  },
+  "5607": {
+    "en": "Presence affects how others perceive you, such as being afraid, indifferent, or aggressive",
+    "zh": "魅力影响他人对你的看法，例如畏惧、冷漠或敌意。",
+    "status": "qwen-mt-plus"
+  },
+  "5700": {
+    "en": "",
+    "zh": "",
+    "status": ""
+  },
+  "5701": {
+    "en": "Improve Ability With Swords",
+    "zh": "提升剑术能力",
+    "status": "qwen-mt-plus"
+  },
+  "5702": {
+    "en": "Improve Ability With Axes",
+    "zh": "提升斧术能力",
+    "status": "qwen-mt-plus"
+  },
+  "5703": {
+    "en": "Improve Ability With A Mace, Hammer or Flail",
+    "zh": "提升锤类武器使用能力",
+    "status": "qwen-mt-plus"
+  },
+  "5704": {
+    "en": "Improve Ability With Polearms and Staffs",
+    "zh": "提升长杆武器使用能力",
+    "status": "qwen-mt-plus"
+  },
+  "5705": {
+    "en": "Improve Ability With Daggers and Knives",
+    "zh": "提升匕首与刀具使用能力",
+    "status": "qwen-mt-plus"
+  },
+  "5706": {
+    "en": "Improve Ability With Bows",
+    "zh": "提升弓术能力",
+    "status": "qwen-mt-plus"
+  },
+  "5707": {
+    "en": "Improve Ability With Throwing Weapons",
+    "zh": "提升投掷武器使用能力",
+    "status": "qwen-mt-plus"
+  },
+  "5708": {
+    "en": "Improve Ability With 2nd Strike Weapons",
+    "zh": "提升副手武器使用能力",
+    "status": "qwen-mt-plus"
+  },
+  "5709": {
+    "en": "Improve Ability To Block With A Shield",
+    "zh": "提升盾牌格挡能力",
+    "status": "qwen-mt-plus"
+  },
+  "5710": {
+    "en": "Improve Ability To Fight With Hands & Feet",
+    "zh": "提升徒手格斗能力",
+    "status": "qwen-mt-plus"
+  },
+  "5711": {
+    "en": "Improve Ability To Cast Magic Spells",
+    "zh": "提升施放魔法咒文能力",
+    "status": "qwen-mt-plus"
+  },
+  "5712": {
+    "en": "Improve Ability To Learn Spirit Spells",
+    "zh": "提升灵术学习能力",
+    "status": "qwen-mt-plus"
+  },
+  "5713": {
+    "en": "Improve Ability To Learn Sun Spells",
+    "zh": "提升日术学习能力",
+    "status": "qwen-mt-plus"
+  },
+  "5714": {
+    "en": "Improve Ability To Learn Moon Spells",
+    "zh": "提升月术学习能力",
+    "status": "qwen-mt-plus"
+  },
+  "5715": {
+    "en": "Improve Ability To Learn Vine Spells",
+    "zh": "提升藤术学习能力",
+    "status": "qwen-mt-plus"
+  },
+  "5716": {
+    "en": "Improve Ability To Learn Stone Spells",
+    "zh": "提升石术学习能力",
+    "status": "qwen-mt-plus"
+  },
+  "5717": {
+    "en": "Improve Ability To Learn Fiend Spells",
+    "zh": "提升魔术学习能力",
+    "status": "qwen-mt-plus"
+  },
+  "5718": {
+    "en": "Improve Ability To Raise Morale and Intimidate Enemies",
+    "zh": "提升鼓舞士气与震慑敌人的能力",
+    "status": "qwen-mt-plus"
+  },
+  "5719": {
+    "en": "Improve Ability To Run,Swim,Climb,Jump and Take Falls",
+    "zh": "提升奔跑、游泳、攀爬、跳跃及承受摔落的能力",
+    "status": "qwen-mt-plus"
+  },
+  "5720": {
+    "en": "Improve Ability To Sense Monsters And Treasure",
+    "zh": "提升感知怪物与宝藏的能力",
+    "status": "qwen-mt-plus"
+  },
+  "5721": {
+    "en": "Improve Ability To Identify And Disarm Traps",
+    "zh": "提升识别并解除陷阱的能力",
+    "status": "qwen-mt-plus"
+  },
+  "5722": {
+    "en": "Improve Ability To Steal From Others",
+    "zh": "提升从他人处偷窃的能力",
+    "status": "qwen-mt-plus"
+  },
+  "5723": {
+    "en": "Improve Ability To Avoid Strikes And Detection",
+    "zh": "提升躲避攻击与规避侦测的能力",
+    "status": "qwen-mt-plus"
+  },
+  "5724": {
+    "en": "Improve Ability To Repair Damaged Weapons And Armor",
+    "zh": "提升修复受损武器与盔甲的能力",
+    "status": "qwen-mt-plus"
+  },
+  "5725": {
+    "en": "Improve Ability To Identify Artifacts",
+    "zh": "提升辨识古器的能力",
+    "status": "qwen-mt-plus"
+  },
+  "5726": {
+    "en": "Improve Ability To Enchant Artifacts",
+    "zh": "提升为古器附魔的能力",
+    "status": "qwen-mt-plus"
+  },
+  "5727": {
+    "en": "Improve Ability To Bless Artifacts",
+    "zh": "提升为古器祝福的能力",
+    "status": "qwen-mt-plus"
+  },
+  "5728": {
+    "en": "Improve Ability To Strike and Inflict Extra Damage",
+    "zh": "提升重击并造成额外伤害的能力",
+    "status": "qwen-mt-plus"
+  },
+  "5729": {
+    "en": "Improve Ability To Strike With Weapons Faster",
+    "zh": "提升武器攻击速度的能力",
+    "status": "qwen-mt-plus"
+  },
+  "5730": {
+    "en": "Improve Ability To Make A Critical Strike",
+    "zh": "提升发动致命一击的能力",
+    "status": "qwen-mt-plus"
+  },
+  "5731": {
+    "en": "Improve Ability To Cast Spells Faster",
+    "zh": "提高更快施放法术的能力",
+    "status": "qwen-mt-plus"
+  },
+  "5732": {
+    "en": "Improve Ability To Play Music Instruments",
+    "zh": "提高演奏乐器的能力",
+    "status": "qwen-mt-plus"
+  },
+  "6000": {
+    "en": "TCP/IP",
+    "zh": "TCP/IP",
+    "status": "qwen-mt-plus"
+  },
+  "6001": {
+    "en": "Modem",
+    "zh": "调制解调器",
+    "status": "qwen-mt-plus"
+  },
+  "6002": {
+    "en": "Direct Connect",
+    "zh": "直接连接",
+    "status": "qwen-mt-plus"
+  },
+  "6003": {
+    "en": "IPX",
+    "zh": "IPX",
+    "status": "qwen-mt-plus"
+  },
+  "6004": {
+    "en": "Text Box",
+    "zh": "文本框",
+    "status": "qwen-mt-plus"
+  },
+  "6005": {
+    "en": "Change Channel",
+    "zh": "更改频道",
+    "status": "qwen-mt-plus"
+  },
+  "6006": {
+    "en": "Start Game",
+    "zh": "开始游戏",
+    "status": "qwen-mt-plus"
+  },
+  "6007": {
+    "en": "Exit",
+    "zh": "退出",
+    "status": "qwen-mt-plus"
+  },
+  "6008": {
+    "en": "Squelch User",
+    "zh": "静音用户",
+    "status": "qwen-mt-plus"
+  },
+  "6009": {
+    "en": "Kick User",
+    "zh": "踢出用户",
+    "status": "qwen-mt-plus"
+  },
+  "6010": {
+    "en": "Ban User",
+    "zh": "封禁用户",
+    "status": "qwen-mt-plus"
+  },
+  "6011": {
+    "en": "Page/Find",
+    "zh": "查找/定位",
+    "status": "qwen-mt-plus"
+  },
+  "6012": {
+    "en": "Welcome to Matchmaker Online!",
+    "zh": "欢迎来到在线匹配系统！",
+    "status": "qwen-mt-plus"
+  },
+  "6013": {
+    "en": "Page",
+    "zh": "查找",
+    "status": "qwen-mt-plus"
+  },
+  "6014": {
+    "en": "Find",
+    "zh": "定位",
+    "status": "qwen-mt-plus"
+  },
+  "6015": {
+    "en": "Lang",
+    "zh": "语言",
+    "status": "qwen-mt-plus"
+  },
+  "6016": {
+    "en": "Choose Connection Type",
+    "zh": "选择连接类型",
+    "status": "qwen-mt-plus"
+  },
+  "6017": {
+    "en": "Enter Your Name",
+    "zh": "输入您的姓名",
+    "status": "qwen-mt-plus"
+  },
+  "6018": {
+    "en": "Host or Join a Session?",
+    "zh": "主机还是加入会话？",
+    "status": "qwen-mt-plus"
+  },
+  "6019": {
+    "en": "Choose Session to Join",
+    "zh": "选择要加入的会话",
+    "status": "qwen-mt-plus"
+  },
+  "6020": {
+    "en": "Your computer will need the TCP/IP protocol installed and must be connected to the Internet or a Local Area Network (LAN)",
+    "zh": "您的电脑需要安装TCP/IP协议，并且必须连接到互联网或局域网（LAN）",
+    "status": "qwen-mt-plus"
+  },
+  "6021": {
+    "en": "Each player must have a properly configured modem connected to different phone lines",
+    "zh": "每位玩家都必须配备配置正确的调制解调器，并连接到不同的电话线",
+    "status": "qwen-mt-plus"
+  },
+  "6022": {
+    "en": "Two computers must be linked together with a null-modem cable connected to a free serial port",
+    "zh": "两台电脑必须通过一根空鼠电缆连接到一个空闲的串口",
+    "status": "qwen-mt-plus"
+  },
+  "6023": {
+    "en": "Enter the name you would like to assign to this session - Your local IP address is: %s",
+    "zh": "请输入您想为本次会话指定的名称 - 您的本地IP地址是：%s",
+    "status": "qwen-mt-plus"
+  },
+  "6024": {
+    "en": "Enter the name you would like to assign to this session",
+    "zh": "请输入您想为本次会话指定的名称",
+    "status": "qwen-mt-plus"
+  },
+  "6025": {
+    "en": "...Error...~Requesting Logout",
+    "zh": "...错误...~请求登出",
+    "status": "qwen-mt-plus"
+  },
+  "6026": {
+    "en": "...Error...~Requesting Leave",
+    "zh": "...错误...~请求离开",
+    "status": "qwen-mt-plus"
+  },
+  "6027": {
+    "en": "Connect",
+    "zh": "连接",
+    "status": "qwen-mt-plus"
+  },
+  "6028": {
+    "en": "Cancel",
+    "zh": "取消",
+    "status": "qwen-mt-plus"
+  },
+  "6029": {
+    "en": "Delete",
+    "zh": "删除",
+    "status": "qwen-mt-plus"
+  },
+  "6030": {
+    "en": "Name",
+    "zh": "名称",
+    "status": "qwen-mt-plus"
+  },
+  "6031": {
+    "en": "Password",
+    "zh": "密码",
+    "status": "qwen-mt-plus"
+  },
+  "6032": {
+    "en": "Save Nick",
+    "zh": "保存昵称",
+    "status": "qwen-mt-plus"
+  },
+  "6033": {
+    "en": "Download Progress",
+    "zh": "下载进度",
+    "status": "qwen-mt-plus"
+  },
+  "6034": {
+    "en": "Time left: %d Sec",
+    "zh": "剩余时间：%d秒",
+    "status": "qwen-mt-plus"
+  },
+  "6035": {
+    "en": "...Download Complete...",
+    "zh": "...下载完成...",
+    "status": "qwen-mt-plus"
+  },
+  "6036": {
+    "en": "...Error...~Downloading Updates",
+    "zh": "...错误...~正在下载更新",
+    "status": "qwen-mt-plus"
+  },
+  "6037": {
+    "en": "...Download Cancelled...",
+    "zh": "...下载已取消...",
+    "status": "qwen-mt-plus"
+  },
+  "6038": {
+    "en": "%d Total Downloads",
+    "zh": "%d 总下载量",
+    "status": "qwen-mt-plus"
+  },
+  "6039": {
+    "en": "There Are Patches~To Download",
+    "zh": "有补丁~可下载",
+    "status": "qwen-mt-plus"
+  },
+  "6040": {
+    "en": "There Are Updates~Download Now?",
+    "zh": "有更新~现在下载吗？",
+    "status": "qwen-mt-plus"
+  },
+  "6041": {
+    "en": "...Error...~Joining Lobby",
+    "zh": "...错误...~加入大厅",
+    "status": "qwen-mt-plus"
+  },
+  "6042": {
+    "en": "Requesting Server List...",
+    "zh": "请求服务器列表...",
+    "status": "qwen-mt-plus"
+  },
+  "6043": {
+    "en": "...Error...~Getting Server List",
+    "zh": "...错误...~获取服务器列表失败",
+    "status": "qwen-mt-plus"
+  },
+  "6044": {
+    "en": "Requesting Connection...",
+    "zh": "请求连接...",
+    "status": "qwen-mt-plus"
+  },
+  "6045": {
+    "en": "...Error...~Unable To Connect",
+    "zh": "...错误...~无法连接",
+    "status": "qwen-mt-plus"
+  },
+  "6046": {
+    "en": "Downloading MOTD...",
+    "zh": "下载公告...",
+    "status": "qwen-mt-plus"
+  },
+  "6047": {
+    "en": "...Error...~Unable To Connect",
+    "zh": "...错误...~无法连接",
+    "status": "qwen-mt-plus"
+  },
+  "6048": {
+    "en": "Welcome to Matchmaker Online!",
+    "zh": "欢迎来到在线匹配器！",
+    "status": "qwen-mt-plus"
+  },
+  "6049": {
+    "en": "Ready",
+    "zh": "准备就绪",
+    "status": "qwen-mt-plus"
+  },
+  "6050": {
+    "en": "Deathmatch",
+    "zh": "死斗模式",
+    "status": "qwen-mt-plus"
+  },
+  "6051": {
+    "en": "PC Guard",
+    "zh": "PC守护",
+    "status": "qwen-mt-plus"
+  },
+  "6052": {
+    "en": "Protected",
+    "zh": "已保护",
+    "status": "qwen-mt-plus"
+  },
+  "6053": {
+    "en": "Safe",
+    "zh": "安全",
+    "status": "qwen-mt-plus"
+  },
+  "6054": {
+    "en": "Max Players: 6",
+    "zh": "最大玩家数：6",
+    "status": "qwen-mt-plus"
+  },
+  "6055": {
+    "en": "...Error...~All Clients~Must Be Unreadied",
+    "zh": "...错误...~所有客户端~必须解除准备状态",
+    "status": "qwen-mt-plus"
+  },
+  "6056": {
+    "en": "...Error...~Only The Host~May Change Options",
+    "zh": "...错误...~只有房主~才能更改选项",
+    "status": "qwen-mt-plus"
+  },
+  "6057": {
+    "en": "...Error...~All Clients~Must Be Ready",
+    "zh": "...错误...~所有客户端~必须准备就绪",
+    "status": "qwen-mt-plus"
+  },
+  "6058": {
+    "en": "...Warning...~The Host Has~Left The Game",
+    "zh": "...警告...~房主已~退出游戏",
+    "status": "qwen-mt-plus"
+  },
+  "6059": {
+    "en": "...Error...~Matchmaker Not Installed",
+    "zh": "...错误...~未安装匹配器",
+    "status": "qwen-mt-plus"
+  },
+  "6060": {
+    "en": "Run The Matchmaker~Registration Client",
+    "zh": "运行匹配器~注册客户端",
+    "status": "qwen-mt-plus"
+  },
+  "6061": {
+    "en": "...Error...~You Must Complete~The Required Downloads",
+    "zh": "...错误...~您必须完成~必要的下载",
+    "status": "qwen-mt-plus"
+  },
+  "6062": {
+    "en": "...Download Complete...",
+    "zh": "...下载完成...",
+    "status": "qwen-mt-plus"
+  },
+  "6063": {
+    "en": "...Warning...~You Must Now~Restart The Game",
+    "zh": "...警告...~您现在必须~重新启动游戏",
+    "status": "qwen-mt-plus"
+  },
+  "6064": {
+    "en": "...Error...~Attempting to Logon",
+    "zh": "...错误...~尝试登录中",
+    "status": "qwen-mt-plus"
+  },
+  "6065": {
+    "en": "...Error...~Create/Join Game Failure",
+    "zh": "...错误...~创建/加入游戏失败",
+    "status": "qwen-mt-plus"
+  },
+  "6066": {
+    "en": "...Error...~You May Only Create~A Game From A Lobby",
+    "zh": "...错误...~您只能在大厅中~创建游戏",
+    "status": "qwen-mt-plus"
+  },
+  "6067": {
+    "en": "...Error...~The Specified Name~Is Already In Use",
+    "zh": "...错误...~指定的名称~已被占用",
+    "status": "qwen-mt-plus"
+  },
+  "6068": {
+    "en": "...Error...~Unable To Create Game",
+    "zh": "...错误...~无法创建游戏",
+    "status": "qwen-mt-plus"
+  },
+  "6069": {
+    "en": "...Error...~Unable To Start Game",
+    "zh": "...错误...~无法开始游戏",
+    "status": "qwen-mt-plus"
+  },
+  "6070": {
+    "en": "...Error...~You Must Be The~Channel Creator",
+    "zh": "...错误...~您必须是~频道创建者",
+    "status": "qwen-mt-plus"
+  },
+  "6071": {
+    "en": "...Error...~Unable To Start Game",
+    "zh": "...错误...~无法开始游戏",
+    "status": "qwen-mt-plus"
+  },
+  "6072": {
+    "en": "...Error...~Unable To Create Game",
+    "zh": "...错误...~无法创建游戏",
+    "status": "qwen-mt-plus"
+  },
+  "6073": {
+    "en": "...Error...~Unable To Join Game",
+    "zh": "...错误...~无法加入游戏",
+    "status": "qwen-mt-plus"
+  },
+  "6074": {
+    "en": "...Error...~Unable To Initialize Matchmake",
+    "zh": "...错误...~无法初始化匹配器",
+    "status": "qwen-mt-plus"
+  },
+  "6075": {
+    "en": "...Warning...~You Must Now~Restart The Game",
+    "zh": "...警告...~您现在必须~重新启动游戏",
+    "status": "qwen-mt-plus"
+  },
+  "6076": {
+    "en": "...Error...~Unable To Logon~To Matchmaker",
+    "zh": "...错误...~无法登录~匹配器",
+    "status": "qwen-mt-plus"
+  },
+  "6077": {
+    "en": "...Error...~Unable To Get~Channel List",
+    "zh": "...错误...~无法获取~频道列表",
+    "status": "qwen-mt-plus"
+  },
+  "6078": {
+    "en": "...Error...~Unable To Connect",
+    "zh": "...错误...~无法连接",
+    "status": "qwen-mt-plus"
+  },
+  "6079": {
+    "en": "Matchmaker Online",
+    "zh": "匹配器在线",
+    "status": "qwen-mt-plus"
+  },
+  "6080": {
+    "en": "Matchmaker Stuff",
+    "zh": "匹配器相关",
+    "status": "qwen-mt-plus"
+  },
+  "6081": {
+    "en": "Enter Your User Name",
+    "zh": "输入您的用户名",
+    "status": "qwen-mt-plus"
+  },
+  "6082": {
+    "en": "Host",
+    "zh": "主机",
+    "status": "qwen-mt-plus"
+  },
+  "6083": {
+    "en": "Host a Game",
+    "zh": "开始游戏",
+    "status": "qwen-mt-plus"
+  },
+  "6084": {
+    "en": "Join",
+    "zh": "加入",
+    "status": "qwen-mt-plus"
+  },
+  "6085": {
+    "en": "Join a Game",
+    "zh": "加入游戏",
+    "status": "qwen-mt-plus"
+  },
+  "6086": {
+    "en": "Connecting...",
+    "zh": "连接中...",
+    "status": "qwen-mt-plus"
+  },
+  "6087": {
+    "en": "...Error...~Unable To Get~TCP/IP Address",
+    "zh": "...错误...~无法获取~TCP/IP地址",
+    "status": "qwen-mt-plus"
+  },
+  "6088": {
+    "en": "...Error...~Unable To Get~Modem String",
+    "zh": "...错误...~无法获取~调制解调器字符串",
+    "status": "qwen-mt-plus"
+  },
+  "6089": {
+    "en": "...Error...~Unable To Locate~Comm Port",
+    "zh": "...错误...~无法找到~通信端口",
+    "status": "qwen-mt-plus"
+  },
+  "6090": {
+    "en": "...Error...~Unable To Get~Phone Number",
+    "zh": "...错误...~无法获取~电话号码",
+    "status": "qwen-mt-plus"
+  },
+  "6091": {
+    "en": "...MPC Error...~Unable To~Connect To Network",
+    "zh": "...MPC错误...~无法连接到网络",
+    "status": "qwen-mt-plus"
+  },
+  "6092": {
+    "en": "Enter the Session Name",
+    "zh": "输入会话名称",
+    "status": "qwen-mt-plus"
+  },
+  "6093": {
+    "en": "%s's Game",
+    "zh": "%s的游戏",
+    "status": "qwen-mt-plus"
+  },
+  "6094": {
+    "en": "...Error...~Unable To Get Game Name",
+    "zh": "...错误...~无法获取游戏名称",
+    "status": "qwen-mt-plus"
+  },
+  "6095": {
+    "en": "...MPC Error...~Unable To Initialize Server",
+    "zh": "...MPC错误...~无法初始化服务器",
+    "status": "qwen-mt-plus"
+  },
+  "6096": {
+    "en": "...Error...~There Are~No Sessions To Join",
+    "zh": "...错误...~没有可加入的会话",
+    "status": "qwen-mt-plus"
+  },
+  "6097": {
+    "en": "...MPC Error...~Unable To Get Session",
+    "zh": "...MPC错误...~无法获取会话",
+    "status": "qwen-mt-plus"
+  },
+  "6098": {
+    "en": "...MPC Error...~Unable To Initialize Client",
+    "zh": "...MPC错误...~无法初始化客户端",
+    "status": "qwen-mt-plus"
+  },
+  "6099": {
+    "en": "...MPC Error...~Unable To Get Game Info",
+    "zh": "...MPC错误...~无法获取游戏信息",
+    "status": "qwen-mt-plus"
+  },
+  "6100": {
+    "en": "...MPC Error...~Unable To Initialize Client",
+    "zh": "...MPC错误...~无法初始化客户端",
+    "status": "qwen-mt-plus"
+  },
+  "6101": {
+    "en": "Level: %d",
+    "zh": "等级：%d",
+    "status": "qwen-mt-plus"
+  },
+  "6102": {
+    "en": "Controller: %s",
+    "zh": "控制器：%s",
+    "status": "qwen-mt-plus"
+  },
+  "6103": {
+    "en": "Enter IP Address of Host",
+    "zh": "输入主机的IP地址",
+    "status": "qwen-mt-plus"
+  },
+  "6104": {
+    "en": "Connecting...",
+    "zh": "连接中...",
+    "status": "qwen-mt-plus"
+  },
+  "6105": {
+    "en": "Enter Phone Number To Dial",
+    "zh": "输入要拨打的电话号码",
+    "status": "qwen-mt-plus"
+  },
+  "6106": {
+    "en": "Connecting...",
+    "zh": "连接中...",
+    "status": "qwen-mt-plus"
+  },
+  "6107": {
+    "en": "Enter Your Modem Init String",
+    "zh": "输入您的调制解调器初始化字符串",
+    "status": "qwen-mt-plus"
+  },
+  "6108": {
+    "en": "...Error...~No Modem Detected",
+    "zh": "...错误...~未检测到调制解调器",
+    "status": "qwen-mt-plus"
+  },
+  "6109": {
+    "en": "Choose Your Modem",
+    "zh": "选择您的调制解调器",
+    "status": "qwen-mt-plus"
+  },
+  "6110": {
+    "en": "Enter Comm Port",
+    "zh": "输入通信端口",
+    "status": "qwen-mt-plus"
+  },
+  "6111": {
+    "en": "Connecting...",
+    "zh": "连接中...",
+    "status": "qwen-mt-plus"
+  },
+  "6112": {
+    "en": "INFO",
+    "zh": "信息",
+    "status": "qwen-mt-plus"
+  },
+  "6300": {
+    "en": "",
+    "zh": "",
+    "status": ""
+  },
+  "6301": {
+    "en": "Bless",
+    "zh": "加护",
+    "status": "qwen-mt-plus"
+  },
+  "6302": {
+    "en": "Weaken",
+    "zh": "弱化",
+    "status": "qwen-mt-plus"
+  },
+  "6303": {
+    "en": "Shadow",
+    "zh": "阴影",
+    "status": "qwen-mt-plus"
+  },
+  "6304": {
+    "en": "Invisible",
+    "zh": "隐形",
+    "status": "qwen-mt-plus"
+  },
+  "6305": {
+    "en": "Toughen",
+    "zh": "坚韧",
+    "status": "qwen-mt-plus"
+  },
+  "6306": {
+    "en": "Hasten",
+    "zh": "加速",
+    "status": "qwen-mt-plus"
+  },
+  "6307": {
+    "en": "Slow",
+    "zh": "减速",
+    "status": "qwen-mt-plus"
+  },
+  "6308": {
+    "en": "Armor",
+    "zh": "护甲",
+    "status": "qwen-mt-plus"
+  },
+  "6309": {
+    "en": "Soften",
+    "zh": "软化",
+    "status": "qwen-mt-plus"
+  },
+  "6310": {
+    "en": "Bloodlust",
+    "zh": "血腥狂暴",
+    "status": "qwen-mt-plus"
+  },
+  "6311": {
+    "en": "Heroic Might",
+    "zh": "英雄之力",
+    "status": "qwen-mt-plus"
+  },
+  "6312": {
+    "en": "Nimble",
+    "zh": "灵巧",
+    "status": "qwen-mt-plus"
+  },
+  "6313": {
+    "en": "Lure",
+    "zh": "引诱",
+    "status": "qwen-mt-plus"
+  },
+  "6314": {
+    "en": "Repel",
+    "zh": "排斥",
+    "status": "qwen-mt-plus"
+  },
+  "6315": {
+    "en": "VineOfLife",
+    "zh": "生命藤蔓",
+    "status": "qwen-mt-plus"
+  },
+  "6316": {
+    "en": "Lavawalk",
+    "zh": "熔岩步",
+    "status": "qwen-mt-plus"
+  },
+  "6317": {
+    "en": "Reflect Damage",
+    "zh": "反射伤害",
+    "status": "qwen-mt-plus"
+  },
+  "6318": {
+    "en": "Berserk",
+    "zh": "狂暴",
+    "status": "qwen-mt-plus"
+  },
+  "6319": {
+    "en": "Merlin's Shield",
+    "zh": "梅林之盾",
+    "status": "qwen-mt-plus"
+  },
+  "6500": {
+    "en": "Shaman's Door",
+    "zh": "萨满之门",
+    "status": "qwen-mt-plus"
+  },
+  "6501": {
+    "en": "Gates Of Valeia",
+    "zh": "瓦利亚之门",
+    "status": "qwen-mt-plus"
+  },
+  "6502": {
+    "en": "Gates Of Valeia",
+    "zh": "瓦利亚之门",
+    "status": "qwen-mt-plus"
+  },
+  "6503": {
+    "en": "Gates Of Ishad N'ha",
+    "zh": "伊沙德·恩哈之门",
+    "status": "qwen-mt-plus"
+  },
+  "6504": {
+    "en": "Deadly Crusher",
+    "zh": "致命粉碎者",
+    "status": "qwen-mt-plus"
+  },
+  "6505": {
+    "en": "Death Wheel",
+    "zh": "死亡之轮",
+    "status": "qwen-mt-plus"
+  },
+  "6506": {
+    "en": "Flask Grill",
+    "zh": "烧瓶烤架",
+    "status": "qwen-mt-plus"
+  },
+  "6507": {
+    "en": "Gates Of Ishad N'ha",
+    "zh": "伊沙德·恩哈之门",
+    "status": "qwen-mt-plus"
+  },
+  "6508": {
+    "en": "Port Of Brimloch Roon",
+    "zh": "布里姆洛赫·鲁恩港",
+    "status": "qwen-mt-plus"
+  },
+  "6509": {
+    "en": "Lift Crank",
+    "zh": "升降机曲柄",
+    "status": "qwen-mt-plus"
+  },
+  "6510": {
+    "en": "Lift Crank",
+    "zh": "升降机曲柄",
+    "status": "qwen-mt-plus"
+  },
+  "6511": {
+    "en": "Bridge Crank",
+    "zh": "桥梁曲柄",
+    "status": "qwen-mt-plus"
+  },
+  "6512": {
+    "en": "Bridge Crank",
+    "zh": "桥梁曲柄",
+    "status": "qwen-mt-plus"
+  },
+  "6513": {
+    "en": "Flywheel Rope",
+    "zh": "飞轮绳索",
+    "status": "qwen-mt-plus"
+  },
+  "6514": {
+    "en": "Sewer Grate",
+    "zh": "下水道格栅",
+    "status": "qwen-mt-plus"
+  },
+  "6515": {
+    "en": "Stone Button",
+    "zh": "石制按钮",
+    "status": "qwen-mt-plus"
+  },
+  "6516": {
+    "en": "Stone Button",
+    "zh": "石制按钮",
+    "status": "qwen-mt-plus"
+  },
+  "6517": {
+    "en": "Stone Button",
+    "zh": "石制按钮",
+    "status": "qwen-mt-plus"
+  },
+  "6518": {
+    "en": "Stone Button",
+    "zh": "石制按钮",
+    "status": "qwen-mt-plus"
+  },
+  "6519": {
+    "en": "Serene Altar",
+    "zh": "安宁祭坛",
+    "status": "qwen-mt-plus"
+  },
+  "6520": {
+    "en": "Holy Pedestal",
+    "zh": "圣台",
+    "status": "qwen-mt-plus"
+  },
+  "6521": {
+    "en": "Holy Altar",
+    "zh": "圣坛",
+    "status": "qwen-mt-plus"
+  },
+  "6522": {
+    "en": "Small Alcove",
+    "zh": "小壁龛",
+    "status": "qwen-mt-plus"
+  },
+  "6523": {
+    "en": "Lift Rope",
+    "zh": "升降机绳索",
+    "status": "qwen-mt-plus"
+  },
+  "6524": {
+    "en": "Missing Tablet",
+    "zh": "缺失的石板",
+    "status": "qwen-mt-plus"
+  },
+  "6525": {
+    "en": "Missing Tablet",
+    "zh": "缺失的石板",
+    "status": "qwen-mt-plus"
+  },
+  "6526": {
+    "en": "Missing Tablet",
+    "zh": "缺失的石板",
+    "status": "qwen-mt-plus"
+  },
+  "6527": {
+    "en": "Port Of Brimloch Roon",
+    "zh": "布里姆洛赫·鲁恩港",
+    "status": "qwen-mt-plus"
+  },
+  "6528": {
+    "en": "Pool Of Holiness",
+    "zh": "圣池",
+    "status": "qwen-mt-plus"
+  },
+  "6800": {
+    "en": "Dwarven Dump",
+    "zh": "矮人垃圾场",
+    "status": "qwen-mt-plus"
+  },
+  "6801": {
+    "en": "Serran Inn",
+    "zh": "塞兰旅店",
+    "status": "qwen-mt-plus"
+  },
+  "6802": {
+    "en": "Boogre Brewery",
+    "zh": "布格酿酒厂",
+    "status": "qwen-mt-plus"
+  },
+  "6900": {
+    "en": "January",
+    "zh": "一月",
+    "status": "qwen-mt-plus"
+  },
+  "6901": {
+    "en": "February",
+    "zh": "二月",
+    "status": "qwen-mt-plus"
+  },
+  "6902": {
+    "en": "March",
+    "zh": "三月",
+    "status": "qwen-mt-plus"
+  },
+  "6903": {
+    "en": "April",
+    "zh": "四月",
+    "status": "qwen-mt-plus"
+  },
+  "6904": {
+    "en": "May",
+    "zh": "五月",
+    "status": "qwen-mt-plus"
+  },
+  "6905": {
+    "en": "June",
+    "zh": "六月",
+    "status": "qwen-mt-plus"
+  },
+  "6906": {
+    "en": "July",
+    "zh": "七月",
+    "status": "qwen-mt-plus"
+  },
+  "6907": {
+    "en": "August",
+    "zh": "八月",
+    "status": "qwen-mt-plus"
+  },
+  "6908": {
+    "en": "September",
+    "zh": "九月",
+    "status": "qwen-mt-plus"
+  },
+  "6909": {
+    "en": "October",
+    "zh": "十月",
+    "status": "qwen-mt-plus"
+  },
+  "6910": {
+    "en": "November",
+    "zh": "十一月",
+    "status": "qwen-mt-plus"
+  },
+  "6911": {
+    "en": "December",
+    "zh": "十二月",
+    "status": "qwen-mt-plus"
+  },
+  "7000": {
+    "en": "I don't anything about %s...",
+    "zh": "我对%s一无所知……",
+    "status": "qwen-mt-plus"
+  },
+  "7001": {
+    "en": "I don't know what to say about %s...",
+    "zh": "我不知道该对%s说些什么……",
+    "status": "qwen-mt-plus"
+  },
+  "7002": {
+    "en": "You're speaking about %s in an unusual way...",
+    "zh": "你用一种不同寻常的方式谈论着%s……",
+    "status": "qwen-mt-plus"
+  },
+  "7003": {
+    "en": "%s Is Awarded %d Experience Points!",
+    "zh": "%s 获得 %d 经验值！",
+    "status": "qwen-mt-plus"
+  },
+  "7004": {
+    "en": "%s receives %d Gold for %s",
+    "zh": "%s 获得 %d 金币（来自 %s）",
+    "status": "qwen-mt-plus"
+  },
+  "7005": {
+    "en": "%s's %s removed",
+    "zh": "%s 的 %s 已被移除",
+    "status": "qwen-mt-plus"
+  },
+  "7006": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "7007": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "7008": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "7009": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "7500": {
+    "en": "Experience",
+    "zh": "经验",
+    "status": "qwen-mt-plus"
+  },
+  "7501": {
+    "en": "Quests",
+    "zh": "任务",
+    "status": "qwen-mt-plus"
+  },
+  "7502": {
+    "en": "Characters",
+    "zh": "角色",
+    "status": "qwen-mt-plus"
+  },
+  "7503": {
+    "en": "..",
+    "zh": "..",
+    "status": "qwen-mt-plus"
+  },
+  "7600": {
+    "en": "Page %d",
+    "zh": "第 %d 页",
+    "status": "qwen-mt-plus"
+  },
+  "7601": {
+    "en": "%s Level %s",
+    "zh": "%s 等级 %s",
+    "status": "qwen-mt-plus"
+  },
+  "7602": {
+    "en": "%dth Level %s",
+    "zh": "%d 阶 %s",
+    "status": "qwen-mt-plus"
+  },
+  "7603": {
+    "en": "1st Level %s",
+    "zh": "%s 一阶",
+    "status": "qwen-mt-plus"
+  },
+  "7604": {
+    "en": "Experience",
+    "zh": "经验",
+    "status": "qwen-mt-plus"
+  },
+  "7605": {
+    "en": "Next Level",
+    "zh": "下一等级",
+    "status": "qwen-mt-plus"
+  },
+  "7606": {
+    "en": "Attained",
+    "zh": "已达成",
+    "status": "qwen-mt-plus"
+  },
+  "7607": {
+    "en": "Exp Needed",
+    "zh": "所需经验",
+    "status": "qwen-mt-plus"
+  },
+  "7608": {
+    "en": "Exp Needed",
+    "zh": "所需经验",
+    "status": "qwen-mt-plus"
+  },
+  "7609": {
+    "en": "Level 0",
+    "zh": "0级",
+    "status": "qwen-mt-plus"
+  },
+  "7610": {
+    "en": "Level %d",
+    "zh": "%d级",
+    "status": "qwen-mt-plus"
+  },
+  "7611": {
+    "en": "(more)",
+    "zh": "（更多）",
+    "status": "qwen-mt-plus"
+  },
+  "7612": {
+    "en": "Enter Character Name",
+    "zh": "输入角色名称",
+    "status": "qwen-mt-plus"
+  },
+  "7613": {
+    "en": "There Are No More~Map Markers Available",
+    "zh": "没有更多地图标记可用",
+    "status": "qwen-mt-plus"
+  },
+  "7900": {
+    "en": "Game Design",
+    "zh": "游戏设计",
+    "status": "qwen-mt-plus"
+  },
+  "7901": {
+    "en": "Story",
+    "zh": "故事",
+    "status": "qwen-mt-plus"
+  },
+  "7902": {
+    "en": "3D Engine Design",
+    "zh": "3D引擎设计",
+    "status": "qwen-mt-plus"
+  },
+  "7903": {
+    "en": "Programming",
+    "zh": "编程",
+    "status": "qwen-mt-plus"
+  },
+  "7904": {
+    "en": "Graphics Director",
+    "zh": "图形总监",
+    "status": "qwen-mt-plus"
+  },
+  "7905": {
+    "en": "3D Models & Animation",
+    "zh": "3D模型与动画",
+    "status": "qwen-mt-plus"
+  },
+  "7906": {
+    "en": "Graphics & Textures",
+    "zh": "图形与材质",
+    "status": "qwen-mt-plus"
+  },
+  "7907": {
+    "en": "Graphics Processing",
+    "zh": "图形处理",
+    "status": "qwen-mt-plus"
+  },
+  "7908": {
+    "en": "Scene & Level Design",
+    "zh": "场景与关卡设计",
+    "status": "qwen-mt-plus"
+  },
+  "7909": {
+    "en": "Music & Sound Effects",
+    "zh": "音乐与音效",
+    "status": "qwen-mt-plus"
+  },
+  "7910": {
+    "en": "Loyal Support Group",
+    "zh": "忠诚支持团队",
+    "status": "qwen-mt-plus"
+  },
+  "7911": {
+    "en": "Producers",
+    "zh": "制作人",
+    "status": "qwen-mt-plus"
+  },
+  "7912": {
+    "en": "Production Coordinator",
+    "zh": "制作协调员",
+    "status": "qwen-mt-plus"
+  },
+  "7913": {
+    "en": "CREDITS",
+    "zh": "致谢",
+    "status": "qwen-mt-plus"
+  },
+  "7914": {
+    "en": "Installer",
+    "zh": "安装程序",
+    "status": "qwen-mt-plus"
+  },
+  "7915": {
+    "en": "Wizards & Warriors is a Trademark of Heuristic Park, Inc.",
+    "zh": "《巫师与勇士》是Heuristic Park, Inc.的注册商标。",
+    "status": "qwen-mt-plus"
+  },
+  "7916": {
+    "en": "Copyright (c) 1996-2000 by Heuristic Park, Inc.",
+    "zh": "版权所有 (C) 1996-2000 Heuristic Park, Inc.",
+    "status": "qwen-mt-plus"
+  },
+  "7917": {
+    "en": "Published and Distributed by Activision. All Rights Reserved.",
+    "zh": "由Activision发行并分销。保留所有权利。",
+    "status": "qwen-mt-plus"
+  },
+  "7918": {
+    "en": "Uses Bink Video. Copyright (c) 1997-2000 by RAD Game Tools, Inc.",
+    "zh": "使用Bink Video。版权所有 (C) 1997-2000 RAD Game Tools, Inc.",
+    "status": "qwen-mt-plus"
+  },
+  "7919": {
+    "en": "Uses Miles Sound System. Copyright (c) 1997-2000 by RAD Game Tools, Inc.",
+    "zh": "使用Miles音效系统。版权所有 (C) 1997-2000 RAD Game Tools, Inc.",
+    "status": "qwen-mt-plus"
+  },
+  "7920": {
+    "en": "Dungeon Master Voice",
+    "zh": "地牢主的声音",
+    "status": "qwen-mt-plus"
+  },
+  "7921": {
+    "en": "Brand Managers",
+    "zh": "品牌经理",
+    "status": "qwen-mt-plus"
+  },
+  "7922": {
+    "en": "Voice Recordings",
+    "zh": "配音录制",
+    "status": "qwen-mt-plus"
+  },
+  "7923": {
+    "en": "Press Relations",
+    "zh": "新闻公关",
+    "status": "qwen-mt-plus"
+  },
+  "7924": {
+    "en": "Quality Assurance",
+    "zh": "质量保证",
+    "status": "qwen-mt-plus"
+  },
+  "7925": {
+    "en": "Absolute Quality",
+    "zh": "绝对品质",
+    "status": "qwen-mt-plus"
+  },
+  "8000": {
+    "en": "GO BACK",
+    "zh": "返回",
+    "status": "existing"
+  },
+  "8001": {
+    "en": "CREATE CHARACTER",
+    "zh": "创建角色",
+    "status": "qwen-mt-plus"
+  },
+  "8002": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8003": {
+    "en": "POOL GOLD",
+    "zh": "金币总数",
+    "status": "qwen-mt-plus"
+  },
+  "8004": {
+    "en": "EXIT",
+    "zh": "退出",
+    "status": "qwen-mt-plus"
+  },
+  "8005": {
+    "en": "REVERT GAME",
+    "zh": "还原游戏",
+    "status": "qwen-mt-plus"
+  },
+  "8006": {
+    "en": "LEVEL UP",
+    "zh": "升级",
+    "status": "qwen-mt-plus"
+  },
+  "8007": {
+    "en": "RENAME PC",
+    "zh": "重命名玩家角色",
+    "status": "qwen-mt-plus"
+  },
+  "8008": {
+    "en": "DELETE PC",
+    "zh": "删除玩家角色",
+    "status": "qwen-mt-plus"
+  },
+  "8009": {
+    "en": "POOL GOLD",
+    "zh": "金币池",
+    "status": "qwen-mt-plus"
+  },
+  "8010": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8011": {
+    "en": "TRAINING",
+    "zh": "训练",
+    "status": "qwen-mt-plus"
+  },
+  "8012": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8013": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8014": {
+    "en": "ROLE ASCENSION",
+    "zh": "职业晋升",
+    "status": "qwen-mt-plus"
+  },
+  "8015": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8016": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8017": {
+    "en": "ROLE ASCENSION",
+    "zh": "职业晋升",
+    "status": "qwen-mt-plus"
+  },
+  "8018": {
+    "en": "TRAINING",
+    "zh": "训练",
+    "status": "qwen-mt-plus"
+  },
+  "8019": {
+    "en": "QUESTS",
+    "zh": "任务",
+    "status": "qwen-mt-plus"
+  },
+  "8020": {
+    "en": "BUY SPECIAL ITEMS",
+    "zh": "购买特殊物品",
+    "status": "qwen-mt-plus"
+  },
+  "8021": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8022": {
+    "en": "POOL GOLD",
+    "zh": "金币池",
+    "status": "qwen-mt-plus"
+  },
+  "8023": {
+    "en": "EXIT GUILD",
+    "zh": "离开公会",
+    "status": "qwen-mt-plus"
+  },
+  "8024": {
+    "en": "BUY",
+    "zh": "购买",
+    "status": "qwen-mt-plus"
+  },
+  "8025": {
+    "en": "SELL",
+    "zh": "卖出",
+    "status": "qwen-mt-plus"
+  },
+  "8026": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8027": {
+    "en": "POOL GOLD",
+    "zh": "金币池",
+    "status": "qwen-mt-plus"
+  },
+  "8028": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8029": {
+    "en": "BUY",
+    "zh": "购买",
+    "status": "qwen-mt-plus"
+  },
+  "8030": {
+    "en": "SELL",
+    "zh": "卖出",
+    "status": "qwen-mt-plus"
+  },
+  "8031": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8032": {
+    "en": "JOIN BUSHI GUILD",
+    "zh": "加入武士公会",
+    "status": "qwen-mt-plus"
+  },
+  "8033": {
+    "en": "POOL GOLD",
+    "zh": "金币池",
+    "status": "qwen-mt-plus"
+  },
+  "8034": {
+    "en": "EXIT BUSHI DOJO",
+    "zh": "离开武士道场",
+    "status": "qwen-mt-plus"
+  },
+  "8035": {
+    "en": "DEPOSIT GOLD",
+    "zh": "存金",
+    "status": "qwen-mt-plus"
+  },
+  "8036": {
+    "en": "WITHDRAW GOLD",
+    "zh": "取金",
+    "status": "qwen-mt-plus"
+  },
+  "8037": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8038": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8039": {
+    "en": "DEPOSIT GOLD",
+    "zh": "存金",
+    "status": "qwen-mt-plus"
+  },
+  "8040": {
+    "en": "WITHDRAW GOLD",
+    "zh": "取金",
+    "status": "qwen-mt-plus"
+  },
+  "8041": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8042": {
+    "en": "LEAVE BANK",
+    "zh": "离开银行",
+    "status": "qwen-mt-plus"
+  },
+  "8043": {
+    "en": "TOWN NEWS",
+    "zh": "城镇新闻",
+    "status": "qwen-mt-plus"
+  },
+  "8044": {
+    "en": "TOWN BANK",
+    "zh": "城镇银行",
+    "status": "qwen-mt-plus"
+  },
+  "8045": {
+    "en": "EMPLOYMENT",
+    "zh": "就业",
+    "status": "qwen-mt-plus"
+  },
+  "8046": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8047": {
+    "en": "POOL GOLD",
+    "zh": "金币池",
+    "status": "qwen-mt-plus"
+  },
+  "8048": {
+    "en": "EXIT TOWN HALL",
+    "zh": "离开市政厅",
+    "status": "qwen-mt-plus"
+  },
+  "8049": {
+    "en": "EXIT GAME",
+    "zh": "退出游戏",
+    "status": "qwen-mt-plus"
+  },
+  "8050": {
+    "en": "GAME OPTIONS",
+    "zh": "游戏选项",
+    "status": "qwen-mt-plus"
+  },
+  "8051": {
+    "en": "LOAD GAME",
+    "zh": "加载存档",
+    "status": "qwen-mt-plus"
+  },
+  "8052": {
+    "en": "PLAY INTRO",
+    "zh": "播放开场",
+    "status": "qwen-mt-plus"
+  },
+  "8053": {
+    "en": "TRAINING",
+    "zh": "训练",
+    "status": "qwen-mt-plus"
+  },
+  "8054": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8055": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8056": {
+    "en": "ROLE ASCENSION",
+    "zh": "职业晋升",
+    "status": "qwen-mt-plus"
+  },
+  "8057": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8058": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8059": {
+    "en": "ROLE ASCENSION",
+    "zh": "职业晋升",
+    "status": "qwen-mt-plus"
+  },
+  "8060": {
+    "en": "TRAINING",
+    "zh": "训练",
+    "status": "qwen-mt-plus"
+  },
+  "8061": {
+    "en": "QUESTS",
+    "zh": "任务",
+    "status": "qwen-mt-plus"
+  },
+  "8062": {
+    "en": "BUY SPECIAL ITEMS",
+    "zh": "购买特殊物品",
+    "status": "qwen-mt-plus"
+  },
+  "8063": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8064": {
+    "en": "POOL GOLD",
+    "zh": "金币池",
+    "status": "qwen-mt-plus"
+  },
+  "8065": {
+    "en": "EXIT GUILD",
+    "zh": "退出公会",
+    "status": "qwen-mt-plus"
+  },
+  "8066": {
+    "en": "ENCHANT ITEM",
+    "zh": "附魔物品",
+    "status": "qwen-mt-plus"
+  },
+  "8067": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8068": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8069": {
+    "en": "BUY",
+    "zh": "购买",
+    "status": "qwen-mt-plus"
+  },
+  "8070": {
+    "en": "SELL",
+    "zh": "卖出",
+    "status": "qwen-mt-plus"
+  },
+  "8071": {
+    "en": "ENCHANT",
+    "zh": "附魔",
+    "status": "qwen-mt-plus"
+  },
+  "8072": {
+    "en": "IDENTIFY",
+    "zh": "鉴定",
+    "status": "qwen-mt-plus"
+  },
+  "8073": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8074": {
+    "en": "POOL GOLD",
+    "zh": "金币池",
+    "status": "qwen-mt-plus"
+  },
+  "8075": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8076": {
+    "en": "BUY",
+    "zh": "购买",
+    "status": "qwen-mt-plus"
+  },
+  "8077": {
+    "en": "SELL",
+    "zh": "卖出",
+    "status": "qwen-mt-plus"
+  },
+  "8078": {
+    "en": "ENCHANT",
+    "zh": "附魔",
+    "status": "qwen-mt-plus"
+  },
+  "8079": {
+    "en": "IDENTIFY",
+    "zh": "鉴定",
+    "status": "qwen-mt-plus"
+  },
+  "8080": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8081": {
+    "en": "JOIN WIZARD'S GUILD",
+    "zh": "加入法师公会",
+    "status": "qwen-mt-plus"
+  },
+  "8082": {
+    "en": "POOL GOLD",
+    "zh": "金币池",
+    "status": "qwen-mt-plus"
+  },
+  "8083": {
+    "en": "EXIT MAGIC SHOPPE",
+    "zh": "退出魔法商店",
+    "status": "qwen-mt-plus"
+  },
+  "8084": {
+    "en": "TRAINING",
+    "zh": "训练",
+    "status": "qwen-mt-plus"
+  },
+  "8085": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8086": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8087": {
+    "en": "ROLE ASCENSION",
+    "zh": "职业晋升",
+    "status": "qwen-mt-plus"
+  },
+  "8088": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8089": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8090": {
+    "en": "ROLE ASCENSION",
+    "zh": "职业晋升",
+    "status": "qwen-mt-plus"
+  },
+  "8091": {
+    "en": "TRAINING",
+    "zh": "训练",
+    "status": "qwen-mt-plus"
+  },
+  "8092": {
+    "en": "QUESTS",
+    "zh": "任务",
+    "status": "qwen-mt-plus"
+  },
+  "8093": {
+    "en": "BUY SPECIAL ITEMS",
+    "zh": "购买特殊物品",
+    "status": "qwen-mt-plus"
+  },
+  "8094": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8095": {
+    "en": "POOL GOLD",
+    "zh": "池中金币",
+    "status": "qwen-mt-plus"
+  },
+  "8096": {
+    "en": "EXIT GUILD",
+    "zh": "离开公会",
+    "status": "qwen-mt-plus"
+  },
+  "8097": {
+    "en": "BUY",
+    "zh": "购买",
+    "status": "qwen-mt-plus"
+  },
+  "8098": {
+    "en": "SELL",
+    "zh": "卖出",
+    "status": "qwen-mt-plus"
+  },
+  "8099": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8100": {
+    "en": "POOL GOLD",
+    "zh": "池中金币",
+    "status": "qwen-mt-plus"
+  },
+  "8101": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8102": {
+    "en": "BUY",
+    "zh": "购买",
+    "status": "qwen-mt-plus"
+  },
+  "8103": {
+    "en": "SELL",
+    "zh": "卖出",
+    "status": "qwen-mt-plus"
+  },
+  "8104": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8105": {
+    "en": "JOIN THIEVES GUILD",
+    "zh": "加入盗贼公会",
+    "status": "qwen-mt-plus"
+  },
+  "8106": {
+    "en": "POOL GOLD",
+    "zh": "池中金币",
+    "status": "qwen-mt-plus"
+  },
+  "8107": {
+    "en": "EXIT PAWN SHOPPE",
+    "zh": "离开当铺",
+    "status": "qwen-mt-plus"
+  },
+  "8108": {
+    "en": "TRAINING",
+    "zh": "训练",
+    "status": "qwen-mt-plus"
+  },
+  "8109": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8110": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8111": {
+    "en": "ROLE ASCENSION",
+    "zh": "职业晋升",
+    "status": "qwen-mt-plus"
+  },
+  "8112": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8113": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8114": {
+    "en": "ROLE ASCENSION",
+    "zh": "职业晋升",
+    "status": "qwen-mt-plus"
+  },
+  "8115": {
+    "en": "TRAINING",
+    "zh": "训练",
+    "status": "qwen-mt-plus"
+  },
+  "8116": {
+    "en": "QUESTS",
+    "zh": "任务",
+    "status": "qwen-mt-plus"
+  },
+  "8117": {
+    "en": "BUY SPECIAL ITEMS",
+    "zh": "购买特殊物品",
+    "status": "qwen-mt-plus"
+  },
+  "8118": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8119": {
+    "en": "POOL GOLD",
+    "zh": "池中金币",
+    "status": "qwen-mt-plus"
+  },
+  "8120": {
+    "en": "EXIT GUILD",
+    "zh": "离开公会",
+    "status": "qwen-mt-plus"
+  },
+  "8121": {
+    "en": "BUY",
+    "zh": "购买",
+    "status": "qwen-mt-plus"
+  },
+  "8122": {
+    "en": "SELL",
+    "zh": "卖出",
+    "status": "qwen-mt-plus"
+  },
+  "8123": {
+    "en": "REPAIR",
+    "zh": "修理",
+    "status": "qwen-mt-plus"
+  },
+  "8124": {
+    "en": "IDENTIFY",
+    "zh": "鉴定",
+    "status": "qwen-mt-plus"
+  },
+  "8125": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8126": {
+    "en": "POOL GOLD",
+    "zh": "池中金币",
+    "status": "qwen-mt-plus"
+  },
+  "8127": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8128": {
+    "en": "BUY",
+    "zh": "购买",
+    "status": "qwen-mt-plus"
+  },
+  "8129": {
+    "en": "SELL",
+    "zh": "卖出",
+    "status": "qwen-mt-plus"
+  },
+  "8130": {
+    "en": "REPAIR",
+    "zh": "修理",
+    "status": "qwen-mt-plus"
+  },
+  "8131": {
+    "en": "IDENTIFY",
+    "zh": "鉴定",
+    "status": "qwen-mt-plus"
+  },
+  "8132": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8133": {
+    "en": "JOIN WARRIOR'S GUILD",
+    "zh": "加入战士公会",
+    "status": "qwen-mt-plus"
+  },
+  "8134": {
+    "en": "POOL GOLD",
+    "zh": "汇集金币",
+    "status": "qwen-mt-plus"
+  },
+  "8135": {
+    "en": "EXIT ARMORY",
+    "zh": "退出军械库",
+    "status": "qwen-mt-plus"
+  },
+  "8136": {
+    "en": "TRAINING",
+    "zh": "训练",
+    "status": "qwen-mt-plus"
+  },
+  "8137": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8138": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8139": {
+    "en": "ROLE ASCENSION",
+    "zh": "职业晋升",
+    "status": "qwen-mt-plus"
+  },
+  "8140": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8141": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8142": {
+    "en": "ROLE ASCENSION",
+    "zh": "职业晋升",
+    "status": "qwen-mt-plus"
+  },
+  "8143": {
+    "en": "TRAINING",
+    "zh": "训练",
+    "status": "qwen-mt-plus"
+  },
+  "8144": {
+    "en": "QUESTS",
+    "zh": "任务",
+    "status": "qwen-mt-plus"
+  },
+  "8145": {
+    "en": "BUY SPECIAL ITEMS",
+    "zh": "购买特殊物品",
+    "status": "qwen-mt-plus"
+  },
+  "8146": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8147": {
+    "en": "POOL GOLD",
+    "zh": "汇集金币",
+    "status": "qwen-mt-plus"
+  },
+  "8148": {
+    "en": "EXIT GUILD",
+    "zh": "退出公会",
+    "status": "qwen-mt-plus"
+  },
+  "8149": {
+    "en": "BLESS ITEM",
+    "zh": "祝福物品",
+    "status": "qwen-mt-plus"
+  },
+  "8150": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8151": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8152": {
+    "en": "BLESS",
+    "zh": "祝福",
+    "status": "qwen-mt-plus"
+  },
+  "8153": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8154": {
+    "en": "POOL GOLD",
+    "zh": "汇集金币",
+    "status": "qwen-mt-plus"
+  },
+  "8155": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8156": {
+    "en": "RITES",
+    "zh": "礼仪",
+    "status": "qwen-mt-plus"
+  },
+  "8157": {
+    "en": "BLESS",
+    "zh": "祝福",
+    "status": "qwen-mt-plus"
+  },
+  "8158": {
+    "en": "MAKE DONATION",
+    "zh": "进行捐赠",
+    "status": "qwen-mt-plus"
+  },
+  "8159": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8160": {
+    "en": "JOIN PRIEST'S GUILD",
+    "zh": "加入牧师公会",
+    "status": "qwen-mt-plus"
+  },
+  "8161": {
+    "en": "POOL GOLD",
+    "zh": "汇集金币",
+    "status": "qwen-mt-plus"
+  },
+  "8162": {
+    "en": "EXIT TEMPLE",
+    "zh": "退出神庙",
+    "status": "qwen-mt-plus"
+  },
+  "8163": {
+    "en": "DRINK ALE",
+    "zh": "喝艾尔啤酒",
+    "status": "qwen-mt-plus"
+  },
+  "8164": {
+    "en": "RUMORS & CHAT",
+    "zh": "谣言与闲聊",
+    "status": "qwen-mt-plus"
+  },
+  "8165": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8166": {
+    "en": "POOL GOLD",
+    "zh": "汇集金币",
+    "status": "qwen-mt-plus"
+  },
+  "8167": {
+    "en": "EXIT TAVERN",
+    "zh": "退出酒馆",
+    "status": "qwen-mt-plus"
+  },
+  "8168": {
+    "en": "BUY",
+    "zh": "购买",
+    "status": "qwen-mt-plus"
+  },
+  "8169": {
+    "en": "PURCHASE SHIP",
+    "zh": "购买船只",
+    "status": "qwen-mt-plus"
+  },
+  "8170": {
+    "en": "EMPLOYMENT",
+    "zh": "雇佣",
+    "status": "qwen-mt-plus"
+  },
+  "8171": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8172": {
+    "en": "POOL GOLD",
+    "zh": "池中金币",
+    "status": "qwen-mt-plus"
+  },
+  "8173": {
+    "en": "EXIT SHIPYARD",
+    "zh": "退出船坞",
+    "status": "qwen-mt-plus"
+  },
+  "8174": {
+    "en": "CONTINUE",
+    "zh": "继续",
+    "status": "qwen-mt-plus"
+  },
+  "8175": {
+    "en": "ENTER WIZARD'S GUILD",
+    "zh": "进入法师公会",
+    "status": "qwen-mt-plus"
+  },
+  "8176": {
+    "en": "WIZARD'S GUILD",
+    "zh": "法师公会",
+    "status": "qwen-mt-plus"
+  },
+  "8177": {
+    "en": "ENTER WARRIOR'S GUILD",
+    "zh": "进入战士公会",
+    "status": "qwen-mt-plus"
+  },
+  "8178": {
+    "en": "WARRIOR'S GUILD",
+    "zh": "士兵公会",
+    "status": "qwen-mt-plus"
+  },
+  "8179": {
+    "en": "ENTER PRIEST'S GUILD",
+    "zh": "进入牧师公会",
+    "status": "qwen-mt-plus"
+  },
+  "8180": {
+    "en": "PRIEST'S GUILD",
+    "zh": "牧师公会",
+    "status": "qwen-mt-plus"
+  },
+  "8181": {
+    "en": "ENTER THIEVES GUILD",
+    "zh": "进入盗贼公会",
+    "status": "qwen-mt-plus"
+  },
+  "8182": {
+    "en": "THIEVES GUILD",
+    "zh": "盗贼公会",
+    "status": "qwen-mt-plus"
+  },
+  "8183": {
+    "en": "ENTER BUSHI GUILD",
+    "zh": "进入武士公会",
+    "status": "qwen-mt-plus"
+  },
+  "8184": {
+    "en": "BUSHI GUILD",
+    "zh": "武士公会",
+    "status": "qwen-mt-plus"
+  },
+  "8185": {
+    "en": "BUY",
+    "zh": "购买",
+    "status": "qwen-mt-plus"
+  },
+  "8186": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8187": {
+    "en": "POOL GOLD",
+    "zh": "池中金币",
+    "status": "qwen-mt-plus"
+  },
+  "8188": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8189": {
+    "en": "BUY",
+    "zh": "购买",
+    "status": "qwen-mt-plus"
+  },
+  "8190": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8191": {
+    "en": "POOL GOLD",
+    "zh": "池中金币",
+    "status": "qwen-mt-plus"
+  },
+  "8192": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8193": {
+    "en": "INVENTORY",
+    "zh": "物品栏",
+    "status": "qwen-mt-plus"
+  },
+  "8194": {
+    "en": "SPELLBOOK",
+    "zh": "法术书",
+    "status": "qwen-mt-plus"
+  },
+  "8195": {
+    "en": "STATS",
+    "zh": "属性",
+    "status": "qwen-mt-plus"
+  },
+  "8196": {
+    "en": "SKILLS",
+    "zh": "技能",
+    "status": "qwen-mt-plus"
+  },
+  "8197": {
+    "en": "JOURNAL",
+    "zh": "日记",
+    "status": "qwen-mt-plus"
+  },
+  "8198": {
+    "en": "AUTOMAP",
+    "zh": "自动地图",
+    "status": "qwen-mt-plus"
+  },
+  "8199": {
+    "en": "PREV PAGE",
+    "zh": "上一页",
+    "status": "qwen-mt-plus"
+  },
+  "8200": {
+    "en": "EXIT",
+    "zh": "退出",
+    "status": "qwen-mt-plus"
+  },
+  "8201": {
+    "en": "SAVE GAME",
+    "zh": "保存游戏",
+    "status": "qwen-mt-plus"
+  },
+  "8202": {
+    "en": "RESTORE GAME",
+    "zh": "加载游戏",
+    "status": "qwen-mt-plus"
+  },
+  "8203": {
+    "en": "EXIT",
+    "zh": "退出",
+    "status": "qwen-mt-plus"
+  },
+  "8204": {
+    "en": "RITES",
+    "zh": "礼仪",
+    "status": "qwen-mt-plus"
+  },
+  "8205": {
+    "en": "CHARACTER REVIEW",
+    "zh": "角色查看",
+    "status": "qwen-mt-plus"
+  },
+  "8206": {
+    "en": "POOL GOLD",
+    "zh": "池中金币",
+    "status": "qwen-mt-plus"
+  },
+  "8207": {
+    "en": "DONE",
+    "zh": "完成",
+    "status": "qwen-mt-plus"
+  },
+  "8208": {
+    "en": "REMOVE CHARACTER",
+    "zh": "删除角色",
+    "status": "qwen-mt-plus"
+  },
+  "8209": {
+    "en": "CANCEL",
+    "zh": "取消",
+    "status": "qwen-mt-plus"
+  },
+  "8210": {
+    "en": "DROP",
+    "zh": "丢弃",
+    "status": "qwen-mt-plus"
+  },
+  "8211": {
+    "en": "READ",
+    "zh": "阅读",
+    "status": "qwen-mt-plus"
+  },
+  "8212": {
+    "en": "DIVVY",
+    "zh": "分配",
+    "status": "qwen-mt-plus"
+  },
+  "8213": {
+    "en": "GROUP",
+    "zh": "组队",
+    "status": "qwen-mt-plus"
+  },
+  "8214": {
+    "en": "INVOKE",
+    "zh": "施法",
+    "status": "qwen-mt-plus"
+  },
+  "8215": {
+    "en": "IDENTIFY",
+    "zh": "鉴定",
+    "status": "qwen-mt-plus"
+  },
+  "8216": {
+    "en": "REPAIR",
+    "zh": "修理",
+    "status": "qwen-mt-plus"
+  },
+  "8217": {
+    "en": "UNCURSE",
+    "zh": "解除诅咒",
+    "status": "qwen-mt-plus"
+  },
+  "8218": {
+    "en": "CANCEL",
+    "zh": "取消",
+    "status": "qwen-mt-plus"
+  },
+  "8219": {
+    "en": "BUY",
+    "zh": "购买",
+    "status": "qwen-mt-plus"
+  },
+  "8220": {
+    "en": "SELL",
+    "zh": "卖出",
+    "status": "qwen-mt-plus"
+  },
+  "8221": {
+    "en": "REPAIR",
+    "zh": "修理",
+    "status": "qwen-mt-plus"
+  },
+  "8222": {
+    "en": "IDENTIFY",
+    "zh": "鉴定",
+    "status": "qwen-mt-plus"
+  },
+  "8223": {
+    "en": "ENCHANT",
+    "zh": "附魔",
+    "status": "qwen-mt-plus"
+  },
+  "8224": {
+    "en": "BLESS",
+    "zh": "祝福",
+    "status": "qwen-mt-plus"
+  },
+  "8225": {
+    "en": "UNCURSE",
+    "zh": "解除诅咒",
+    "status": "qwen-mt-plus"
+  },
+  "8226": {
+    "en": "LOAD SAVEGAME",
+    "zh": "加载存档",
+    "status": "qwen-mt-plus"
+  },
+  "8227": {
+    "en": "SAVE THE GAME",
+    "zh": "保存游戏",
+    "status": "qwen-mt-plus"
+  },
+  "8228": {
+    "en": "EXIT",
+    "zh": "退出",
+    "status": "qwen-mt-plus"
+  },
+  "8229": {
+    "en": "PREV PAGE",
+    "zh": "上一页",
+    "status": "qwen-mt-plus"
+  },
+  "8230": {
+    "en": "NEXT PAGE",
+    "zh": "下一页",
+    "status": "qwen-mt-plus"
+  },
+  "8231": {
+    "en": "ADD NOTE MARKER",
+    "zh": "添加注释标记",
+    "status": "qwen-mt-plus"
+  },
+  "8232": {
+    "en": "DELETE MARKER",
+    "zh": "删除标记",
+    "status": "qwen-mt-plus"
+  },
+  "8233": {
+    "en": "ZOOM IN",
+    "zh": "放大",
+    "status": "qwen-mt-plus"
+  },
+  "8234": {
+    "en": "ZOOM OUT",
+    "zh": "缩小",
+    "status": "qwen-mt-plus"
+  },
+  "8235": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "8236": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "8237": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "8238": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "8239": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "8500": {
+    "en": "%s Is A Level %d Bushi Guild Member",
+    "zh": "%s 是 %d 级武士公会成员",
+    "status": "qwen-mt-plus"
+  },
+  "8501": {
+    "en": "%s Must Complete Bushi Guild Quest",
+    "zh": "%s 必须完成武士公会任务",
+    "status": "qwen-mt-plus"
+  },
+  "8502": {
+    "en": "Induct %s Into The Bushi Guild - %d Gold",
+    "zh": "将 %s 授予武士公会 - %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8503": {
+    "en": "%s Is Not Allowed In The Bushi Guild",
+    "zh": "%s 不被允许进入武士公会",
+    "status": "qwen-mt-plus"
+  },
+  "8504": {
+    "en": "%d Gold",
+    "zh": "%d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8505": {
+    "en": "%s Has No Gold To Deposit",
+    "zh": "%s 没有金币可存入",
+    "status": "qwen-mt-plus"
+  },
+  "8506": {
+    "en": "%s Has %d Gold - Deposit Which Bag?",
+    "zh": "%s 有 %d 金币 - 存入哪个背包？",
+    "status": "qwen-mt-plus"
+  },
+  "8507": {
+    "en": "%s Has No Gold In The Bank",
+    "zh": "%s 银行里没有金币",
+    "status": "qwen-mt-plus"
+  },
+  "8508": {
+    "en": "%s Has %d Gold - Withdraw Which Bag?",
+    "zh": "%s 有 %d 金币 - 从哪个背包取款？",
+    "status": "qwen-mt-plus"
+  },
+  "8509": {
+    "en": "%s Has No Gold To Deposit",
+    "zh": "%s 没有金币可存入",
+    "status": "qwen-mt-plus"
+  },
+  "8510": {
+    "en": "%s Has %d Bags Of Gold To Deposit",
+    "zh": "%s 有 %d 袋金币可存入",
+    "status": "qwen-mt-plus"
+  },
+  "8511": {
+    "en": "%s Has %d Gold In The Bank",
+    "zh": "%s 在银行里有 %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8512": {
+    "en": "Current Players",
+    "zh": "当前玩家",
+    "status": "qwen-mt-plus"
+  },
+  "8513": {
+    "en": "Enter %s",
+    "zh": "输入 %s",
+    "status": "qwen-mt-plus"
+  },
+  "8514": {
+    "en": "Quit The Game?",
+    "zh": "退出游戏吗？",
+    "status": "qwen-mt-plus"
+  },
+  "8515": {
+    "en": "Exit To Main Menu",
+    "zh": "返回主菜单",
+    "status": "qwen-mt-plus"
+  },
+  "8516": {
+    "en": "Play The Intro",
+    "zh": "播放开场动画",
+    "status": "qwen-mt-plus"
+  },
+  "8517": {
+    "en": "Load A Saved Game",
+    "zh": "加载已保存的游戏",
+    "status": "qwen-mt-plus"
+  },
+  "8518": {
+    "en": "Go To Game Options Screen",
+    "zh": "进入游戏选项界面",
+    "status": "qwen-mt-plus"
+  },
+  "8519": {
+    "en": "Enchant",
+    "zh": "附魔",
+    "status": "qwen-mt-plus"
+  },
+  "8520": {
+    "en": "Bless",
+    "zh": "祝福",
+    "status": "qwen-mt-plus"
+  },
+  "8521": {
+    "en": "%s - %s %s - %d Gold",
+    "zh": "%s - %s %s - %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8522": {
+    "en": "%s Can't Enchant This Item",
+    "zh": "%s 无法为该物品附魔",
+    "status": "qwen-mt-plus"
+  },
+  "8523": {
+    "en": "%s Has %d Gold - Add Which Enchantment?",
+    "zh": "%s 有 %d 金币 - 添加哪种附魔？",
+    "status": "qwen-mt-plus"
+  },
+  "8524": {
+    "en": "Enchanted Item Name",
+    "zh": "附魔后的物品名称",
+    "status": "qwen-mt-plus"
+  },
+  "8525": {
+    "en": "%s Is A Level %d Wizard's Guild Member",
+    "zh": "%s 是 %d 级的法师公会成员",
+    "status": "qwen-mt-plus"
+  },
+  "8526": {
+    "en": "%s Must Complete Wizard's Guild Quest",
+    "zh": "%s 必须完成法师公会任务",
+    "status": "qwen-mt-plus"
+  },
+  "8527": {
+    "en": "Induct %s Into The Wizard's Guild - %d Gold",
+    "zh": "让 %s 加入法师公会 - %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8528": {
+    "en": "%s Is Not Allowed In The Wizard's Guild",
+    "zh": "%s 不被允许进入法师公会",
+    "status": "qwen-mt-plus"
+  },
+  "8529": {
+    "en": "%s Has No Items That Can Be Enchanted",
+    "zh": "%s 没有可附魔的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8530": {
+    "en": "%s Has %d Item That Can Be Enchanted",
+    "zh": "%s 有 %d 件可附魔的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8531": {
+    "en": "%s Has %d Items That Can Be Enchanted",
+    "zh": "%s 有 %d 件可附魔的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8532": {
+    "en": "%s Is A Level %d Thieves Guild Member",
+    "zh": "%s 是 %d 级的盗贼公会成员",
+    "status": "qwen-mt-plus"
+  },
+  "8533": {
+    "en": "%s Must Complete Thieves Guild Quest",
+    "zh": "%s 必须完成盗贼公会任务",
+    "status": "qwen-mt-plus"
+  },
+  "8534": {
+    "en": "Induct %s Into The Thieves Guild - %d Gold",
+    "zh": "让 %s 加入盗贼公会 - %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8535": {
+    "en": "%s Is Not Allowed In The Thieves Guild",
+    "zh": "%s 不被允许进入盗贼公会",
+    "status": "qwen-mt-plus"
+  },
+  "8536": {
+    "en": "Price",
+    "zh": "价格",
+    "status": "qwen-mt-plus"
+  },
+  "8537": {
+    "en": "%d Gold",
+    "zh": "%d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8538": {
+    "en": "%s - *Restricted*",
+    "zh": "%s - *受限*",
+    "status": "qwen-mt-plus"
+  },
+  "8539": {
+    "en": "Sell For",
+    "zh": "出售价",
+    "status": "qwen-mt-plus"
+  },
+  "8540": {
+    "en": "Repair For",
+    "zh": "修理价",
+    "status": "qwen-mt-plus"
+  },
+  "8541": {
+    "en": "The %s is 100%c Repaired",
+    "zh": "%s 已修复至 100%c%",
+    "status": "qwen-mt-plus"
+  },
+  "8542": {
+    "en": "Repair %s For %d Gold - %d%c Damaged",
+    "zh": "修理 %s，费用 %d 金币 - 损伤 %d%c",
+    "status": "qwen-mt-plus"
+  },
+  "8543": {
+    "en": "Identify %s For %d Gold",
+    "zh": "鉴定 %s，费用 %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8544": {
+    "en": "The %s Has Been Identified",
+    "zh": "%s 已被鉴定",
+    "status": "qwen-mt-plus"
+  },
+  "8545": {
+    "en": "No Blessings or Enchantments",
+    "zh": "无祝福或附魔",
+    "status": "qwen-mt-plus"
+  },
+  "8546": {
+    "en": "NOT IDENTIFIED",
+    "zh": "未鉴定",
+    "status": "qwen-mt-plus"
+  },
+  "8547": {
+    "en": "%s (%d) - %s",
+    "zh": "%s (%d) - %s",
+    "status": "qwen-mt-plus"
+  },
+  "8548": {
+    "en": "%s - %s",
+    "zh": "%s - %s",
+    "status": "qwen-mt-plus"
+  },
+  "8549": {
+    "en": "%s (%d) - %s %d Gold - %d.%d Lbs",
+    "zh": "%s (%d) - %s %d 金币 - %d.%d 磅",
+    "status": "qwen-mt-plus"
+  },
+  "8550": {
+    "en": "%s (%d) - %s %d Gold",
+    "zh": "%s (%d) - %s %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8551": {
+    "en": "%s - %s %d Gold - %d.%d Lbs",
+    "zh": "%s - %s %d 金币 - %d.%d 磅",
+    "status": "qwen-mt-plus"
+  },
+  "8552": {
+    "en": "%s - %s %d Gold",
+    "zh": "%s - %s %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8553": {
+    "en": "The Shoppe Is All Sold Out!",
+    "zh": "商店已全部售罄！",
+    "status": "qwen-mt-plus"
+  },
+  "8554": {
+    "en": "%s Has %d Gold - Buy Which Item?",
+    "zh": "%s 拥有 %d 金币 - 购买哪件物品？",
+    "status": "qwen-mt-plus"
+  },
+  "8555": {
+    "en": "%s Has No Items To Sell",
+    "zh": "%s 没有可出售的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8556": {
+    "en": "%s Has %d Gold - Sell Which Item?",
+    "zh": "%s 拥有 %d 金币 - 出售哪件物品？",
+    "status": "qwen-mt-plus"
+  },
+  "8557": {
+    "en": "%s Has No Items Needing Repair",
+    "zh": "%s 没有需要修理的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8558": {
+    "en": "%s Has %d Gold - Repair Which Item?",
+    "zh": "%s 拥有 %d 金币 - 修理哪件物品？",
+    "status": "qwen-mt-plus"
+  },
+  "8559": {
+    "en": "%s Has No Items Needing Identification",
+    "zh": "%s 没有需要鉴定的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8560": {
+    "en": "%s Has %d Gold - Identify Which Item?",
+    "zh": "%s 拥有 %d 金币 - 鉴定哪件物品？",
+    "status": "qwen-mt-plus"
+  },
+  "8561": {
+    "en": "%s Has No Items That Can Be Enchanted",
+    "zh": "%s 没有可以附魔的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8562": {
+    "en": "%s Has %d Gold - Enchant Which Item?",
+    "zh": "%s 拥有 %d 金币 - 附魔哪件物品？",
+    "status": "qwen-mt-plus"
+  },
+  "8563": {
+    "en": "%s Has No Items That Can Be Blessed",
+    "zh": "%s 没有可以祝福的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8564": {
+    "en": "%s Has %d Gold - Bless Which Item?",
+    "zh": "%s 拥有 %d 金币 - 祝福哪件物品？",
+    "status": "qwen-mt-plus"
+  },
+  "8565": {
+    "en": "%s Is A Level %d Warrior's Guild Member",
+    "zh": "%s 是 %d 级别的战士公会成员",
+    "status": "qwen-mt-plus"
+  },
+  "8566": {
+    "en": "%s Must Complete Warrior's Guild Quest",
+    "zh": "%s 必须完成战士公会的任务",
+    "status": "qwen-mt-plus"
+  },
+  "8567": {
+    "en": "Induct %s Into The Warrior's Guild - %d Gold",
+    "zh": "将 %s 吸收进战士公会 - %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8568": {
+    "en": "%s Is Not Allowed In The Warrior's Guild",
+    "zh": "%s 不被允许进入战士公会",
+    "status": "qwen-mt-plus"
+  },
+  "8569": {
+    "en": "%s Has No Items That Can Be Sold",
+    "zh": "%s 没有可出售的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8570": {
+    "en": "%s Has %d Item That Can Be Sold",
+    "zh": "%s 有%d件可出售的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8571": {
+    "en": "%s Has %d Items That Can Be Sold",
+    "zh": "%s 有%d件可出售的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8572": {
+    "en": "%s Has No Items In Need Of Repair",
+    "zh": "%s 没有需要修理的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8573": {
+    "en": "%s Has %d Item In Need Of Repair",
+    "zh": "%s 有%d件需要修理的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8574": {
+    "en": "%s Has %d Items In Need Of Repair",
+    "zh": "%s 有%d件需要修理的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8575": {
+    "en": "%s Has No Items Needing Identification",
+    "zh": "%s 没有需要鉴定的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8576": {
+    "en": "%s Has %d Item Needing Identification",
+    "zh": "%s 有%d件需要鉴定的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8577": {
+    "en": "%s Has %d Items Needing Identification",
+    "zh": "%s 有%d件需要鉴定的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8578": {
+    "en": "%s Is Currently In Training",
+    "zh": "%s 目前正在训练中",
+    "status": "qwen-mt-plus"
+  },
+  "8579": {
+    "en": "%s Can Not Study %s Any Further",
+    "zh": "%s 无法再进一步学习%s",
+    "status": "qwen-mt-plus"
+  },
+  "8580": {
+    "en": "Study Level %d %s - %d Gold",
+    "zh": "学习等级%d %s - %d金币",
+    "status": "qwen-mt-plus"
+  },
+  "8581": {
+    "en": "%s Has Completed %s Training",
+    "zh": "%s 已完成%s训练",
+    "status": "qwen-mt-plus"
+  },
+  "8582": {
+    "en": "%s Is In %s Training (Select To Cancel)",
+    "zh": "%s 正在进行%s训练（选择取消）",
+    "status": "qwen-mt-plus"
+  },
+  "8583": {
+    "en": "%s Level %d Training - %d Gold",
+    "zh": "%s 进行%d级训练 - %d金币",
+    "status": "qwen-mt-plus"
+  },
+  "8584": {
+    "en": "%s Needs To Improve ",
+    "zh": "%s 需要提升",
+    "status": "qwen-mt-plus"
+  },
+  "8585": {
+    "en": "%s Is Already On A %s Training Quest",
+    "zh": "%s 已经在进行%s训练任务",
+    "status": "qwen-mt-plus"
+  },
+  "8586": {
+    "en": "%s Can't Bless This Item",
+    "zh": "%s 无法祝福此物品",
+    "status": "qwen-mt-plus"
+  },
+  "8587": {
+    "en": "%s Has %d Gold - Add Which Blessing?",
+    "zh": "%s 有%d金币 - 要添加哪种祝福？",
+    "status": "qwen-mt-plus"
+  },
+  "8588": {
+    "en": "Enchanted Item Name",
+    "zh": "奇迹之名",
+    "status": "qwen-mt-plus"
+  },
+  "8589": {
+    "en": "%s Does Not Need Any Rites",
+    "zh": "%s 不需要任何仪式",
+    "status": "qwen-mt-plus"
+  },
+  "8590": {
+    "en": "%s Requires Resurrection - %d Gold",
+    "zh": "%s 需要复活 - %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8591": {
+    "en": "%s Requires StoneToFlesh - %d Gold",
+    "zh": "%s 需要石变肉术 - %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8592": {
+    "en": "%s Requires Healing - %d Gold",
+    "zh": "%s 需要治疗 - %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8593": {
+    "en": "%s Does Not Need To Make A Donation",
+    "zh": "%s 不需要捐献",
+    "status": "qwen-mt-plus"
+  },
+  "8594": {
+    "en": "%s Is Requested To Make A %d Gold Donation",
+    "zh": "%s 被要求进行 %d 金币的捐献",
+    "status": "qwen-mt-plus"
+  },
+  "8595": {
+    "en": "%s Is A Level %d Priest's Guild Member",
+    "zh": "%s 是 %d 级牧师公会成员",
+    "status": "qwen-mt-plus"
+  },
+  "8596": {
+    "en": "%s Must Complete Priest's Guild Quest",
+    "zh": "%s 必须完成牧师公会任务",
+    "status": "qwen-mt-plus"
+  },
+  "8597": {
+    "en": "Induct %s Into The Priest's Guild - %d Gold",
+    "zh": "将 %s 吸收进牧师公会 - %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8598": {
+    "en": "%s Is Not Allowed In The Priest's Guild",
+    "zh": "%s 不被允许加入牧师公会",
+    "status": "qwen-mt-plus"
+  },
+  "8599": {
+    "en": "%s Has No Items That Can Be Blessed",
+    "zh": "%s 没有可祝福的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8600": {
+    "en": "%s Has %d Item That Can Be Blessed",
+    "zh": "%s 有 %d 件可祝福的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8601": {
+    "en": "%s Has %d Items That Can Be Blessed",
+    "zh": "%s 有 %d 件可祝福的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8602": {
+    "en": "%s Is Too Drunk To Have Any More Ale",
+    "zh": "%s 已经喝醉，不能再喝艾尔啤酒了",
+    "status": "qwen-mt-plus"
+  },
+  "8603": {
+    "en": "Buy %s 1 Ale - %d Gold",
+    "zh": "给 %s 买 1 杯艾尔啤酒 - %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8604": {
+    "en": "%s Has %d Gold - What'll It Be?",
+    "zh": "%s 有 %d 金币 - 要来点什么？",
+    "status": "qwen-mt-plus"
+  },
+  "8605": {
+    "en": "Purchase A Ship - %d Gold",
+    "zh": "购买一艘船 - %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8606": {
+    "en": "%s Has %d Gold - Avast, Ye Swab!",
+    "zh": "%s 有 %d 金币 - 哈，你这水手！",
+    "status": "qwen-mt-plus"
+  },
+  "8607": {
+    "en": "Go To %s",
+    "zh": "前往 %s",
+    "status": "qwen-mt-plus"
+  },
+  "8608": {
+    "en": "Assemble Party At The Town Inn",
+    "zh": "在镇上酒馆集合队伍",
+    "status": "qwen-mt-plus"
+  },
+  "8609": {
+    "en": "Start Adventure",
+    "zh": "开始冒险",
+    "status": "qwen-mt-plus"
+  },
+  "8610": {
+    "en": "Left Click To Select %s",
+    "zh": "左键点击选择 %s",
+    "status": "qwen-mt-plus"
+  },
+  "8611": {
+    "en": "Give All Party Gold To %s",
+    "zh": "将全队金币交给 %s",
+    "status": "qwen-mt-plus"
+  },
+  "8612": {
+    "en": "Review Character Info and Inventory",
+    "zh": "查看角色信息与物品",
+    "status": "qwen-mt-plus"
+  },
+  "8613": {
+    "en": "Exit The Magic Shoppe",
+    "zh": "离开魔法商店",
+    "status": "qwen-mt-plus"
+  },
+  "8614": {
+    "en": "%s Has %d Gold",
+    "zh": "%s 有 %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8615": {
+    "en": "%s Has No Room For New Items",
+    "zh": "%s 没有足够的空间放置新物品",
+    "status": "qwen-mt-plus"
+  },
+  "8616": {
+    "en": "Buy Items For %s",
+    "zh": "为 %s 购买物品",
+    "status": "qwen-mt-plus"
+  },
+  "8617": {
+    "en": "Exit The Armory",
+    "zh": "离开军械库",
+    "status": "qwen-mt-plus"
+  },
+  "8618": {
+    "en": "Exit The Temple",
+    "zh": "离开神庙",
+    "status": "qwen-mt-plus"
+  },
+  "8619": {
+    "en": "Exit The Pawn Shoppe",
+    "zh": "离开当铺",
+    "status": "qwen-mt-plus"
+  },
+  "8620": {
+    "en": "Exit The Bushi Dojo",
+    "zh": "离开武士道场",
+    "status": "qwen-mt-plus"
+  },
+  "8621": {
+    "en": "Exit The Town Hall",
+    "zh": "离开市政厅",
+    "status": "qwen-mt-plus"
+  },
+  "8622": {
+    "en": "Exit The Tavern",
+    "zh": "离开酒馆",
+    "status": "qwen-mt-plus"
+  },
+  "8623": {
+    "en": "Exit The Shipyard",
+    "zh": "离开造船厂",
+    "status": "qwen-mt-plus"
+  },
+  "8624": {
+    "en": "Ask %s About Town News",
+    "zh": "向 %s 询问城镇新闻",
+    "status": "qwen-mt-plus"
+  },
+  "8625": {
+    "en": "Inquire About Employment Opportunities",
+    "zh": "咨询就业机会",
+    "status": "qwen-mt-plus"
+  },
+  "8626": {
+    "en": "Ask %s For Information",
+    "zh": "向 %s 询问信息",
+    "status": "qwen-mt-plus"
+  },
+  "8627": {
+    "en": "Inquire About Employment Opportunities",
+    "zh": "咨询就业机会",
+    "status": "qwen-mt-plus"
+  },
+  "8628": {
+    "en": "There Is No Ship Available",
+    "zh": "没有可用的船只",
+    "status": "qwen-mt-plus"
+  },
+  "8629": {
+    "en": "Buy %s For %d Gold",
+    "zh": "购买 %s，价格 %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8630": {
+    "en": "Buy %d %s For %d Gold",
+    "zh": "购买 %d %s，价格 %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8631": {
+    "en": "%s May Not Use %s %s",
+    "zh": "%s不得使用%s %s",
+    "status": "qwen-mt-plus"
+  },
+  "8632": {
+    "en": "%s May Not Wear %s %s",
+    "zh": "%s不得穿戴%s %s",
+    "status": "qwen-mt-plus"
+  },
+  "8633": {
+    "en": "%s May Not Wear %s",
+    "zh": "%s不得穿戴%s",
+    "status": "qwen-mt-plus"
+  },
+  "8634": {
+    "en": "Sell %s For %d Gold",
+    "zh": "出售 %s，价格 %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8635": {
+    "en": "Sell %d %s For %d Gold",
+    "zh": "出售 %d %s，价格 %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8636": {
+    "en": "Return To Armory Main Menu",
+    "zh": "返回军械库主菜单",
+    "status": "qwen-mt-plus"
+  },
+  "8637": {
+    "en": "Return To Magic Shoppe Main Menu",
+    "zh": "返回魔法商店主菜单",
+    "status": "qwen-mt-plus"
+  },
+  "8638": {
+    "en": "Return To Temple Main Menu",
+    "zh": "返回神庙主菜单",
+    "status": "qwen-mt-plus"
+  },
+  "8639": {
+    "en": "Return To Pawn Shoppe Main Menu",
+    "zh": "返回当铺主菜单",
+    "status": "qwen-mt-plus"
+  },
+  "8640": {
+    "en": "Return To Bushi Dojo Main Menu",
+    "zh": "返回武士道场主菜单",
+    "status": "qwen-mt-plus"
+  },
+  "8641": {
+    "en": "Return To Town Hall Main Menu",
+    "zh": "返回市政厅主菜单",
+    "status": "qwen-mt-plus"
+  },
+  "8642": {
+    "en": "Return To Tavern Main Menu",
+    "zh": "返回酒馆主菜单",
+    "status": "qwen-mt-plus"
+  },
+  "8643": {
+    "en": "Return To Shipyard Main Menu",
+    "zh": "返回造船厂主菜单",
+    "status": "qwen-mt-plus"
+  },
+  "8644": {
+    "en": "Return To Guild Main Menu",
+    "zh": "返回公会主菜单",
+    "status": "qwen-mt-plus"
+  },
+  "8645": {
+    "en": "Choose An Elite Role For %s",
+    "zh": "为%s选择精英职业",
+    "status": "qwen-mt-plus"
+  },
+  "8646": {
+    "en": "Train %s To Increase Skills",
+    "zh": "训练%s以提升技能",
+    "status": "qwen-mt-plus"
+  },
+  "8647": {
+    "en": "Inquire About Guild Quests",
+    "zh": "咨询公会任务",
+    "status": "qwen-mt-plus"
+  },
+  "8648": {
+    "en": "Buy Special Guild Items",
+    "zh": "购买特殊公会物品",
+    "status": "qwen-mt-plus"
+  },
+  "8649": {
+    "en": "%s Has %d Gold - Study Subject?",
+    "zh": "%s 拥有 %d 金币 - 学习科目？",
+    "status": "qwen-mt-plus"
+  },
+  "8650": {
+    "en": "%s Has %d Gold - Choose New Role?",
+    "zh": "%s 拥有 %d 金币 - 选择新职业？",
+    "status": "qwen-mt-plus"
+  },
+  "8651": {
+    "en": "Return To Enchant Menu",
+    "zh": "返回附魔菜单",
+    "status": "qwen-mt-plus"
+  },
+  "8652": {
+    "en": "Return To Bless Menu",
+    "zh": "返回祝福菜单",
+    "status": "qwen-mt-plus"
+  },
+  "8653": {
+    "en": "%s Has %d Gold - Help Who?",
+    "zh": "%s 拥有 %d 金币 - 帮助谁？",
+    "status": "qwen-mt-plus"
+  },
+  "8654": {
+    "en": "Perform Healing & Resurrection Rites",
+    "zh": "执行治疗与复活仪式",
+    "status": "qwen-mt-plus"
+  },
+  "8655": {
+    "en": "%s Requires Rebirth - %d Gold",
+    "zh": "%s 需要重生 - %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8656": {
+    "en": "%s Requires Exorcism - %d Gold",
+    "zh": "%s 需要驱邪 - %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8657": {
+    "en": "%s Has No Items That Are Cursed",
+    "zh": "%s 没有被诅咒的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8658": {
+    "en": "%s Has %d Item That Is Cursed",
+    "zh": "%s 拥有 %d 件被诅咒的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8659": {
+    "en": "%s Has %d Items That Are Cursed",
+    "zh": "%s 拥有 %d 件被诅咒的物品",
+    "status": "qwen-mt-plus"
+  },
+  "8660": {
+    "en": "The %s Has Been Uncursed",
+    "zh": "%s 已被解除诅咒",
+    "status": "qwen-mt-plus"
+  },
+  "8661": {
+    "en": "Uncurse The %s For %d Gold",
+    "zh": "解除 %s 的诅咒，费用 %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8662": {
+    "en": "Study %s - %d Gold",
+    "zh": "研究 %s - %d 金币",
+    "status": "qwen-mt-plus"
+  },
+  "8663": {
+    "en": "You May Add %d Enchantment",
+    "zh": "你可以为 %d 添加一个附魔效果",
+    "status": "qwen-mt-plus"
+  },
+  "8664": {
+    "en": "You May Add %d Enchantments",
+    "zh": "你可以为 %d 添加多个附魔效果",
+    "status": "qwen-mt-plus"
+  },
+  "8665": {
+    "en": "You May Add %d Blessing",
+    "zh": "你可以为 %d 添加一个祝福",
+    "status": "qwen-mt-plus"
+  },
+  "8666": {
+    "en": "You May Add %d Blessings",
+    "zh": "你可以为 %d 添加多个祝福",
+    "status": "qwen-mt-plus"
+  },
+  "8667": {
+    "en": "You Must Increase Enchant Skill",
+    "zh": "你必须提升附魔技能",
+    "status": "qwen-mt-plus"
+  },
+  "8668": {
+    "en": "You Must Increase Bless Skill",
+    "zh": "你必须提升祝福技能",
+    "status": "qwen-mt-plus"
+  },
+  "8669": {
+    "en": "You Need Other Enchantments For This",
+    "zh": "你需要其他附魔才能使用这个",
+    "status": "qwen-mt-plus"
+  },
+  "8670": {
+    "en": "You Need Other Blessings For This",
+    "zh": "你需要其他祝福才能使用这个",
+    "status": "qwen-mt-plus"
+  },
+  "8671": {
+    "en": "%s is healed!",
+    "zh": "%s 恢复了！",
+    "status": "qwen-mt-plus"
+  },
+  "8672": {
+    "en": "%s turns from stone to flesh!",
+    "zh": "%s 从石头变回了血肉之躯！",
+    "status": "qwen-mt-plus"
+  },
+  "8673": {
+    "en": "%s lives!",
+    "zh": "%s 活过来了！",
+    "status": "qwen-mt-plus"
+  },
+  "8674": {
+    "en": "%s lost %s",
+    "zh": "%s 失去了 %s",
+    "status": "qwen-mt-plus"
+  },
+  "8675": {
+    "en": "%s lost %d Hit Point",
+    "zh": "%s 失去了 %d 点生命值",
+    "status": "qwen-mt-plus"
+  },
+  "8676": {
+    "en": "%s lost %d Hit Points",
+    "zh": "%s 失去了 %d 点生命值",
+    "status": "qwen-mt-plus"
+  },
+  "8677": {
+    "en": "You Need A Ship To Sail",
+    "zh": "你需要一艘船才能航行",
+    "status": "qwen-mt-plus"
+  },
+  "8678": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "8679": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "8680": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "8700": {
+    "en": "VALEIA",
+    "zh": "瓦利亚",
+    "status": "qwen-mt-plus"
+  },
+  "8701": {
+    "en": "ISHAD N'HA",
+    "zh": "伊沙德·恩哈",
+    "status": "qwen-mt-plus"
+  },
+  "8702": {
+    "en": "BRIMLOCH ROON",
+    "zh": "布里姆洛赫·鲁恩",
+    "status": "qwen-mt-plus"
+  },
+  "8750": {
+    "en": "The Village Of Valeia",
+    "zh": "瓦利亚村",
+    "status": "glossary"
+  },
+  "8751": {
+    "en": "The Town Of Ishad N'ha",
+    "zh": "伊沙德·恩哈镇",
+    "status": "qwen-mt-plus"
+  },
+  "8752": {
+    "en": "The Port Of Brimloch Roon",
+    "zh": "布里姆洛赫·鲁恩港",
+    "status": "qwen-mt-plus"
+  },
+  "8800": {
+    "en": "The Old Road To The",
+    "zh": "通往……的古道",
+    "status": "qwen-mt-plus"
+  },
+  "8801": {
+    "en": "Graveyard Ruins Of Bersault",
+    "zh": "贝尔索墓园废墟",
+    "status": "qwen-mt-plus"
+  },
+  "8802": {
+    "en": "The Forest Trail To",
+    "zh": "通往……的森林小径",
+    "status": "qwen-mt-plus"
+  },
+  "8803": {
+    "en": "Nymph Lake",
+    "zh": "尼芙湖",
+    "status": "qwen-mt-plus"
+  },
+  "8804": {
+    "en": "The Marsh Trail To The",
+    "zh": "通往……的沼泽小径",
+    "status": "qwen-mt-plus"
+  },
+  "8805": {
+    "en": "Temple Of Ishad N'ha",
+    "zh": "伊沙德·恩哈神庙",
+    "status": "qwen-mt-plus"
+  },
+  "8806": {
+    "en": "The Forest Road To The",
+    "zh": "通往……的森林道路",
+    "status": "qwen-mt-plus"
+  },
+  "8807": {
+    "en": "Knight's Castle At Shurugeon Ruins",
+    "zh": "舒鲁吉翁废墟的骑士城堡",
+    "status": "qwen-mt-plus"
+  },
+  "8808": {
+    "en": "The Mountain Pass To The",
+    "zh": "通往……的山口",
+    "status": "qwen-mt-plus"
+  },
+  "8809": {
+    "en": "Dragon's Spire",
+    "zh": "龙之尖塔",
+    "status": "qwen-mt-plus"
+  },
+  "8810": {
+    "en": "The Wharf On The",
+    "zh": "……上的码头",
+    "status": "qwen-mt-plus"
+  },
+  "8811": {
+    "en": "Enchanted Sea",
+    "zh": "法术之海",
+    "status": "qwen-mt-plus"
+  },
+  "8850": {
+    "en": "",
+    "zh": "",
+    "status": ""
+  },
+  "8851": {
+    "en": "The Arena",
+    "zh": "斗技场",
+    "status": "qwen-mt-plus"
+  },
+  "8852": {
+    "en": "The Outhouse",
+    "zh": "外屋",
+    "status": "qwen-mt-plus"
+  },
+  "8853": {
+    "en": "The Armory",
+    "zh": "武器库",
+    "status": "qwen-mt-plus"
+  },
+  "8854": {
+    "en": "The Town Hall",
+    "zh": "镇议会大厅",
+    "status": "qwen-mt-plus"
+  },
+  "8855": {
+    "en": "The Shipyard",
+    "zh": "造船厂",
+    "status": "qwen-mt-plus"
+  },
+  "8856": {
+    "en": "Old Boat",
+    "zh": "老船",
+    "status": "qwen-mt-plus"
+  },
+  "8857": {
+    "en": "The Town Inn",
+    "zh": "镇旅店",
+    "status": "qwen-mt-plus"
+  },
+  "8858": {
+    "en": "",
+    "zh": "",
+    "status": ""
+  },
+  "8859": {
+    "en": "Wharf Gate",
+    "zh": "码头门",
+    "status": "qwen-mt-plus"
+  },
+  "8860": {
+    "en": "The Magic Shoppe",
+    "zh": "魔法商店",
+    "status": "qwen-mt-plus"
+  },
+  "8861": {
+    "en": "The Fountain",
+    "zh": "喷泉",
+    "status": "qwen-mt-plus"
+  },
+  "8862": {
+    "en": "The Tavern",
+    "zh": "酒馆",
+    "status": "qwen-mt-plus"
+  },
+  "8863": {
+    "en": "The Temple",
+    "zh": "神庙",
+    "status": "qwen-mt-plus"
+  },
+  "8864": {
+    "en": "The Pawn Shoppe",
+    "zh": "当铺",
+    "status": "qwen-mt-plus"
+  },
+  "8865": {
+    "en": "The Bushi Dojo",
+    "zh": "武士道场",
+    "status": "qwen-mt-plus"
+  },
+  "8866": {
+    "en": "The Wishing Well",
+    "zh": "许愿井",
+    "status": "qwen-mt-plus"
+  },
+  "8900": {
+    "en": "OPEN",
+    "zh": "打开",
+    "status": "qwen-mt-plus"
+  },
+  "8901": {
+    "en": "CLOSE",
+    "zh": "关闭",
+    "status": "qwen-mt-plus"
+  },
+  "8902": {
+    "en": "PICK UP",
+    "zh": "捡起",
+    "status": "qwen-mt-plus"
+  },
+  "8903": {
+    "en": "INVOKE",
+    "zh": "施法",
+    "status": "qwen-mt-plus"
+  },
+  "8904": {
+    "en": "EQUIP",
+    "zh": "装备",
+    "status": "qwen-mt-plus"
+  },
+  "8905": {
+    "en": "UNEQUIP",
+    "zh": "解除装备",
+    "status": "qwen-mt-plus"
+  },
+  "8906": {
+    "en": "USE",
+    "zh": "使用",
+    "status": "qwen-mt-plus"
+  },
+  "8907": {
+    "en": "GIVE",
+    "zh": "交给",
+    "status": "qwen-mt-plus"
+  },
+  "8908": {
+    "en": "DROP",
+    "zh": "抛弃",
+    "status": "qwen-mt-plus"
+  },
+  "8909": {
+    "en": "READ",
+    "zh": "阅读",
+    "status": "qwen-mt-plus"
+  },
+  "8910": {
+    "en": "IDENTIFY",
+    "zh": "识别",
+    "status": "qwen-mt-plus"
+  },
+  "8911": {
+    "en": "REPAIR",
+    "zh": "修理",
+    "status": "qwen-mt-plus"
+  },
+  "8912": {
+    "en": "GROUP",
+    "zh": "组队",
+    "status": "qwen-mt-plus"
+  },
+  "8913": {
+    "en": "DIVVY",
+    "zh": "分配",
+    "status": "qwen-mt-plus"
+  },
+  "9000": {
+    "en": "FreeSpell1",
+    "zh": "自由咒文1",
+    "status": "qwen-mt-plus"
+  },
+  "9001": {
+    "en": "Heal",
+    "zh": "治疗",
+    "status": "qwen-mt-plus"
+  },
+  "9002": {
+    "en": "Awaken",
+    "zh": "苏醒",
+    "status": "qwen-mt-plus"
+  },
+  "9003": {
+    "en": "Bless",
+    "zh": "祝福",
+    "status": "qwen-mt-plus"
+  },
+  "9004": {
+    "en": "Charm",
+    "zh": "迷惑",
+    "status": "qwen-mt-plus"
+  },
+  "9005": {
+    "en": "Spirit Eye",
+    "zh": "灵视",
+    "status": "qwen-mt-plus"
+  },
+  "9006": {
+    "en": "Great Heal",
+    "zh": "大治疗",
+    "status": "qwen-mt-plus"
+  },
+  "9007": {
+    "en": "Heroic Might",
+    "zh": "英雄之力",
+    "status": "qwen-mt-plus"
+  },
+  "9008": {
+    "en": "Force of Mind",
+    "zh": "心灵之力",
+    "status": "qwen-mt-plus"
+  },
+  "9009": {
+    "en": "Mind Leech",
+    "zh": "吸魂",
+    "status": "qwen-mt-plus"
+  },
+  "9010": {
+    "en": "Resurrect",
+    "zh": "复活",
+    "status": "qwen-mt-plus"
+  },
+  "9011": {
+    "en": "Dispel Undead",
+    "zh": "驱散亡灵",
+    "status": "qwen-mt-plus"
+  },
+  "9012": {
+    "en": "Restore Health",
+    "zh": "恢复生命",
+    "status": "qwen-mt-plus"
+  },
+  "9013": {
+    "en": "Healing Realm",
+    "zh": "治愈领域",
+    "status": "qwen-mt-plus"
+  },
+  "9014": {
+    "en": "Rebirth",
+    "zh": "再生",
+    "status": "qwen-mt-plus"
+  },
+  "9015": {
+    "en": "Artifact of Spirit",
+    "zh": "灵魂古器",
+    "status": "qwen-mt-plus"
+  },
+  "9016": {
+    "en": "Dust To Dust",
+    "zh": "化为尘土",
+    "status": "qwen-mt-plus"
+  },
+  "9017": {
+    "en": "Exorcism",
+    "zh": "驱魔",
+    "status": "qwen-mt-plus"
+  },
+  "9018": {
+    "en": "Unsilence",
+    "zh": "解除沉默",
+    "status": "qwen-mt-plus"
+  },
+  "9019": {
+    "en": "Burn",
+    "zh": "燃烧",
+    "status": "qwen-mt-plus"
+  },
+  "9020": {
+    "en": "Torchlight",
+    "zh": "火把光",
+    "status": "qwen-mt-plus"
+  },
+  "9021": {
+    "en": "Blinding Flash",
+    "zh": "盲目闪光",
+    "status": "qwen-mt-plus"
+  },
+  "9022": {
+    "en": "Flamedrop",
+    "zh": "火焰坠落",
+    "status": "qwen-mt-plus"
+  },
+  "9023": {
+    "en": "Flamestrike",
+    "zh": "火焰打击",
+    "status": "qwen-mt-plus"
+  },
+  "9024": {
+    "en": "Dragon Breath",
+    "zh": "龙息",
+    "status": "qwen-mt-plus"
+  },
+  "9025": {
+    "en": "Dazzle",
+    "zh": "闪目",
+    "status": "qwen-mt-plus"
+  },
+  "9026": {
+    "en": "Circle of Fire",
+    "zh": "火之环",
+    "status": "qwen-mt-plus"
+  },
+  "9027": {
+    "en": "Illuminate",
+    "zh": "照明",
+    "status": "qwen-mt-plus"
+  },
+  "9028": {
+    "en": "Reveal",
+    "zh": "揭示",
+    "status": "qwen-mt-plus"
+  },
+  "9029": {
+    "en": "Incinerate",
+    "zh": "焚烧",
+    "status": "qwen-mt-plus"
+  },
+  "9030": {
+    "en": "Magma Bomb",
+    "zh": "岩浆炸弹",
+    "status": "qwen-mt-plus"
+  },
+  "9031": {
+    "en": "Burning Haze",
+    "zh": "燃烧迷雾",
+    "status": "qwen-mt-plus"
+  },
+  "9032": {
+    "en": "Firestorm",
+    "zh": "火风暴",
+    "status": "qwen-mt-plus"
+  },
+  "9033": {
+    "en": "Artifact of Fire",
+    "zh": "火之古器",
+    "status": "qwen-mt-plus"
+  },
+  "9034": {
+    "en": "Iceball",
+    "zh": "冰球",
+    "status": "qwen-mt-plus"
+  },
+  "9035": {
+    "en": "Sleep",
+    "zh": "睡眠",
+    "status": "qwen-mt-plus"
+  },
+  "9036": {
+    "en": "Shadow",
+    "zh": "影子",
+    "status": "qwen-mt-plus"
+  },
+  "9037": {
+    "en": "Frighten",
+    "zh": "恐吓",
+    "status": "qwen-mt-plus"
+  },
+  "9038": {
+    "en": "Nimble",
+    "zh": "敏捷",
+    "status": "qwen-mt-plus"
+  },
+  "9039": {
+    "en": "Artifact of Ice",
+    "zh": "冰之古器",
+    "status": "qwen-mt-plus"
+  },
+  "9040": {
+    "en": "Silence",
+    "zh": "静默",
+    "status": "qwen-mt-plus"
+  },
+  "9041": {
+    "en": "Freeze",
+    "zh": "冻结",
+    "status": "qwen-mt-plus"
+  },
+  "9042": {
+    "en": "Frost Breath",
+    "zh": "冰息",
+    "status": "qwen-mt-plus"
+  },
+  "9043": {
+    "en": "Invisibility",
+    "zh": "隐形",
+    "status": "qwen-mt-plus"
+  },
+  "9044": {
+    "en": "Spectral Raven",
+    "zh": "幽灵乌鸦",
+    "status": "qwen-mt-plus"
+  },
+  "9045": {
+    "en": "Locust Swarm",
+    "zh": "蝗虫群",
+    "status": "qwen-mt-plus"
+  },
+  "9046": {
+    "en": "Vanish",
+    "zh": "消失",
+    "status": "qwen-mt-plus"
+  },
+  "9047": {
+    "en": "Icestorm",
+    "zh": "冰风暴",
+    "status": "qwen-mt-plus"
+  },
+  "9048": {
+    "en": "Call of Home",
+    "zh": "家园召唤",
+    "status": "qwen-mt-plus"
+  },
+  "9049": {
+    "en": "Create Portal",
+    "zh": "开启传送门",
+    "status": "qwen-mt-plus"
+  },
+  "9050": {
+    "en": "Teleport",
+    "zh": "传送",
+    "status": "qwen-mt-plus"
+  },
+  "9051": {
+    "en": "Hands Of Time",
+    "zh": "时间之手",
+    "status": "qwen-mt-plus"
+  },
+  "9052": {
+    "en": "Stink Bomb",
+    "zh": "臭弹",
+    "status": "qwen-mt-plus"
+  },
+  "9053": {
+    "en": "Slow",
+    "zh": "缓慢",
+    "status": "qwen-mt-plus"
+  },
+  "9054": {
+    "en": "Haste",
+    "zh": "加速",
+    "status": "qwen-mt-plus"
+  },
+  "9055": {
+    "en": "Lure",
+    "zh": "引诱",
+    "status": "qwen-mt-plus"
+  },
+  "9056": {
+    "en": "Repel",
+    "zh": "排斥",
+    "status": "qwen-mt-plus"
+  },
+  "9057": {
+    "en": "Pry",
+    "zh": "撬开",
+    "status": "qwen-mt-plus"
+  },
+  "9058": {
+    "en": "Binding Force",
+    "zh": "束缚之力",
+    "status": "qwen-mt-plus"
+  },
+  "9059": {
+    "en": "Unbind",
+    "zh": "解除束缚",
+    "status": "qwen-mt-plus"
+  },
+  "9060": {
+    "en": "Venom Bite",
+    "zh": "毒咬",
+    "status": "qwen-mt-plus"
+  },
+  "9061": {
+    "en": "Cure Poison",
+    "zh": "治疗毒药",
+    "status": "qwen-mt-plus"
+  },
+  "9062": {
+    "en": "Disarm Trap",
+    "zh": "排除陷阱",
+    "status": "qwen-mt-plus"
+  },
+  "9063": {
+    "en": "Toughen",
+    "zh": "坚韧",
+    "status": "qwen-mt-plus"
+  },
+  "9064": {
+    "en": "Whirling Dervish",
+    "zh": "旋转舞者",
+    "status": "qwen-mt-plus"
+  },
+  "9065": {
+    "en": "Deadly Vapors",
+    "zh": "致命毒气",
+    "status": "qwen-mt-plus"
+  },
+  "9066": {
+    "en": "Cure",
+    "zh": "治愈",
+    "status": "qwen-mt-plus"
+  },
+  "9067": {
+    "en": "Artifact of Vines",
+    "zh": "藤之古器",
+    "status": "qwen-mt-plus"
+  },
+  "9068": {
+    "en": "Breath of Air",
+    "zh": "空气之息",
+    "status": "qwen-mt-plus"
+  },
+  "9069": {
+    "en": "Vine of Life",
+    "zh": "生命藤蔓",
+    "status": "qwen-mt-plus"
+  },
+  "9070": {
+    "en": "Poison Breath",
+    "zh": "毒气吐息",
+    "status": "qwen-mt-plus"
+  },
+  "9071": {
+    "en": "Shock",
+    "zh": "震击",
+    "status": "qwen-mt-plus"
+  },
+  "9072": {
+    "en": "Armorplate",
+    "zh": "护甲板",
+    "status": "qwen-mt-plus"
+  },
+  "9073": {
+    "en": "Melt",
+    "zh": "熔化",
+    "status": "qwen-mt-plus"
+  },
+  "9074": {
+    "en": "Meteor",
+    "zh": "流星",
+    "status": "qwen-mt-plus"
+  },
+  "9075": {
+    "en": "Zap",
+    "zh": "电击",
+    "status": "qwen-mt-plus"
+  },
+  "9076": {
+    "en": "Elemental Blast",
+    "zh": "元素爆破",
+    "status": "qwen-mt-plus"
+  },
+  "9077": {
+    "en": "Artifact of Stone",
+    "zh": "石之古器",
+    "status": "qwen-mt-plus"
+  },
+  "9078": {
+    "en": "Armored Realm",
+    "zh": "铠甲领域",
+    "status": "qwen-mt-plus"
+  },
+  "9079": {
+    "en": "Merlin's Shield",
+    "zh": "梅林之盾",
+    "status": "qwen-mt-plus"
+  },
+  "9080": {
+    "en": "Negate Magic",
+    "zh": "抵消魔法",
+    "status": "qwen-mt-plus"
+  },
+  "9081": {
+    "en": "Lightning",
+    "zh": "闪电",
+    "status": "qwen-mt-plus"
+  },
+  "9082": {
+    "en": "Petrification",
+    "zh": "石化",
+    "status": "qwen-mt-plus"
+  },
+  "9083": {
+    "en": "Stone To Flesh",
+    "zh": "化石为肉",
+    "status": "qwen-mt-plus"
+  },
+  "9084": {
+    "en": "Lavawalk",
+    "zh": "熔岩行",
+    "status": "qwen-mt-plus"
+  },
+  "9085": {
+    "en": "Reflect Damage",
+    "zh": "反射伤害",
+    "status": "qwen-mt-plus"
+  },
+  "9086": {
+    "en": "Meteorstorm",
+    "zh": "流星雨",
+    "status": "qwen-mt-plus"
+  },
+  "9087": {
+    "en": "Artifact of Fiends",
+    "zh": "魔之古器",
+    "status": "qwen-mt-plus"
+  },
+  "9088": {
+    "en": "Bloodlust",
+    "zh": "血腥狂热",
+    "status": "qwen-mt-plus"
+  },
+  "9089": {
+    "en": "Pain",
+    "zh": "痛苦",
+    "status": "qwen-mt-plus"
+  },
+  "9090": {
+    "en": "Enfeeble",
+    "zh": "弱化",
+    "status": "qwen-mt-plus"
+  },
+  "9091": {
+    "en": "Blood To Gold",
+    "zh": "血液化金",
+    "status": "qwen-mt-plus"
+  },
+  "9092": {
+    "en": "Summon Creature",
+    "zh": "召唤生物",
+    "status": "qwen-mt-plus"
+  },
+  "9093": {
+    "en": "Dementia",
+    "zh": "精神错乱",
+    "status": "qwen-mt-plus"
+  },
+  "9094": {
+    "en": "Frenzy",
+    "zh": "狂暴",
+    "status": "qwen-mt-plus"
+  },
+  "9095": {
+    "en": "Demonic Fist",
+    "zh": "恶魔之拳",
+    "status": "qwen-mt-plus"
+  },
+  "9096": {
+    "en": "Voice of Terror",
+    "zh": "恐怖之声",
+    "status": "qwen-mt-plus"
+  },
+  "9097": {
+    "en": "Summon Undead",
+    "zh": "召唤亡灵",
+    "status": "qwen-mt-plus"
+  },
+  "9098": {
+    "en": "Face of Death",
+    "zh": "死亡之脸",
+    "status": "qwen-mt-plus"
+  },
+  "9099": {
+    "en": "Twisted Master",
+    "zh": "扭曲大师",
+    "status": "qwen-mt-plus"
+  },
+  "9100": {
+    "en": "FreeSpell101",
+    "zh": "自由法术101",
+    "status": "qwen-mt-plus"
+  },
+  "9101": {
+    "en": "Summon Fiend",
+    "zh": "召唤恶魔",
+    "status": "qwen-mt-plus"
+  },
+  "9102": {
+    "en": "Lifesteal",
+    "zh": "生命汲取",
+    "status": "qwen-mt-plus"
+  },
+  "9103": {
+    "en": "Blood Bath",
+    "zh": "血浴",
+    "status": "qwen-mt-plus"
+  },
+  "9104": {
+    "en": "Word of Death",
+    "zh": "死亡之语",
+    "status": "qwen-mt-plus"
+  },
+  "9300": {
+    "en": "Zap",
+    "zh": "电击",
+    "status": "qwen-mt-plus"
+  },
+  "9301": {
+    "en": "Flamestrike",
+    "zh": "火焰打击",
+    "status": "qwen-mt-plus"
+  },
+  "9302": {
+    "en": "Iceball",
+    "zh": "冰球",
+    "status": "qwen-mt-plus"
+  },
+  "9303": {
+    "en": "Pro Fire",
+    "zh": "火系精通",
+    "status": "qwen-mt-plus"
+  },
+  "9304": {
+    "en": "Pro Ice",
+    "zh": "冰系精通",
+    "status": "qwen-mt-plus"
+  },
+  "9305": {
+    "en": "Pro Magic",
+    "zh": "法术精通",
+    "status": "qwen-mt-plus"
+  },
+  "9306": {
+    "en": "Hit",
+    "zh": "命中",
+    "status": "qwen-mt-plus"
+  },
+  "9307": {
+    "en": "Damage",
+    "zh": "伤害",
+    "status": "qwen-mt-plus"
+  },
+  "9308": {
+    "en": "Toughness",
+    "zh": "耐力",
+    "status": "qwen-mt-plus"
+  },
+  "9309": {
+    "en": "Armor",
+    "zh": "护甲",
+    "status": "qwen-mt-plus"
+  },
+  "9310": {
+    "en": "Regenerate",
+    "zh": "自愈",
+    "status": "qwen-mt-plus"
+  },
+  "9311": {
+    "en": "Special",
+    "zh": "特殊",
+    "status": "qwen-mt-plus"
+  },
+  "9312": {
+    "en": "Recharge",
+    "zh": "充能",
+    "status": "qwen-mt-plus"
+  },
+  "9313": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "9314": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "9315": {
+    "en": "***UNUSED***",
+    "zh": "***未使用***",
+    "status": "qwen-mt-plus"
+  },
+  "9400": {
+    "en": "Special",
+    "zh": "特殊",
+    "status": "qwen-mt-plus"
+  },
+  "9401": {
+    "en": "Weapon",
+    "zh": "武器",
+    "status": "qwen-mt-plus"
+  },
+  "9402": {
+    "en": "Ammo",
+    "zh": "弹药",
+    "status": "qwen-mt-plus"
+  },
+  "9403": {
+    "en": "Armor",
+    "zh": "护甲",
+    "status": "qwen-mt-plus"
+  },
+  "9404": {
+    "en": "Shield",
+    "zh": "盾牌",
+    "status": "qwen-mt-plus"
+  },
+  "9405": {
+    "en": "Jewelry",
+    "zh": "饰品",
+    "status": "qwen-mt-plus"
+  },
+  "9406": {
+    "en": "Scroll",
+    "zh": "卷轴",
+    "status": "qwen-mt-plus"
+  },
+  "9407": {
+    "en": "Potion",
+    "zh": "药水",
+    "status": "qwen-mt-plus"
+  },
+  "9408": {
+    "en": "Powder",
+    "zh": "粉剂",
+    "status": "qwen-mt-plus"
+  },
+  "9409": {
+    "en": "Key",
+    "zh": "钥匙",
+    "status": "qwen-mt-plus"
+  },
+  "9410": {
+    "en": "Book",
+    "zh": "书卷",
+    "status": "qwen-mt-plus"
+  },
+  "9411": {
+    "en": "Food",
+    "zh": "食物",
+    "status": "qwen-mt-plus"
+  },
+  "9412": {
+    "en": "Gold",
+    "zh": "黄金",
+    "status": "qwen-mt-plus"
+  },
+  "9413": {
+    "en": "Storage",
+    "zh": "宝箱",
+    "status": "qwen-mt-plus"
+  },
+  "9414": {
+    "en": "Light",
+    "zh": "光源",
+    "status": "qwen-mt-plus"
+  },
+  "9415": {
+    "en": "Instrument",
+    "zh": "乐器",
+    "status": "qwen-mt-plus"
+  },
+  "9500": {
+    "en": "Hand",
+    "zh": "近战",
+    "status": "qwen-mt-plus"
+  },
+  "9501": {
+    "en": "Throwing",
+    "zh": "投掷",
+    "status": "qwen-mt-plus"
+  },
+  "9502": {
+    "en": "Range",
+    "zh": "远程",
+    "status": "qwen-mt-plus"
+  },
+  "9550": {
+    "en": "None",
+    "zh": "无",
+    "status": "qwen-mt-plus"
+  },
+  "9551": {
+    "en": "Bow",
+    "zh": "弓",
+    "status": "qwen-mt-plus"
+  },
+  "9552": {
+    "en": "Crossbow",
+    "zh": "弩",
+    "status": "qwen-mt-plus"
+  },
+  "9600": {
+    "en": "Body",
+    "zh": "身体",
+    "status": "qwen-mt-plus"
+  },
+  "9601": {
+    "en": "Leg",
+    "zh": "腿",
+    "status": "qwen-mt-plus"
+  },
+  "9602": {
+    "en": "Head",
+    "zh": "头部",
+    "status": "qwen-mt-plus"
+  },
+  "9603": {
+    "en": "Hand",
+    "zh": "手",
+    "status": "qwen-mt-plus"
+  },
+  "9604": {
+    "en": "Foot",
+    "zh": "脚",
+    "status": "qwen-mt-plus"
+  },
+  "9605": {
+    "en": "Head",
+    "zh": "头部",
+    "status": "qwen-mt-plus"
+  },
+  "9800": {
+    "en": "Lvl %d Lock",
+    "zh": "等级 %d 锁",
+    "status": "qwen-mt-plus"
+  },
+  "9801": {
+    "en": "Poison Fang",
+    "zh": "毒牙",
+    "status": "qwen-mt-plus"
+  },
+  "9802": {
+    "en": "Summoner",
+    "zh": "召唤师",
+    "status": "qwen-mt-plus"
+  },
+  "9803": {
+    "en": "Whirlwind",
+    "zh": "旋风",
+    "status": "qwen-mt-plus"
+  },
+  "9804": {
+    "en": "Inferno",
+    "zh": "地狱烈焰",
+    "status": "qwen-mt-plus"
+  },
+  "9805": {
+    "en": "Mana Leak",
+    "zh": "法力泄漏",
+    "status": "qwen-mt-plus"
+  },
+  "9806": {
+    "en": "Death's Head",
+    "zh": "死亡之头",
+    "status": "qwen-mt-plus"
+  },
+  "9807": {
+    "en": "Stone Grave",
+    "zh": "石墓",
+    "status": "qwen-mt-plus"
+  },
+  "9808": {
+    "en": "Giant's Breath",
+    "zh": "巨人之息",
+    "status": "qwen-mt-plus"
+  },
+  "9809": {
+    "en": "Minion's Curse",
+    "zh": "小鬼诅咒",
+    "status": "qwen-mt-plus"
+  },
+  "9810": {
+    "en": "Fireball",
+    "zh": "火球",
+    "status": "qwen-mt-plus"
+  },
+  "9811": {
+    "en": "Magic Blast",
+    "zh": "魔法爆击",
+    "status": "qwen-mt-plus"
+  },
+  "9812": {
+    "en": "Shocker",
+    "zh": "电击者",
+    "status": "qwen-mt-plus"
+  },
+  "9813": {
+    "en": "Pain Wave",
+    "zh": "痛苦波",
+    "status": "qwen-mt-plus"
+  },
+  "9900": {
+    "en": "None",
+    "zh": "无",
+    "status": "qwen-mt-plus"
+  },
+  "9901": {
+    "en": "Sleep",
+    "zh": "睡眠",
+    "status": "qwen-mt-plus"
+  },
+  "9902": {
+    "en": "Stun",
+    "zh": "麻痹",
+    "status": "qwen-mt-plus"
+  },
+  "9903": {
+    "en": "Knock-Out",
+    "zh": "击晕",
+    "status": "qwen-mt-plus"
+  },
+  "9904": {
+    "en": "Paralyze",
+    "zh": "抽搐",
+    "status": "qwen-mt-plus"
+  },
+  "9905": {
+    "en": "Fear",
+    "zh": "恐惧",
+    "status": "qwen-mt-plus"
+  },
+  "9906": {
+    "en": "Blind",
+    "zh": "失明",
+    "status": "qwen-mt-plus"
+  },
+  "9907": {
+    "en": "Poison",
+    "zh": "中毒",
+    "status": "qwen-mt-plus"
+  },
+  "9908": {
+    "en": "Stone",
+    "zh": "变石",
+    "status": "qwen-mt-plus"
+  },
+  "9909": {
+    "en": "Death Strike",
+    "zh": "死击",
+    "status": "qwen-mt-plus"
+  },
+  "9910": {
+    "en": "Drain",
+    "zh": "吸血",
+    "status": "qwen-mt-plus"
+  },
+  "9911": {
+    "en": "Insane",
+    "zh": "疯狂",
+    "status": "qwen-mt-plus"
+  },
+  "9912": {
+    "en": "Silence",
+    "zh": "沉默",
+    "status": "qwen-mt-plus"
+  },
+  "9913": {
+    "en": "Break",
+    "zh": "破解",
+    "status": "qwen-mt-plus"
+  },
+  "9914": {
+    "en": "Destroy",
+    "zh": "摧毁",
+    "status": "qwen-mt-plus"
+  },
+  "9915": {
+    "en": "Disease",
+    "zh": "疾病",
+    "status": "qwen-mt-plus"
+  },
+  "9950": {
+    "en": "Magic",
+    "zh": "魔法",
+    "status": "qwen-mt-plus"
+  },
+  "9951": {
+    "en": "Fire",
+    "zh": "火",
+    "status": "qwen-mt-plus"
+  },
+  "9952": {
+    "en": "Mind",
+    "zh": "意志",
+    "status": "qwen-mt-plus"
+  },
+  "9953": {
+    "en": "Paralysis",
+    "zh": "麻痹",
+    "status": "qwen-mt-plus"
+  },
+  "9954": {
+    "en": "Death",
+    "zh": "死亡",
+    "status": "qwen-mt-plus"
+  },
+  "9955": {
+    "en": "Petrification",
+    "zh": "石化",
+    "status": "qwen-mt-plus"
+  },
+  "9956": {
+    "en": "Cold",
+    "zh": "寒冷",
+    "status": "qwen-mt-plus"
+  },
+  "9957": {
+    "en": "Wind",
+    "zh": "风",
+    "status": "qwen-mt-plus"
+  },
+  "9958": {
+    "en": "Earth",
+    "zh": "土",
+    "status": "qwen-mt-plus"
+  },
+  "9959": {
+    "en": "Poison",
+    "zh": "毒",
+    "status": "qwen-mt-plus"
+  },
+  "9960": {
+    "en": "Elements",
+    "zh": "元素",
+    "status": "qwen-mt-plus"
+  },
+  "9961": {
+    "en": "Dispel",
+    "zh": "解除",
+    "status": "qwen-mt-plus"
+  },
+  "9962": {
+    "en": "Silence",
+    "zh": "静默",
+    "status": "qwen-mt-plus"
+  },
+  "9963": {
+    "en": "Light",
+    "zh": "光明",
+    "status": "qwen-mt-plus"
+  },
+  "9964": {
+    "en": "Charm",
+    "zh": "诱惑",
+    "status": "qwen-mt-plus"
+  },
+  "9965": {
+    "en": "Mavin",
+    "zh": "马文",
+    "status": "qwen-mt-plus"
+  }
+}
