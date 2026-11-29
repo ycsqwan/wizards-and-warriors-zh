@@ -27,16 +27,16 @@
 
 <table>
 <tr>
-<td width="50%"><img src="docs/screenshots/01-main-menu.jpg" alt="主菜单"><br><sub>主菜单：开始游戏 / 播放片段 / 片尾字幕 / 退出游戏</sub></td>
-<td width="50%"><img src="docs/screenshots/02-valeia.jpg" alt="瓦莱娅村"><br><sub>瓦莱娅村：世界内消息栏</sub></td>
+<td width="50%"><img src="docs/screenshots/01-main-menu.jpg" alt="主菜单"><br><sub>主菜单</sub></td>
+<td width="50%"><img src="docs/screenshots/02-valeia.jpg" alt="瓦莱娅村"><br><sub>瓦莱娅村</sub></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/03-inn.jpg" alt="旅店"><br><sub>旅店：物品标签与价格</sub></td>
-<td><img src="docs/screenshots/04-smithy.jpg" alt="铁匠铺"><br><sub>铁匠铺：物品详情、NPC 对话、购买提示（含中文物品名）</sub></td>
+<td><img src="docs/screenshots/03-inn.jpg" alt="旅店"><br><sub>旅店</sub></td>
+<td><img src="docs/screenshots/04-smithy.jpg" alt="铁匠铺"><br><sub>铁匠铺</sub></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/05-shop.jpg" alt="商店"><br><sub>商店：睡眠飞镖与店主对话</sub></td>
-<td><img src="docs/screenshots/06-combat-log.jpg" alt="战斗日志"><br><sub>战斗日志：柳箭等物品名不再回退英文</sub></td>
+<td><img src="docs/screenshots/05-shop.jpg" alt="商店"><br><sub>商店</sub></td>
+<td><img src="docs/screenshots/06-combat-log.jpg" alt="战斗日志"><br><sub>战斗日志</sub></td>
 </tr>
 </table>
 
